@@ -410,6 +410,21 @@ the print order of the sections, their Hebrew headings, and `col` (which
 section starts the second column). The Hebrew page is nearly full, so after
 adding anything print all three copies to PDF and check that each is one page.
 
+## Printing chapter pages
+
+Every chapter page (`single.html` without a `poster`) prints on half-letter,
+5.5×8.5in, the size of a small siddur. On a Letter printer, Chrome scales it
+up to fill the sheet, or "Pages per sheet: 2" prints two true-size pages to
+cut or fold. The page title runs as a header with page numbers at the foot
+(`@page` margin boxes in `single.html`). The printout follows the display
+toggle: Hebrew only is one column of large justified Hebrew; with
+transliteration too, the two sit side by side by paragraph, Hebrew on the
+right, and the English is centered in italics below. Only what shows on
+screen prints: the chosen toggle option, today's seasonal parts, opened
+expandables. Rubrics and the page intro print in small accent-colored
+sans-serif with a rule beside them, so they can't be mistaken for
+translation. A page with a `poster` sets its own `@page` and hides all this.
+
 ## Content source
 
 Hebrew text and translation base material comes from the user's Google Doc

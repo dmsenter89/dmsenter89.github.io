@@ -13,6 +13,14 @@
 <h1 class="siddur-page-title">{{ .Title }}</h1>
 {{ with .Content }}<div class="siddur-prose">{{ . }}</div>{{ end }}
 {{ with .Params.poster }}{{ partial (printf "siddur-%s-poster.html" .) $chapter }}{{ end }}
+{{- /* Default printout (styles in siddur.css, "Print"): half-letter pages with
+       the page title as a running header. A page with its own poster sets
+       its own @page instead. */ -}}
+{{- if not .Params.poster }}
+<style>@page { size: 5.5in 8.5in; margin: 0.6in 0.5in 0.55in;
+  @top-center { content: "{{ .Title }}"; font: 600 8pt sans-serif; font-variant: small-caps; letter-spacing: 0.06em; color: #7a4a2a; }
+  @bottom-center { content: counter(page); font: 8pt sans-serif; color: #888; } }</style>
+{{- end }}
 
 <div class="siddur-display-toggle" role="group" aria-label="Display options"{{ if .Params.evening }} data-evening{{ end }}>
   <button type="button" class="siddur-toggle-btn" data-toggle-class="show-hebrew">עברית</button>

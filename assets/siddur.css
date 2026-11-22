@@ -884,6 +884,55 @@ html.show-translation .siddur-rubric .siddur-translation {
   .tp-tr .tp-text { font-style: italic; }
 }
 
+/* --- Print: chapter pages --- */
+
+/* Prints what's on screen: the display toggle picks the layout (Hebrew
+   only reads like a printed Hebrew siddur; Hebrew + transliteration sets
+   them side by side with the English centered below), and only the chosen
+   toggle option, today's additions and opened boxes print. Page size,
+   running header and page numbers are the @page in layouts/siddur/single.html.
+   Pages with a poster hide all of this behind their own print rules. */
+@media print {
+  html:has(.siddur-text) {
+    --siddur-bg: #fff; --siddur-fg: #1a1a1a; --siddur-muted: #555; --siddur-border: #ccc;
+    --siddur-accent: #7a4a2a; --siddur-highlight: transparent;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact;
+  }
+  html:has(.siddur-text) body { background: #fff; }
+  .siddur-sidebar, .siddur-menu-toggle, .siddur-sidebar-backdrop, .siddur-display-toggle, .siddur-today,
+  .siddur-toc, .siddur-links, .siddur-audio-player, .siddur-youtube-link,
+  .siddur-toggle-group-radio, .siddur-toggle-group-btn, .siddur-expandable:not([open]) { display: none !important; }
+  .siddur-main:has(.siddur-text) { padding: 0; max-width: none; font-size: 9.5pt; line-height: 1.4; }
+  .siddur-page-title { margin: 0 0 0.5em; text-align: center; font: italic 20pt/1.2 Georgia, serif; }
+  .siddur-section { margin-bottom: 1em; }
+  .siddur-section h2, .siddur-subsection-title { justify-content: center; margin: 1.2em 0 0.5em; padding: 0; border: 0; font-size: 10pt; font-variant: small-caps; letter-spacing: 0.06em; color: var(--siddur-accent); break-after: avoid; }
+  .siddur-item { margin: 0.55em 0; orphans: 2; widows: 2; }
+  .siddur-expandable, .siddur-group { border: 0; padding: 0; background: none; }
+  .siddur-expandable-label { font-size: 8.5pt; color: var(--siddur-accent); }
+  .siddur-expandable-label::before { content: none; }
+
+  /* Instructions (rubrics, and the page intro for now) in small sans-serif
+     with the accent rule, so they can't be mistaken for the translation. */
+  .siddur-prose, .siddur-rubric { font: 8.5pt/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--siddur-accent); break-inside: avoid; break-after: avoid; }
+  /* Keep a rubric with the text it introduces, but don't chain rubrics: a run
+     of them (Hălakha, Ṭĕ'amim) glued together can't fit a page, so Chrome
+     breaks after the title instead, leaving it alone on a blank page. */
+  .siddur-rubric:has(+ .siddur-rubric) { break-after: auto; }
+  .siddur-prose { margin: 0 0 1em; padding-inline-start: 0.6em; border-inline-start: 2px solid var(--siddur-accent); }
+  .siddur-prose p { margin: 0 0 0.4em; }
+  .siddur-rubric .siddur-hebrew { font-size: 9.5pt; padding-inline-start: 0.6em; border-inline-start: 2px solid var(--siddur-accent); }
+
+  .siddur-text .siddur-hebrew { margin: 0; font-size: 14pt; line-height: 1.6; text-align: justify; }
+  .siddur-text .siddur-translit { margin: 0; color: #333; }
+  .siddur-text .siddur-translation { margin: 0.3em 1.2em 0; font: italic 9.5pt/1.4 Georgia, serif; text-align: center; }
+  html:not(.show-hebrew) .siddur-text .siddur-translation { margin: 0.2em 0 0; text-align: start; }
+  html:not(.show-hebrew):not(.show-translit) .siddur-text .siddur-translation { font-style: normal; }
+  html.show-hebrew.show-translit .siddur-text { display: grid; grid-template-columns: 1fr 1.2fr; column-gap: 1.2em; grid-template-areas: "tr he" "en en"; align-items: start; }
+  html.show-hebrew.show-translit .siddur-text .siddur-hebrew { grid-area: he; font-size: 12.5pt; }
+  html.show-hebrew.show-translit .siddur-text .siddur-translit { grid-area: tr; padding-top: 0.2em; font-size: 8.5pt; line-height: 1.85; text-align: right; }
+  html.show-hebrew.show-translit .siddur-text .siddur-translation { grid-area: en; }
+}
+
 .siddur-pronunciation-list {
   list-style: none;
   padding: 0;

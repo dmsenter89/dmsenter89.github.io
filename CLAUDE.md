@@ -148,14 +148,17 @@ along with the items and shows up twice. A link to a toggle radio's id
 preselects that toggle option. When adding Yom Ṭov, add a pill to the
 existing rows rather than a new row. Details in `siddur-build/README.md`.
 
-Printable posters are print CSS, not PDFs: the Ḥumash Map overview (shown on
-screen, prints as one Letter landscape page) and the print-only ʾAlef-Be
-poster on the Pronunciation page (two Letter portrait pages), and the For
-Toddlers page (one Letter portrait page per display option that's on). Each page sets
-its own `@page` size inline, so other siddur pages stay portrait. Letter
-portrait is the default for new printables (the homeschool standard; larger
-sizes come from the printer's scaling). After changing one, print it to PDF
-with headless Chrome (`--print-to-pdf`) and check the page count. Details in
+Printing is print CSS, not PDFs. Every chapter page prints by default on
+half-letter (5.5×8.5in, the size of a small siddur): running header, page
+numbers, laid out by whichever display options are on (`@page` in
+`layouts/siddur/single.html`, rules under "Print: chapter pages" in
+`assets/siddur.css`). Posters replace that with their own `@page`: the Ḥumash
+Map overview (one Letter landscape page), the print-only ʾAlef-Be poster on
+the Pronunciation page (two Letter portrait pages), and the For Toddlers page
+(one Letter portrait page per display option that's on). Posters are Letter
+portrait by default (the homeschool standard; larger sizes come from the
+printer's scaling). After changing one, print it to PDF with headless Chrome
+(`--print-to-pdf`) and check the page count. Details in
 `siddur-build/README.md`.
 
 ### Deployment
