@@ -495,12 +495,6 @@
                   "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אָבִינוּ מַלְכֵּנוּ הַמֶּלֶךְ הַטּוֹב וְהַמֵּטִיב לַכֹּל, הוּא הֵטִיב הוּא מֵטִיב הוּא יֵיטִיב לָנוּ. הוּא גְמָלָנוּ, הוּא גוֹמְלֵנוּ, הוּא יִגְמְלֵנוּ חֵן וָחֶסֶד וְרַחֲמִים וְכָל טוּב.",
                   "translation": "Blessed are You, Adhonay our God, King of the universe, our Father, our King, the King who is good and does good to all. He has done good, He does good, He will do good to us; He has bestowed, He bestows, He will bestow on us grace, loving-kindness and compassion, and all that is good.",
                   "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, ʾavinu malkenu hammelekh haṭṭov wĕhammeṭiv lakkol, huʾ heṭiv huʾ meṭiv huʾ yeṭiv lanu. huʾ ghĕmalanu, huʾ ghomĕlenu, huʾ yighmĕlenu ḥen waḥesedh wĕraḥămim wĕkhol ṭuv."
-                },
-                {
-                  "type": "rubric",
-                  "id": "nusach-note",
-                  "hebrew": "נוסח זה של ברכת המזון מבוסס על דברי הרמב\"ם ושאר הראשונים, ומי שקשה לו לומר את כל הנוסח הנהוג יכול לצאת בזה אפילו לכתחילה, וטוב מעט בכוונה מהרבות שלא בכוונה",
-                  "translation": "This version (nusaḥ) of Birkath HaMazon is based on the Rambam and the other Riʾshonim (early authorities). If you find the full customary text hard to say, you can fulfill your obligation with this one, even ideally — a little said with intention is better than a lot said without it."
                 }
               ]
             },
@@ -542,6 +536,61 @@
                   "hebrew": "הָרַחֲמָן יִשְׁתַּבַּח לְדוֹרֵי דוֹרִים. הָרַחֲמָן יִתְפָּאַר לְנֵצַח נְצָחִים. הָרַחֲמָן יְפַרְנְסֵנוּ בְּכָבוֹד. הָרַחֲמָן יְזַכֵּנוּ לִימוֹת הַמָּשִׁיחַ וּלְבִנְיַן בֵּית הַמִּקְדָּשׁ וּלְחַיֵּי הָעוֹלָם הַבָּא. מִגְדּ֖וֹל יְשׁוּע֣וֹת מַלְכּ֑וֹ וְעֹֽשֶׂה־חֶ֧סֶד לִמְשִׁיח֛וֹ לְדָוִ֥ד וּלְזַרְע֖וֹ עַד־עוֹלָֽם׃ כְּ֭פִירִים רָשׁ֣וּ וְרָעֵ֑בוּ וְדֹרְשֵׁ֥י יְיָ֝֗ לֹא־יַחְסְר֥וּ כׇל־טֽוֹב׃ הוֹד֣וּ לַיְיָ֣ כִּי־ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃",
                   "translation": "May the Compassionate One be praised for all generations. May the Compassionate One be glorified for all eternity. May the Compassionate One provide for us with dignity. May the Compassionate One make us worthy of the days of the Messiah, the building of the sanctuary, and the life of the world to come. He gives great victories to His king, and shows loving-kindness to His anointed, to David and his descendants forever. Young lions lack and go hungry, but those who seek Adhonay shall not lack any good. Give thanks to Adhonay, for He is good, for His loving-kindness endures forever.",
                   "translit": "haraḥăman yishtabbaḥ lĕdhore dhorim. haraḥăman yithpaʾar lĕneṣaḥ nĕṣaḥim. haraḥăman yĕfarnĕsenu bĕkhavodh. haraḥăman yĕzakkenu limoth hammashiaḥ ulĕvinyan beth hammiqdash ulĕḥayye ha'olam habbaʾ. mighdol yĕshu'oth malko wĕ'oseh-ḥesedh limshiḥo lĕdhawīdh ulĕzar'o 'adh-'olam. kĕfirim rashu wĕra'evu wĕdhorĕshe Adhonay loʾ-yaḥsĕru khol-ṭov. hodhu laAdhonay ki-ṭov ki lĕ'olam ḥasdo."
+                }
+              ]
+            },
+            {
+              "id": "rasag",
+              "label": "Rasag",
+              "items": [
+                {
+                  "type": "text",
+                  "id": "rasag-hazan",
+                  "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַזָּן אוֹתָנוּ וְאֶת הָעוֹלָם כֻּלּוֹ בְּטוֹב בְּחֵן בְּחֶסֶד וּבְרַחֲמִים. בָּרוּךְ אַתָּה יְיָ, הַזָּן אֶת הַכֹּל.",
+                  "translation": "Blessed are You, Adhonay our God, King of the universe, who feeds us and the whole world with goodness, with grace, with loving-kindness and compassion. Blessed are You, Adhonay, who feeds all.",
+                  "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, hazzan ʾothanu wĕʾeth ha'olam kullo bĕṭov bĕḥen bĕḥesedh uvĕraḥămim. barukh ʾatta Adhonay, hazzan ʾeth hakkol."
+                },
+                {
+                  "type": "text",
+                  "id": "rasag-noda",
+                  "hebrew": "נוֹדֶה לְּךָ יְיָ אֱלֹהֵינוּ, כִּי הִנְחַלְתָּנוּ אֶרֶץ חֶמְדָּה טוֹבָה וּרְחָבָה, בְּרִית וְתוֹרָה, חַיִּים וּמָזוֹן. וְעַל כֻּלָּם יְיָ אֱלֹהֵינוּ, אָנוּ מוֹדִים לָךְ וּמְבָרְכִים אֶת שִׁמְךָ לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה יְיָ, עַל הָאָרֶץ וְעַל הַמָּזוֹן.",
+                  "translation": "We thank You, Adhonay our God, for You gave us as our heritage a cherished land, good and broad, the covenant and the Torah, life and food. And for all of them, Adhonay our God, we thank You and bless Your name forever and ever. Blessed are You, Adhonay, for the land and for the food.",
+                  "translit": "nodheh lĕkha Adhonay ʾĕlohenu, ki hinḥaltanu ʾereṣ ḥemda ṭova urĕḥava, bĕrith wĕthora, ḥayyim umazon. wĕ'al kullam Adhonay ʾĕlohenu, ʾanu modhim lakh umĕvarĕkhim ʾeth shimkha lĕ'olam wa'edh. barukh ʾatta Adhonay, 'al haʾareṣ wĕ'al hammazon."
+                },
+                {
+                  "type": "text",
+                  "id": "rasag-rachem",
+                  "hebrew": "רַחֵם יְיָ אֱלֹהֵינוּ עָלֵינוּ וְעַל יִשְׂרָאֵל עַמָּךְ, וְעַל יְרוּשָׁלַיִם עִירָךְ, וְעַל הֵיכָלָךְ, וְעַל מְעוֹנָךְ, וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדָךְ, וְעַל הַבַּיִת הַגָּדוֹל וְהַקָּדוֹשׁ אֲשֶׁר אַתָּה נִקְרָא שִׁמְךָ עָלָיו, וּמַלְכוּת בֵּית דָּוִד תַּחֲזִיר לִמְקוֹמָהּ בְּיָמֵינוּ.",
+                  "translation": "Have mercy, Adhonay our God, on us and on Israel, Your people, on Jerusalem, Your city, on Your Temple and Your abode, on Zion, the dwelling place of Your glory, and on the great and holy House that is called by Your name; and restore the kingship of the house of David to its place in our days.",
+                  "translit": "raḥem Adhonay ʾĕlohenu 'alenu wĕ'al yisraʾel 'ammakh, wĕ'al yĕrushalayim 'irakh, wĕ'al hekhalakh, wĕ'al mĕ'onakh, wĕ'al ṣiyyon mishkan kĕvodhakh, wĕ'al habbayīth haggadhol wĕhaqqadhosh ʾăsher ʾatta niqraʾ shimkha 'alaw, umalkhuth beth dawīdh taḥăzir limqomah bĕyamenu."
+                },
+                {
+                  "type": "expandable",
+                  "id": "rasag-shabbat",
+                  "label": "Shabbath — Rĕṣeh",
+                  "items": [
+                    {
+                      "type": "text",
+                      "id": "rasag-retzeh",
+                      "hebrew": "רְצֵה וְהַחֲלִיצֵנוּ יְיָ אֱלֹהֵינוּ בְּכָל מִצְוֹתֶיךָ וּמִצְוַת יוֹם הַשְּׁבִיעִי הַגָּדוֹל וְהַקָּדוֹשׁ הַזֶּה, כִּי יוֹם גָּדוֹל וְקָדוֹשׁ הוּא מִלְּפָנֶיךָ, וְנִשְׁבֹּת בּוֹ כְּמִצְוַת רְצוֹנֶךָ, כִּרְצוֹנְךָ הָנַח לָנוּ, וְאַל יְהִי צָרָה וְיָגוֹן בְּיוֹם מְנוּחָתֵנוּ.",
+                      "translation": "Be pleased with us, Adhonay our God, and give us rest and strength through all Your commandments, and through the commandment of the seventh day, this great and holy day — for it is a great and holy day before You. We shall rest on it as Your will commands; in Your goodwill grant us rest, and let there be no distress or sorrow on our day of rest.",
+                      "translit": "rĕṣeh wĕhaḥăliṣenu Adhonay ʾĕlohenu bĕkhol miṣwothekha umiṣwath yom hashshĕvi'i haggadhol wĕhaqqadhosh hazzeh, ki yom gadhol wĕqadhosh huʾ millĕfanekha, wĕnishboth bo kĕmiṣwath rĕṣonekha, kirṣonĕkha hanaḥ lanu, wĕʾal yĕhi ṣara wĕyaghon bĕyom mĕnuḥathenu."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "rasag-uvneh",
+                  "hebrew": "וּבְנֵה אֶת יְרוּשָׁלַיִם בְּקָרוֹב. בָּרוּךְ אַתָּה יְיָ, בּוֹנֵה יְרוּשָׁלָיִם. אָמֵן.",
+                  "translation": "And build Jerusalem soon. Blessed are You, Adhonay, who builds Jerusalem. Amen.",
+                  "translit": "uvĕneh ʾeth yĕrushalayim bĕqarov. barukh ʾatta Adhonay, boneh yĕrushalayim. ʾamen."
+                },
+                {
+                  "type": "text",
+                  "id": "rasag-hatov-vehametiv",
+                  "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הָאֵל, אָבִינוּ, מַלְכֵּנוּ, בּוֹרְאֵנוּ, גּוֹאֲלֵנוּ, הַמֶּלֶךְ הַטּוֹב וְהַמֵּטִיב, אֲשֶׁר בְּכָל יוֹם וָיוֹם הוּא מַרְבֶּה לְהֵיטִיב עִמָּנוּ, וְהוּא יִגְמְלֵנוּ חֵן וָחֶסֶד וָרֶוַח וְרַחֲמִים וְכָל טוֹב.",
+                  "translation": "Blessed are You, Adhonay our God, King of the universe — the God, our Father, our King, our Creator, our Redeemer, the King who is good and does good, who every single day does us abundant good; and He will bestow on us grace, loving-kindness, relief and compassion, and all that is good.",
+                  "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, haʾel, ʾavinu, malkenu, borĕʾenu, goʾălenu, hammelekh haṭṭov wĕhammeṭiv, ʾăsher bĕkhol yom wayom huʾ marbeh lĕheṭiv 'immanu, wĕhuʾ yighmĕlenu ḥen waḥesedh warewaḥ wĕraḥămim wĕkhol ṭov."
                 }
               ]
             }
