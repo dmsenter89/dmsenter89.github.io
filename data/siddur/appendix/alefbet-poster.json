@@ -1,0 +1,61 @@
+{
+  "_comment": "Print-only ʾAlef-Be poster on the Pronunciation page (layouts/_partials/siddur-alefbet-poster.html). Names and 'Write' sounds come from transliteration.json: 'of' is the alphabet row's letter, 'v' picks the dagesh (0) or rafe (1) half of the row's 'Be / Ve' name and 'b / v' sound. 'grp' indexes the groups table (0 throat, 1 palate, 2 tongue, 3 teeth, 4 lips). 'hint' is HTML (bold the sound); 'ar' replaces it with the Arabic letter for sounds English lacks.",
+  "cells": [
+    { "he": "א", "of": "א", "g": 1, "grp": 0, "hint": "uh-oh" },
+    { "he": "בּ", "of": "ב", "v": 0, "g": 2, "grp": 4, "hint": "<b>b</b>oy" },
+    { "he": "ב", "of": "ב", "v": 1, "g": 2, "grp": 4, "hint": "<b>v</b>ictory" },
+    { "he": "גּ", "of": "ג", "v": 0, "g": 3, "grp": 1, "hint": "<b>g</b>o" },
+    { "he": "ג", "of": "ג", "v": 1, "g": 3, "grp": 1, "ar": "غ" },
+    { "he": "דּ", "of": "ד", "v": 0, "g": 4, "grp": 2, "hint": "<b>d</b>ay" },
+    { "he": "ד", "of": "ד", "v": 1, "g": 4, "grp": 2, "hint": "<b>th</b>is" },
+    { "he": "ה", "of": "ה", "g": 5, "grp": 0, "hint": "<b>h</b>ouse" },
+    { "he": "ו", "of": "ו", "g": 6, "grp": 4, "hint": "<b>w</b>ater" },
+    { "he": "ז", "of": "ז", "g": 7, "grp": 3, "hint": "<b>z</b>oo" },
+    { "he": "ח", "of": "ח", "g": 8, "grp": 0, "ar": "ح" },
+    { "he": "ט", "of": "ט", "g": 9, "grp": 2, "ar": "ط" },
+    { "he": "י", "of": "י", "g": 10, "grp": 1, "hint": "<b>y</b>es" },
+    { "he": "כּ", "of": "כ", "v": 0, "g": 20, "grp": 1, "hint": "<b>k</b>ite" },
+    { "he": "כ", "of": "כ", "v": 1, "g": 20, "grp": 1, "ar": "خ" },
+    { "he": "ך", "of": "ך", "g": 20, "grp": 1, "ar": "خ" },
+    { "he": "ל", "of": "ל", "g": 30, "grp": 2, "hint": "<b>l</b>amp" },
+    { "he": "מ", "of": "מ", "g": 40, "grp": 4, "hint": "<b>m</b>other" },
+    { "he": "ם", "of": "ם", "g": 40, "grp": 4, "hint": "<b>m</b>other" },
+    { "he": "נ", "of": "נ", "g": 50, "grp": 2, "hint": "<b>n</b>ice" },
+    { "he": "ן", "of": "ן", "g": 50, "grp": 2, "hint": "<b>n</b>ice" },
+    { "he": "ס", "of": "ס", "g": 60, "grp": 3, "hint": "<b>s</b>un" },
+    { "he": "ע", "of": "ע", "g": 70, "grp": 0, "ar": "ع" },
+    { "he": "פּ", "of": "פ", "v": 0, "g": 80, "grp": 4, "hint": "<b>p</b>ot" },
+    { "he": "פ", "of": "פ", "v": 1, "g": 80, "grp": 4, "hint": "<b>f</b>un" },
+    { "he": "ף", "of": "ף", "g": 80, "grp": 4, "hint": "<b>f</b>un" },
+    { "he": "צ", "of": "צ", "g": 90, "grp": 3, "ar": "ص" },
+    { "he": "ץ", "of": "ץ", "g": 90, "grp": 3, "ar": "ص" },
+    { "he": "ק", "of": "ק", "g": 100, "grp": 1, "ar": "ق" },
+    { "he": "ר", "of": "ר", "g": 200, "grp": 3, "ar": "ر" },
+    { "he": "שׁ", "of": "שׁ", "g": 300, "grp": 3, "hint": "<b>sh</b>oe" },
+    { "he": "שׂ", "of": "שׂ", "g": 300, "grp": 3, "hint": "<b>s</b>un" },
+    { "he": "תּ", "of": "ת", "v": 0, "g": 400, "grp": 2, "hint": "<b>t</b>op" },
+    { "he": "ת", "of": "ת", "v": 1, "g": 400, "grp": 2, "hint": "<b>th</b>ink" }
+  ],
+  "vowels": [
+    { "hint": "f<b>a</b>ther", "signs": ["Pataḥ", "Qamaṣ", "Ḥaṭaf Pataḥ"] },
+    { "hint": "b<b>e</b>d", "signs": ["Ṣere", "Segol", "Ḥaṭaf Segol"] },
+    { "hint": "s<b>ee</b>", "signs": ["Ḥireq", "Ḥireq + Yod"] },
+    { "hint": "m<b>o</b>re", "signs": ["Ḥolam", "Ḥolam + Waw", "Qamaṣ qaṭan", "Ḥaṭaf Qamaṣ"] },
+    { "hint": "f<b>oo</b>d", "signs": ["Qibbuṣ", "Shureq"] },
+    { "hint": "very short", "signs": ["Shĕwa (vocal)"] }
+  ],
+  "chant": {
+    "he": "צֵרוּפֵי הָאוֹתִיּוֹת",
+    "title": "Ṣerufe HaʾOthiyyoth",
+    "intro": "Chant the letters in these groups. The final forms stay beside their letters.",
+    "lines": [
+      { "he": "אַבּגַּדּ", "tr": "ʾabgad" },
+      { "he": "הַוַּז", "tr": "hawwaz" },
+      { "he": "חִטִּי", "tr": "ḥiṭṭi" },
+      { "he": "כַּ<i>ךְ</i>·לְמַ<i>ם</i>", "tr": "kakh-lĕmam" },
+      { "he": "נַ<i>ן</i>·סַע", "tr": "nan-sa'" },
+      { "he": "פַּ<i>ף</i>·צַ<i>ץ</i>", "tr": "paf-ṣaṣ" },
+      { "he": "קַרְשַׁתּ", "tr": "qarshat" }
+    ]
+  }
+}

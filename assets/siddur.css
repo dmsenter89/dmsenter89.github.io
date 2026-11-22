@@ -722,16 +722,16 @@ html.show-translation .siddur-rubric .siddur-translation {
    is in the layout so other siddur pages keep portrait). Always light;
    "Quiz me" prints a fill-in copy with ruled blanks. */
 @media print {
-  html:has(.cm-poster) {
+  html:has(.cm-poster, .ab-poster) {
     --siddur-bg: #fff; --siddur-fg: #1a1a1a; --siddur-muted: #555; --siddur-border: #ccc;
     --siddur-accent: #7a4a2a; --siddur-sidebar-bg: #f5f2ee; --siddur-highlight: transparent;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
   html:has(.cm-poster) { font-size: 11.4pt; }
-  html:has(.cm-poster) body { background: #fff; }
+  html:has(.cm-poster, .ab-poster) body { background: #fff; }
   .siddur-sidebar, .siddur-menu-toggle, .siddur-sidebar-backdrop { display: none !important; }
-  .siddur-main:has(.cm-poster) { padding: 0; max-width: none; }
+  .siddur-main:has(.cm-poster, .ab-poster) { padding: 0; max-width: none; }
   .siddur-main:has(.cm-poster) > :not(#five-books), #five-books > :not(.cm-poster), .cm-note { display: none; }
   #five-books { margin: 0; }
   .cm-poster { width: auto; }
@@ -785,6 +785,73 @@ html.show-translation .siddur-rubric .siddur-translation {
   user-select: none;
 }
 .siddur-main:has(#cm-quiz:checked) .cm-aid { display: none; }
+
+/* --- ʾAlef-Be poster (print only, Pronunciation page) --- */
+
+/* Two Letter portrait pages, sized in container units (cqi = 1% of the
+   printable width) so the printer's "scale to fit" enlarges it cleanly.
+   Cells are colored by mouth group, like element families. */
+.ab-poster { display: none; }
+@media print {
+  .siddur-main:has(.ab-poster) > :not(.ab-poster) { display: none; }
+  .ab-poster { display: block; container-type: inline-size; color: #1a1a1a; }
+  .ab-page { font-size: 1.9cqi; line-height: 1.2; break-after: page; }
+  .ab-page:last-child { break-after: auto; }
+  .ab-poster [lang="he"] { font-family: "Noto Serif Hebrew", serif; }
+  .ab-poster .g0 { --c: #b5482f; --t: #f8e3dc; }
+  .ab-poster .g1 { --c: #a8740c; --t: #f7ebcf; }
+  .ab-poster .g2 { --c: #44763a; --t: #e1eedb; }
+  .ab-poster .g3 { --c: #2f6690; --t: #dbe8f2; }
+  .ab-poster .g4 { --c: #6e4a8a; --t: #ebe2f1; }
+  .ab-title { margin: 0 0 0.6em; text-align: center; font-size: 2em; font-weight: 700; color: var(--siddur-accent); }
+  .ab-title [lang="he"] { margin-right: 0.4em; }
+
+  .ab-grid { direction: rtl; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.35em; }
+  .ab-cell {
+    direction: ltr;
+    position: relative;
+    aspect-ratio: 10 / 6.5;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--c, #999);
+    border-top-width: 0.3em;
+    border-radius: 0.4em;
+    background: var(--t, #fff);
+  }
+  .ab-g { position: absolute; top: 0.25em; left: 0.4em; font-size: 0.95em; font-weight: 700; color: var(--c); font-variant-numeric: tabular-nums; }
+  .ab-s { position: absolute; top: 0.2em; right: 0.4em; display: grid; justify-items: end; line-height: 1.05; }
+  .ab-s > b { font-size: 1.25em; }
+  .ab-hint { font-size: 0.8em; color: #555; }
+  .ab-hint b { color: #1a1a1a; }
+  .ab-ar { font-size: 1.5em; line-height: 1.1; }
+  .ab-he { font-size: 4em; font-weight: 700; line-height: 1; margin-top: 0.05em; }
+  .ab-desc .ab-he { transform: translateY(-0.2em); }
+  .ab-name { position: absolute; bottom: 0.25em; left: 0; right: 0; text-align: center; font-size: 0.95em; font-weight: 600; }
+  .ab-key { border-style: dashed; border-color: #999; background: none; color: #777; }
+  .ab-key .ab-g, .ab-key .ab-hint { color: #777; }
+  .ab-key .ab-he { font: italic 1.6em sans-serif; }
+
+  .ab-groups { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 0.3em 1.1em; margin: 0.8em 0; padding: 0; font-size: 0.95em; }
+  .ab-groups li::before { content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-right: 0.35em; vertical-align: -0.05em; border-radius: 0.2em; background: var(--t); border: 1px solid var(--c); }
+  .ab-groups [lang="he"] { font-weight: 700; color: var(--c); }
+
+  .ab-vowels { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 0.5em; }
+  .ab-vg { border: 1px solid #ccc; border-radius: 0.4em; padding: 0.25em 0.4em 0.3em; }
+  .ab-vh { text-align: center; font-size: 0.9em; color: #555; }
+  .ab-vh > b { font-size: 1.3em; color: var(--siddur-accent); }
+  .ab-vh b { color: #1a1a1a; }
+  .ab-vs { display: flex; justify-content: center; gap: 0.5em; }
+  .ab-vs > div { display: grid; justify-items: center; }
+  .ab-vm { font-size: 2.4em; line-height: 1.2; }
+  .ab-vn { font-size: 0.75em; color: #555; white-space: nowrap; }
+
+  .ab-intro { text-align: center; color: #555; margin: 0 0 1.5em; }
+  .ab-chant { list-style: none; margin: 0 auto; padding: 0; width: 80%; }
+  .ab-chant li { display: flex; align-items: baseline; justify-content: space-between; gap: 2em; padding: 0.15em 0; border-bottom: 1px dashed #ccc; }
+  .ab-ch { direction: rtl; order: 2; font-size: 6em; font-weight: 700; line-height: 1.4; }
+  .ab-ch i { font-style: normal; color: var(--siddur-accent); }
+  .ab-ct { font-size: 1.1em; color: #999; font-style: italic; }
+}
 
 .siddur-pronunciation-list {
   list-style: none;

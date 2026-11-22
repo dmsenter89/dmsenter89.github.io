@@ -392,6 +392,14 @@ resolved through the same `new SBL(sephardicSchema)` default-merging that
 drift from the actual transliteration behavior. Re-run it any time
 `schema.mjs` changes, or after editing the prose in the generator.
 
+The same page carries a **print-only ʾAlef-Be poster** (`poster: "alefbet"` in
+its front matter → `layouts/_partials/siddur-alefbet-poster.html`, hidden on
+screen, two Letter portrait pages). Names, sounds, groups and vowels come from
+`transliteration.json`; only the cell order, gematria, hint words, Arabic
+letters, vowel grouping and the ṣerufim chant are hand-kept in
+`data/siddur/appendix/alefbet-poster.json`. After regenerating, print the page
+to PDF and check each page still fits.
+
 ## Content source
 
 Hebrew text and translation base material comes from the user's Google Doc

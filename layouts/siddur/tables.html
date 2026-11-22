@@ -14,6 +14,7 @@
 
 <h1 class="siddur-page-title">{{ .Title }}</h1>
 {{ with .Content }}<div class="siddur-prose">{{ . }}</div>{{ end }}
+{{ with .Params.poster }}{{ partial (printf "siddur-%s-poster.html" .) $ }}{{ end }}
 
 {{ range $page.tables }}
 {{ partial "siddur-table.html" . }}

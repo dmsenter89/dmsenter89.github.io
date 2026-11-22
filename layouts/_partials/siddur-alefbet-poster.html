@@ -1,0 +1,65 @@
+{{- /* Print-only ʾAlef-Be poster (two Letter portrait pages), pulled into the
+       Pronunciation page by `poster: "alefbet"` in its front matter. Layout
+       and hints from data/siddur/appendix/alefbet-poster.json; letter names,
+       sounds, groups and vowels from the generated transliteration.json, so the
+       poster can't drift from the siddur's scheme. Hidden on screen. */ -}}
+{{- $p := index hugo.Data.siddur.appendix "alefbet-poster" }}
+{{- $t := hugo.Data.siddur.appendix.transliteration }}
+{{- $letters := dict }}{{ $vowels := dict }}{{ $groups := slice }}
+{{- range $t.tables }}
+  {{- if eq .id "alphabet" }}{{ range .rows }}{{ $letters = merge $letters (dict (index . 0) .) }}{{ end }}{{ end }}
+  {{- if eq .id "vowels" }}{{ range .rows }}{{ $vowels = merge $vowels (dict (index . 1) .) }}{{ end }}{{ end }}
+  {{- if eq .id "groups" }}{{ $groups = .rows }}{{ end }}
+{{- end }}
+
+<p><button type="button" class="cm-printbtn" onclick="print()">Print ʾAlef-Be poster</button></p>
+<style>@page { size: letter portrait; margin: 0.4in; }</style>
+
+<div class="ab-poster" aria-hidden="true">
+  <section class="ab-page">
+    <header class="ab-title"><span lang="he">אָלֶף בֵּי</span> The ʾAlef-Be</header>
+    <div class="ab-grid">
+      {{- range $p.cells }}
+      {{- $r := index $letters .of }}{{ $n := index $r 1 }}{{ $w := index $r 2 }}
+      {{- if isset . "v" }}{{ $n = index (split $n " / ") (int .v) }}{{ $w = index (split $w " / ") (int .v) }}{{ end }}
+      <div class="ab-cell g{{ .grp }}{{ if in "ךןףץק" .he }} ab-desc{{ end }}">
+        <span class="ab-g">{{ .g }}</span>
+        <span class="ab-s"><b>{{ $w }}</b>{{ with .ar }}<span class="ab-ar" lang="ar">{{ . }}</span>{{ else }}<span class="ab-hint">{{ .hint | safeHTML }}</span>{{ end }}</span>
+        <span class="ab-he" lang="he">{{ .he }}</span>
+        <span class="ab-name">{{ $n }}</span>
+      </div>
+      {{- end }}
+      <div class="ab-cell ab-key">
+        <span class="ab-g">value</span>
+        <span class="ab-s"><b>sound</b><span class="ab-hint">say it like</span></span>
+        <span class="ab-he">key</span>
+        <span class="ab-name">name</span>
+      </div>
+    </div>
+    <ul class="ab-groups">
+      {{- range $i, $g := $groups }}<li class="g{{ $i }}"><span lang="he">{{ index $g 0 }}</span> {{ index $g 1 | safeHTML }}</li>{{ end }}
+    </ul>
+    <div class="ab-vowels">
+      {{- range $p.vowels }}
+      <div class="ab-vg">
+        <div class="ab-vh"><b>{{ index (index $vowels (index .signs 0)) 2 }}</b> {{ .hint | safeHTML }}</div>
+        <div class="ab-vs">
+          {{- range .signs }}{{ $v := index $vowels . }}
+          <div><span class="ab-vm" lang="he">א{{ index $v 0 }}</span><span class="ab-vn">{{ index $v 1 }}</span></div>
+          {{- end }}
+        </div>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  {{- with $p.chant }}
+  <section class="ab-page">
+    <header class="ab-title"><span lang="he">{{ .he }}</span> {{ .title }}</header>
+    <p class="ab-intro">{{ .intro }}</p>
+    <ol class="ab-chant">
+      {{- range .lines }}<li><span class="ab-ch" lang="he">{{ .he | safeHTML }}</span><span class="ab-ct">{{ .tr }}</span></li>{{ end }}
+    </ol>
+  </section>
+  {{- end }}
+</div>
