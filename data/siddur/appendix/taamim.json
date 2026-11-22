@@ -2,6 +2,100 @@
   "title": "Ṭĕ'amim",
   "sections": [
     {
+      "id": "how-they-work",
+      "title": "How the Ṭĕ'amim Work",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "grammar-punctuation",
+          "hebrewLead": "פיסוק ולא נגינה בלבד.",
+          "lead": "Punctuation First.",
+          "hebrew": "הטעמים אינם נגינה בלבד, אלא קודם כול סימני פיסוק. כמעט על כל מילה במקרא, או על כל צירוף מילים המחוברות במקף, יש טעם אחד, והוא מורה אם להפסיק אחריה או להמשיך אל המילה שאחריה. הנגינה רק משמיעה את ההפסקות לאוזן, כדי שהשומע ידע היכן מתחיל כל עניין והיכן הוא נגמר. הקורא שלא כפיסוק הטעמים, אף אם קרא כל מילה כהלכתה, עלול לשנות את העניין. וכך דרשו על קריאת התורה בימי עזרא ונחמיה: ״וַיָּבִינוּ בַּמִּקְרָא״ – זֶה פִּיסּוּק טְעָמִים; ויש מי שסובר שפיסוק טעמים דאורייתא הוא. (נדרים לז ע״ב)",
+          "translation": "In English the ṭĕ'amim usually get called \"trope\" or \"cantillation\", as if they were just music. They're punctuation first. Nearly every word in the Tanakh (or every group of words joined by a maqaf) carries one ta'am, and it tells you whether to pause after that word or run straight on into the next. The melody only makes those pauses audible, so the listener can hear where each phrase begins and ends. Read with the wrong breaks and you can say every word correctly and still change the meaning. The Gemara reads this into the public Torah reading in the days of 'Ezra and Nĕḥemya: \"and they understood the reading\" is the dividing of the ṭĕ'amim (pissuq ṭĕ'amim), and one view there holds that this phrasing is itself Torah law. (Nĕdharim 37b)"
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-kinds",
+          "hebrewLead": "מפסיק ומשרת.",
+          "lead": "Dividers and Servants.",
+          "hebrew": "כל טעם הוא מפסיק או משרת (ויש שקוראים לו מחבר). המפסיק מורה על הפסק אחרי מילתו, והמשרת מחבר את מילתו אל שאחריה, כעין לגאטו בנגינה. המשרת אינו עומד לעצמו, אלא משמש את המפסיק שאחריו, וניגונו תלוי בו. ברשימת הטעמים שלמטה המשרתים הם שופר הולך (פעמיים), אזלא, שופר מהופך, דרגא ומאריך, והם מודפסים בגוון בהיר; כל השאר מפסיקים.",
+          "translation": "Every ta'am is either a disjunctive (mafsiq, \"divider\"), marking a pause after its word, or a conjunctive (mĕshareth, \"servant\", also called mĕḥabber, \"joiner\"), tying its word to the next one like a slur in music. A conjunctive never stands on its own. It serves the disjunctive that follows it, and its tune depends on which one that is. In the For Torah list below, the conjunctives are shofar holekh (twice), ʾazla, shofar mĕhuppakh, darga and maʾarikh, printed in a lighter shade. Everything else is a disjunctive."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-levels",
+          "hebrewLead": "ארבע מדרגות.",
+          "lead": "Four Levels of Pause.",
+          "hebrew": "המפסיקים נחלקים לארבע מדרגות, ודרכם לחלק לשניים. סוף פסוק חותם את הפסוק, והאתנח מחלק אותו לשני חצאים. כל חצי נחלק שוב במפסיק החזק ביותר שבו, ממדרגה שנייה, וכל חלק כזה שוב, במפסיק ממדרגה שלישית, עד שכל עניין הוא מילה או מילים מעטות. וכל שהמדרגה גבוהה יותר, ההפסק ארוך יותר. ולרוב המפסיקים יש מפסיק קבוע שבא לפניהם, ממדרגה נמוכה מהם: טרחא לפני סוף פסוק ואתנח, תביר לפני טרחא, קדמא לפני זקף, וזרקא לפני סגולתא. לכן הם חוזרים ובאים באותו סדר.",
+          "translation": "Disjunctives come in four strengths, and they work by halving. Sof pasuq ends the verse, and ʾathnaḥ splits it into two halves. Each half splits again at its strongest break, a second-level disjunctive, and each of those pieces splits again at a third-level one, until every phrase is a word or a few words long. The higher the level, the longer the pause. Most disjunctives also have a regular partner that comes just before them, one level down: ṭarḥa before sof pasuq and ʾathnaḥ, tĕvir before ṭarḥa, qadma before zaqef, zarqa before sĕgolta. That's why they keep turning up in the same order."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-names",
+          "hebrewLead": "שמות אחרים.",
+          "lead": "Other Names.",
+          "hebrew": "השמות שכאן הם שמות הספרדים. לכמה מן הטעמים יש שמות אחרים במסורות אחרות, ויש שמות שמתחלפים: הקדמא שלנו היא הפשטא של האשכנזים, והאזלא שלנו היא הקדמא שלהם. <a href=\"https://he.wikipedia.org/wiki/טעמי_המקרא\">בוויקיפדיה</a> יש פירוט של השמות בכל מסורת.",
+          "translation": "The names here are the Sephardi ones. Some ṭĕ'amim go by other names in other traditions, and a few names even trade places: our qadma is the Ashkenazi pashṭa, and our ʾazla is the Ashkenazi qadma. <a href=\"https://en.wikipedia.org/wiki/Hebrew_cantillation#Names_and_shapes_of_the_te&#39;amim\">Wikipedia</a> has a table of the names in each tradition."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-level-1",
+          "hebrewLead": "מדרגה ראשונה.",
+          "lead": "First Level.",
+          "hebrew": "סוף פסוק, בסוף הפסוק; ואתנח, ההפסק הגדול שבאמצעו.",
+          "translation": "Sof pasuq (\"end of verse\") marks the end of the verse, and ʾathnaḥ (\"rest\") its middle, the biggest break inside it."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-level-2",
+          "hebrewLead": "מדרגה שנייה.",
+          "lead": "Second Level.",
+          "hebrew": "זקף קטון, המפסיק הרגיל במדרגה זו; זקף גדול, במקום זקף קטון כשמילתו עומדת לעצמה; טרחא, ההפסק האחרון לפני סוף פסוק או אתנח; סגולתא, הפסק חזק יותר בחציו הראשון של פסוק ארוך; ושלשלת, במקום סגולתא כשמילתה עומדת לעצמה, בראש הפסוק (ארבע פעמים בתורה).",
+          "translation": "Zaqef qaṭon is the usual second-level break, and zaqef gadhol takes its place when its word is a phrase on its own. Ṭarḥa is the last break before sof pasuq or ʾathnaḥ. Sĕgolta is a stronger break in the first half of a long verse, and shalsheleth (\"chain\") takes its place when its word is a phrase on its own, at the very start of a verse (four times in the Torah)."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-level-3",
+          "hebrewLead": "מדרגה שלישית.",
+          "lead": "Third Level.",
+          "hebrew": "רביע, המפסיק הרגיל במדרגה זו; זרקא, לפני סגולתא; קדמא, לפני זקף קטון; תרי קדמין, קדמא כפולה במילה שאינה מוטעמת בהברה האחרונה: אחת בסוף המילה כדרכה, ואחת על ההברה המוטעמת; יתיב, במקום קדמא כשמילתו עומדת לעצמה; ותביר, לפני טרחא.",
+          "translation": "Rĕvia' is the usual third-level break. Zarqa comes before sĕgolta, and qadma before zaqef qaṭon. Tĕre qadmin (\"two qadmas\") is qadma written twice, on a word that isn't stressed on its last syllable: one mark at the end of the word, where qadma always sits, and one on the stressed syllable. Yĕthiv replaces qadma when its word is a phrase on its own. Tĕvir (\"break\") comes before ṭarḥa."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-level-4",
+          "hebrewLead": "מדרגה רביעית.",
+          "lead": "Fourth Level.",
+          "hebrew": "פזר גדול, תלשא וגריש, הבאים יחד, לרוב בסדר הזה, סמוך לראש חצי פסוק ארוך; שני גרישין, במקום גריש כשאין לפניו אזלא והמילה מוטעמת בהברה האחרונה; שופר הולך ואחריו פסק (הקו הזקוף), שהוא מפסיק ולא משרת, לפני רביע; וקרני פרה, במקום פזר גדול (פעם אחת בתורה).",
+          "translation": "Pazer gadhol, talsa and gĕrish cluster together, usually in that order, near the start of a long half-verse. Shĕne gĕrishin (\"two gĕrishes\") replaces gĕrish when no ʾazla comes before it and the word is stressed on its last syllable. Shofar holekh followed by a paseq, the upright line after the word, is a disjunctive, not a conjunctive, and comes before rĕvia'. Qarne fara (\"cow's horns\") can stand in for pazer gadhol (once in the Torah)."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-conjunctives",
+          "hebrewLead": "המשרתים.",
+          "lead": "The Conjunctives.",
+          "hebrew": "מאריך, לפני סוף פסוק וטרחא, ולפעמים לפני תביר ומפסיקים אחרים; שופר מהופך, לפני קדמא; דרגא, לפני תביר; שופר הולך, לפני רוב שאר המפסיקים; אזלא, לפני גריש ולפני משרתים אחדים; תרצה, לפני משרתים אחדים; וירח בן יומו, לפני קרני פרה (פעם אחת בתורה). ויש עוד סימן, תרי טעמי, כעין מאריך כפול, ונחלקו אם הוא משרת נוסף או בא לפעמים במקום תביר.",
+          "translation": "Maʾarikh (\"lengthener\") comes before sof pasuq and ṭarḥa, and sometimes before tĕvir and other disjunctives. Shofar mĕhuppakh comes before qadma, darga before tĕvir, and shofar holekh before most of the other disjunctives. ʾAzla comes before gĕrish and before some conjunctives, tirṣa before some conjunctives, and yeraḥ ben yomo (\"one-day-old moon\") before qarne fara (once in the Torah). One more sign, tĕre ṭa'ame, looks like a doubled maʾarikh; the authorities disagree whether it's another conjunctive or an occasional stand-in for tĕvir."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-phrases",
+          "hebrewLead": "צירופים קבועים.",
+          "lead": "Common Phrases.",
+          "hebrew": "מפני שלכל מפסיק משרתים משלו ומפסיק קבוע לפניו, הטעמים מצטרפים לצירופים קבועים, ולכל צירוף ניגון משלו: מאריך טרחא מאריך סוף פסוק; מאריך טרחא שופר הולך אתנח; שופר מהופך קדמא שופר הולך זקף קטון; דרגא תביר מאריך טרחא; שופר הולך זרקא שופר הולך סגולתא; שופר הולך ופסק, שופר הולך רביע; פזר גדול, תלשא, אזלא גריש. כל צירוף יכול לבוא גם בקיצור, בלי משרת אחד או יותר.",
+          "translation": "Since each disjunctive has its own servants and its own partner before it, the ṭĕ'amim fall into a handful of stock phrases, each with its own tune. Learn these and most verses start to read themselves: maʾarikh ṭarḥa maʾarikh sof pasuq; maʾarikh ṭarḥa shofar holekh ʾathnaḥ; shofar mĕhuppakh qadma shofar holekh zaqef qaṭon; darga tĕvir maʾarikh ṭarḥa; shofar holekh zarqa shofar holekh sĕgolta; shofar holekh-paseq shofar holekh rĕvia'; pazer gadhol, talsa, ʾazla gĕrish. Any of them can come shorter, with one or more conjunctives left out."
+        },
+        {
+          "type": "rubric",
+          "id": "grammar-example",
+          "hebrewLead": "לדוגמה.",
+          "lead": "An Example.",
+          "hebrew": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃ האתנח שבתיבת אלהים מחלק את הפסוק לשניים, וכל חצי נחלק שוב בטרחא שבו: ״בראשית״ לעצמה, ו״ברא אלהים״ יחד; ״את השמים״ לעצמם, ו״ואת הארץ״ לעצמם. החצי הראשון הוא טרחא שופר הולך אתנח, והשני מאריך טרחא מאריך סוף פסוק.",
+          "translation": "In בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃, the ʾathnaḥ on ʾĕlohim splits the verse into \"In the beginning God created\" and \"the heavens and the earth\". Each half splits once more at its ṭarḥa: bĕreshith | bara ʾĕlohim, and ʾeth hashshamayim | wĕʾeth haʾareṣ. The first half is ṭarḥa shofar holekh ʾathnaḥ, the second maʾarikh ṭarḥa maʾarikh sof pasuq: two of the common phrases above."
+        }
+      ]
+    },
+    {
       "id": "for-torah",
       "title": "For Torah",
       "audio": "/siddur/audio/taamim-torah.mp3",
@@ -9,7 +103,7 @@
         {
           "type": "hebrew",
           "id": "taamim-torah-list",
-          "hebrew": "זַרְקָ֘א שׁוֹפָר־הוֹלֵ֣ךְ סְגוֹלְתָּ֒א שׁוֹפָר־הוֹלֵ֣ךְ רְבִ֗יעַ פָּזֶר־גָּד֡וֹל תַּ֠לְשָׂא אַזְלָ֨א גְּרִ֜ישׁ שְׁנֵי־גְרִישִׁ֞ין זָקֵף־גָּד֕וֹל ‏שׁוֹפָר־מְהֻפָּ֤ךְ קַדְמָא֙ זָקֵף־קָט֔וֹן דַּרְגָּ֧א תְּבִ֛יר מַאֲרִ֥יךְ טַרְחָ֖א אַתְנָ֑ח  יְ֚תִיב פָּסֵ֣ק׀ תְּרֵ֨י־קַדְמִין֙  שַׁלְשֶׁ֓לֶת סוֹף־פָּסֽוּק׃"
+          "hebrew": "זַרְקָ֘א <span class=\"taam-conj\">שׁוֹפָר־הוֹלֵ֣ךְ</span> סְגוֹלְתָּ֒א <span class=\"taam-conj\">שׁוֹפָר־הוֹלֵ֣ךְ</span> רְבִ֗יעַ פָּזֶר־גָּד֡וֹל תַּ֠לְשָׂא <span class=\"taam-conj\">אַזְלָ֨א</span> גְּרִ֜ישׁ שְׁנֵי־גְרִישִׁ֞ין זָקֵף־גָּד֕וֹל ‏<span class=\"taam-conj\">שׁוֹפָר־מְהֻפָּ֤ךְ</span> קַדְמָא֙ זָקֵף־קָט֔וֹן <span class=\"taam-conj\">דַּרְגָּ֧א</span> תְּבִ֛יר <span class=\"taam-conj\">מַאֲרִ֥יךְ</span> טַרְחָ֖א אַתְנָ֑ח  יְ֚תִיב פָּסֵ֣ק׀ תְּרֵ֨י־קַדְמִין֙  שַׁלְשֶׁ֓לֶת סוֹף־פָּסֽוּק׃"
         }
       ]
     },

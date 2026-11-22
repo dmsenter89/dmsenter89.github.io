@@ -115,12 +115,12 @@
 </nav>
 {{- else if eq .type "hebrew" }}
 <div class="siddur-item siddur-hebrew-only" id="{{ .id }}">
-  <p class="siddur-hebrew-static" lang="he" dir="rtl">{{ .hebrew }}</p>
+  <p class="siddur-hebrew-static" lang="he" dir="rtl">{{ .hebrew | safeHTML }}</p>
 </div>
 {{- else if eq .type "rubric" }}
 <p class="siddur-item siddur-rubric" id="{{ .id }}">
-  <span class="siddur-hebrew" lang="he" dir="rtl">{{ with .hebrewLead }}<strong>{{ . }}</strong> {{ end }}{{ .hebrew }}</span>
-  <span class="siddur-translation">{{ with .lead }}<strong>{{ . }}</strong> {{ end }}{{ .translation }}</span>
+  <span class="siddur-hebrew" lang="he" dir="rtl">{{ with .hebrewLead }}<strong>{{ . }}</strong> {{ end }}{{ .hebrew | safeHTML }}</span>
+  <span class="siddur-translation">{{ with .lead }}<strong>{{ . }}</strong> {{ end }}{{ .translation | safeHTML }}</span>
 </p>
 {{- else if .parts }}
 {{- /* A text item split into "parts": one paragraph whose pieces may carry

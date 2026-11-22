@@ -338,6 +338,10 @@ html.show-translation .siddur-translation { display: block; }
   font-family: "SBL BibLit", "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
   font-size: 1.95rem;
 }
+/* Conjunctives (mĕsharĕthim) set lighter, so the disjunctives -- the breaks
+   that carry the verse's grammar -- stand out (the "Dividers and Servants"
+   rubric above the list says so). */
+#taamim-torah-list .taam-conj { color: var(--siddur-muted); }
 
 /* Rubrics are set in the accent colour, upright, with a rule down the
    leading edge -- the traditional "red letter" treatment. Transliteration
@@ -918,6 +922,8 @@ html.show-translation .siddur-rubric .siddur-translation {
      of them (Hălakha, Ṭĕ'amim) glued together can't fit a page, so Chrome
      breaks after the title instead, leaving it alone on a blank page. */
   .siddur-rubric:has(+ .siddur-rubric) { break-after: auto; }
+  /* Ṭĕ'amim: the For Torah heading and its list print together, on a fresh page. */
+  .siddur-section:has(#taamim-torah-list) { break-before: page; break-inside: avoid; }
   .siddur-prose { margin: 0 0 1em; padding-inline-start: 0.6em; border-inline-start: 2px solid var(--siddur-accent); }
   .siddur-prose p { margin: 0 0 0.4em; }
   .siddur-rubric .siddur-hebrew { font-size: 9.5pt; padding-inline-start: 0.6em; border-inline-start: 2px solid var(--siddur-accent); }
