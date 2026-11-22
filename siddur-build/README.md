@@ -400,6 +400,16 @@ letters, vowel grouping and the ṣerufim chant are hand-kept in
 `data/siddur/appendix/alefbet-poster.json`. After regenerating, print the page
 to PDF and check each page still fits.
 
+**Daily > For Toddlers** also prints (`poster: "toddler"` →
+`layouts/_partials/siddur-toddler-poster.html`, hooked into `single.html` the
+same way): a two-column page like a printed siddur, one Letter portrait page
+per display option that's on (Hebrew, Translit, English; all three if none
+is). The text comes from the chapter's own sections, so it can't drift. The
+chapter's top-level `poster` field holds the header, the Sukka 42a quote,
+the print order of the sections, their Hebrew headings, and `col` (which
+section starts the second column). The Hebrew page is nearly full, so after
+adding anything print all three copies to PDF and check that each is one page.
+
 ## Content source
 
 Hebrew text and translation base material comes from the user's Google Doc

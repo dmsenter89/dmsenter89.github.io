@@ -1,0 +1,15 @@
+{{- /* One item of a print poster, in a single display mode.
+       Params: dict "item" (a chapter item) "mode" ("he" | "tr" | "en").
+       Rubrics print in Hebrew only on the Hebrew copy, like on screen;
+       includes resolve the same way siddur-item.html does. */ -}}
+{{- $i := .item }}{{ $m := .mode }}
+{{- if eq $i.type "include" }}
+  {{- $d := hugo.Data.siddur }}{{ range split $i.ref "/" }}{{ $d = index $d . }}{{ end }}
+  {{- range $d.sections }}{{ if eq .id $i.sectionId }}{{ range .items }}
+    {{- if or (not $i.itemIds) (in $i.itemIds .id) }}{{ partial "siddur-poster-item.html" (dict "item" . "mode" $m) }}{{ end }}
+  {{- end }}{{ end }}{{ end }}
+{{- else if eq $i.type "rubric" }}
+<p class="tp-rubric">{{ if eq $m "he" }}{{ $i.hebrew }}{{ else }}{{ $i.translation }}{{ end }}</p>
+{{- else if eq $i.type "text" }}
+<p class="tp-text">{{ index $i (index (dict "he" "hebrew" "tr" "translit" "en" "translation") $m) }}</p>
+{{- end }}

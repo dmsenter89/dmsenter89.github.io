@@ -14,9 +14,9 @@
         {
           "type": "text",
           "id": "hamotzi",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, הַמּוֹצִיא לֶֽחֶם מִן הָאָֽרֶץ:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, הַמּוֹצִיא לֶֽחֶם מִן הָאָֽרֶץ׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who brings forth bread from the earth.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, hammoṣiʾ leḥem mīn haʾareṣ:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, hammoṣiʾ leḥem mīn haʾareṣ."
         },
         {
           "type": "rubric",
@@ -27,9 +27,9 @@
         {
           "type": "text",
           "id": "mezonot",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא מִינֵי מְזוֹנוֹת:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא מִינֵי מְזוֹנוֹת׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates the many kinds of food.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine mĕzonoth:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine mĕzonoth."
         },
         {
           "type": "rubric",
@@ -40,9 +40,9 @@
         {
           "type": "text",
           "id": "gefen",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הַגֶּפֶן:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הַגֶּפֶן׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates the fruit of the vine.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haggefen:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haggefen."
         },
         {
           "type": "rubric",
@@ -53,9 +53,9 @@
         {
           "type": "text",
           "id": "etz",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הָעֵץ:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הָעֵץ׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates the fruit of the tree.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri ha'eṣ:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri ha'eṣ."
         },
         {
           "type": "rubric",
@@ -66,9 +66,9 @@
         {
           "type": "text",
           "id": "adama",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הָאֲדָמָה:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְרִי הָאֲדָמָה׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates the fruit of the ground.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haʾădhama:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haʾădhama."
         },
         {
           "type": "rubric",
@@ -79,9 +79,9 @@
         {
           "type": "text",
           "id": "shehakol",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, by whose word all things came to be.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, shehakkol nihya bidhvaro:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, shehakkol nihya bidhvaro."
         }
       ]
     },
@@ -98,9 +98,9 @@
         {
           "type": "text",
           "id": "atzei-vesamim",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עֲצֵי בְשָׂמִים:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עֲצֵי בְשָׂמִים׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates fragrant trees.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ 'ăṣe vĕsamim:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ 'ăṣe vĕsamim."
         },
         {
           "type": "rubric",
@@ -111,9 +111,9 @@
         {
           "type": "text",
           "id": "isvei-vesamim",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עִשְׂבֵּי בְשָׂמִים:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עִשְׂבֵּי בְשָׂמִים׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates fragrant herbs.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ 'isbe vĕsamim:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ 'isbe vĕsamim."
         },
         {
           "type": "rubric",
@@ -124,9 +124,9 @@
         {
           "type": "text",
           "id": "minei-vesamim",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא מִינֵי בְשָׂמִים:",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא מִינֵי בְשָׂמִים׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates kinds of fragrance.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine vĕsamim:"
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine vĕsamim."
         }
       ]
     }

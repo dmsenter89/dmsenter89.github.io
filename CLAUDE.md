@@ -150,7 +150,8 @@ existing rows rather than a new row. Details in `siddur-build/README.md`.
 
 Printable posters are print CSS, not PDFs: the Ḥumash Map overview (shown on
 screen, prints as one Letter landscape page) and the print-only ʾAlef-Be
-poster on the Pronunciation page (two Letter portrait pages). Each page sets
+poster on the Pronunciation page (two Letter portrait pages), and the For
+Toddlers page (one Letter portrait page per display option that's on). Each page sets
 its own `@page` size inline, so other siddur pages stay portrait. Letter
 portrait is the default for new printables (the homeschool standard; larger
 sizes come from the printer's scaling). After changing one, print it to PDF

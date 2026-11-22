@@ -1,5 +1,34 @@
 {
   "title": "For Toddlers",
+  "poster": {
+    "_comment": "Print-only one-page copy (layouts/_partials/siddur-toddler-poster.html), one page per display option that's on. 'order' lists this file's section ids in print order, with a Hebrew heading for the Hebrew copy; 'col' starts the second column.",
+    "he": "תפלות לילדים קטנים",
+    "quote": {
+      "he": "קָטָן הַיּוֹדֵעַ לְדַבֵּר, אָבִיו מְלַמְּדוֹ תּוֹרָה וּקְרִיאַת שְׁמַע.",
+      "en": "When a child knows how to speak, his father teaches him Torah and the Shĕma'.",
+      "ref": "Sukka 42a",
+      "heRef": "סוכה מב ע״א"
+    },
+    "order": [
+      {
+        "id": "morning",
+        "he": "בבוקר"
+      },
+      {
+        "id": "evening",
+        "he": "בערב"
+      },
+      {
+        "id": "meal-bread",
+        "he": "סעודה עם לחם",
+        "col": true
+      },
+      {
+        "id": "meal-other",
+        "he": "שאר מאכלים"
+      }
+    ]
+  },
   "sections": [
     {
       "id": "evening",
@@ -82,6 +111,87 @@
           "translation": "May He who makes peace in His heights, in His compassion make peace for us and for all His people Israel; and say: Amen.",
           "audio": "https://www.learntefillah.com/wp-content/uploads/2020/09/K2-Ose-Shalom.mp3",
           "translit": "'oseh shalom bimromaw, huʾ bĕraḥămaw ya'ăseh shalom 'alenu, wĕ'al kol 'ammo yisraʾel, wĕʾimru ʾamen."
+        }
+      ]
+    },
+    {
+      "id": "meal-bread",
+      "title": "A Meal with Bread",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "toddler-wash-rubric",
+          "hebrew": "מברכים ואחר כך נוטלים ידיים",
+          "translation": "Say the bĕrakha first, then wash your hands:"
+        },
+        {
+          "type": "include",
+          "ref": "blessings/handwashing",
+          "sectionId": "netilat-yadayim-blessing",
+          "itemIds": [
+            "netilat-yadayim-bracha"
+          ]
+        },
+        {
+          "type": "rubric",
+          "id": "toddler-bread-rubric",
+          "hebrew": "על הלחם",
+          "translation": "Over the bread:"
+        },
+        {
+          "type": "include",
+          "ref": "blessings/blessings-on-enjoyments",
+          "sectionId": "blessings-before-eating",
+          "itemIds": [
+            "hamotzi"
+          ]
+        },
+        {
+          "type": "rubric",
+          "id": "toddler-berikh-rubric",
+          "hebrew": "אחרי האכילה ילדים קטנים אומרים (ברכות מ ע״ב, בלשון הקודש כתרגום שטיינזלץ)",
+          "translation": "After eating, young children say this short Birkath HaMazon (Bĕrakhoth 40b, in Steinsaltz's Hebrew):"
+        },
+        {
+          "type": "text",
+          "id": "toddler-berikh",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲדוֹנוֹ שֶׁל הַלֶּחֶם הַזֶּה׃",
+          "translation": "Blessed are You, Adhonay our God, King of the universe, Master of this bread.",
+          "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, ʾădhono shel halleḥem hazzeh."
+        }
+      ]
+    },
+    {
+      "id": "meal-other",
+      "title": "Other Food",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "toddler-shehakol-rubric",
+          "hebrew": "לפני האכילה",
+          "translation": "Before eating:"
+        },
+        {
+          "type": "include",
+          "ref": "blessings/blessings-on-enjoyments",
+          "sectionId": "blessings-before-eating",
+          "itemIds": [
+            "shehakol"
+          ]
+        },
+        {
+          "type": "rubric",
+          "id": "toddler-nefashot-rubric",
+          "hebrew": "אחרי האכילה",
+          "translation": "After eating:"
+        },
+        {
+          "type": "include",
+          "ref": "blessings/blessings-after-eating/other-foods",
+          "sectionId": "borei-nefashot",
+          "itemIds": [
+            "borei-nefashot"
+          ]
         }
       ]
     }

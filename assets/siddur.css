@@ -722,16 +722,16 @@ html.show-translation .siddur-rubric .siddur-translation {
    is in the layout so other siddur pages keep portrait). Always light;
    "Quiz me" prints a fill-in copy with ruled blanks. */
 @media print {
-  html:has(.cm-poster, .ab-poster) {
+  html:has(.cm-poster, .ab-poster, .tp-poster) {
     --siddur-bg: #fff; --siddur-fg: #1a1a1a; --siddur-muted: #555; --siddur-border: #ccc;
     --siddur-accent: #7a4a2a; --siddur-sidebar-bg: #f5f2ee; --siddur-highlight: transparent;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
   html:has(.cm-poster) { font-size: 11.4pt; }
-  html:has(.cm-poster, .ab-poster) body { background: #fff; }
+  html:has(.cm-poster, .ab-poster, .tp-poster) body { background: #fff; }
   .siddur-sidebar, .siddur-menu-toggle, .siddur-sidebar-backdrop { display: none !important; }
-  .siddur-main:has(.cm-poster, .ab-poster) { padding: 0; max-width: none; }
+  .siddur-main:has(.cm-poster, .ab-poster, .tp-poster) { padding: 0; max-width: none; }
   .siddur-main:has(.cm-poster) > :not(#five-books), #five-books > :not(.cm-poster), .cm-note { display: none; }
   #five-books { margin: 0; }
   .cm-poster { width: auto; }
@@ -851,6 +851,37 @@ html.show-translation .siddur-rubric .siddur-translation {
   .ab-ch { direction: rtl; order: 2; font-size: 6em; font-weight: 700; line-height: 1.4; }
   .ab-ch i { font-style: normal; color: var(--siddur-accent); }
   .ab-ct { font-size: 1.1em; color: #999; font-style: italic; }
+}
+
+/* --- For Toddlers page (print only) --- */
+
+/* One Letter portrait page per display option that's on (none on: all
+   three), two columns like a printed siddur page; the Hebrew copy runs
+   right to left, so its first column is on the right. */
+.tp-poster { display: none; }
+.tp-hint { font-size: 0.85rem; color: var(--siddur-muted); }
+@media print {
+  .siddur-main:has(.tp-poster) > :not(.tp-poster) { display: none; }
+  .tp-poster { display: block; color: #1a1a1a; font-size: 12pt; line-height: 1.35; }
+  .tp-page { display: none; break-before: page; }
+  html.show-hebrew .tp-he, html.show-translit .tp-tr, html.show-translation .tp-en,
+  html:not(.show-hebrew, .show-translit, .show-translation) .tp-page { display: block; }
+  .tp-head { display: flex; justify-content: space-between; padding-bottom: 0.25em; border-bottom: 1.5px solid var(--siddur-accent); font-weight: 700; color: var(--siddur-accent); font-variant: small-caps; letter-spacing: 0.04em; }
+  .tp-head [lang="he"], .tp-he { font-family: "Noto Serif Hebrew", serif; }
+  .tp-quote { margin: 0.6em 0 1em; text-align: center; font-style: italic; color: #444; }
+  .tp-quote cite { font-size: 0.8em; font-style: normal; color: #777; }
+  .tp-cols { columns: 2; column-gap: 2.2em; column-rule: 1px solid #bbb; }
+  .tp-sec { break-inside: avoid; margin-bottom: 1.2em; }
+  .tp-sec:last-child { margin-bottom: 0; }
+  .tp-col { break-before: column; }
+  .tp-sec h2 { margin: 0 0 0.4em; text-align: center; font-size: 1em; font-variant: small-caps; letter-spacing: 0.08em; color: var(--siddur-accent); }
+  .tp-rubric { margin: 0.5em 0 0.1em; font-size: 0.85em; font-style: italic; color: #555; }
+  .tp-text { margin: 0 0 0.45em; font-size: 1.25em; }
+  .tp-he .tp-text { font-size: 1.5em; line-height: 1.5; text-align: justify; }
+  .tp-he .tp-rubric, .tp-he .tp-quote { font-style: normal; }
+  .tp-he .tp-quote { font-size: 1.3em; }
+  .tp-he .tp-sec h2 { font-size: 1.3em; }
+  .tp-tr .tp-text { font-style: italic; }
 }
 
 .siddur-pronunciation-list {

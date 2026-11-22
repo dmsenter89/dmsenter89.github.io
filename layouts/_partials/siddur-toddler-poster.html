@@ -1,0 +1,27 @@
+{{- /* Print-only one-page copy of For Toddlers, two columns like a printed
+       siddur page. One copy per display mode; the print CSS shows only the
+       copies whose toggle (show-hebrew / show-translit / show-translation)
+       is on, so each prints on its own Letter portrait page. Text comes from
+       the chapter's sections; heading, quote and order from its "poster". */ -}}
+{{- $c := . }}{{ $p := .poster }}
+<p><button type="button" class="cm-printbtn" onclick="print()">Print toddler page</button> <span class="tp-hint">One page for each display option that's on.</span></p>
+<style>@page { size: letter portrait; margin: 0.45in; }</style>
+<div class="tp-poster" aria-hidden="true">
+  {{- range $m := slice "he" "tr" "en" }}
+  {{- $he := eq $m "he" }}
+  <section class="tp-page tp-{{ $m }}"{{ if $he }} dir="rtl" lang="he"{{ end }}>
+    <header class="tp-head"><span>Siddur: {{ $c.title }}</span><span lang="he" dir="rtl">{{ $p.he }}</span></header>
+    <p class="tp-quote">{{ if $he }}{{ $p.quote.he }} <cite>({{ $p.quote.heRef }})</cite>{{ else }}{{ $p.quote.en }} <cite>({{ $p.quote.ref }})</cite>{{ end }}</p>
+    <div class="tp-cols">
+      {{- range $p.order }}{{ $o := . }}
+      {{- range $c.sections }}{{ if eq .id $o.id }}
+      <div class="tp-sec{{ if $o.col }} tp-col{{ end }}">
+        <h2>{{ if $he }}{{ $o.he }}{{ else }}{{ .title }}{{ end }}</h2>
+        {{- range .items }}{{ partial "siddur-poster-item.html" (dict "item" . "mode" $m) }}{{ end }}
+      </div>
+      {{- end }}{{ end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
