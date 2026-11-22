@@ -8,8 +8,8 @@
         {
           "type": "rubric",
           "id": "rubric-1",
-          "hebrew": "על הלחם מברך",
-          "translation": "Over bread, say:"
+          "hebrew": "🍞 על הלחם מברך",
+          "translation": "🍞 Over bread, say:"
         },
         {
           "type": "text",
@@ -19,10 +19,84 @@
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, hammoṣiʾ leḥem mīn haʾareṣ."
         },
         {
+          "type": "expandable",
+          "id": "what-is-bread",
+          "label": "What counts as bread?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "bread-1",
+              "hebrewLead": "מיני חיטים ושעורים.",
+              "lead": "Wheat and Barley.",
+              "hebrew": "אין פת אלא ממין החיטים וממין השעורים. וכשטוחנין אחד מהן ולשין את קמחו ואופין אותו, נקרא פת (רמב״ם ברכות ג:א).",
+              "translation": "Only species of wheat and barley make bread. Grind one of them into flour, knead it into dough and bake it, and you have bread (Rambam, Bĕrakhoth 3:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-2",
+              "hebrewLead": "לחם רגיל.",
+              "lead": "Everyday Bread.",
+              "hebrew": "לחם, לחמניות, חלות ופיתות, אף על פי שנותנין בעיסתן מעט סוכר ומעט שמן, פת גמורה הן, וטעונות נטילת ידיים, המוציא וברכת המזון (סידור שיח ירושלים; שו״ע או״ח קסח:ז).",
+              "translation": "Sliced bread, rolls, ḥalla and pita are full bread, even with a little sugar and oil in the dough. They need handwashing, HaMoṣiʾ and Birkath HaMazon (Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:7)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-3",
+              "hebrewLead": "בייגל.",
+              "lead": "Bagels.",
+              "hebrew": "בייגל, שחולטין אותו ברותחין ואחר כך אופין אותו בתנור, פת גמורה הוא ומברך עליו המוציא (שו״ע או״ח קסח:יד).",
+              "translation": "A bagel is boiled first and then baked in the oven. That makes it full bread, so its bĕrakha is HaMoṣiʾ (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:14)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-4",
+              "hebrewLead": "טאקו ובוריטו.",
+              "lead": "Tacos, Burritos and Wraps.",
+              "hebrew": "טורטיה של קמח חיטים, שאינה מתוקה ואינה קשה ופריכה, פת גמורה היא; ואין המילוי של בשר או גבינה או קטניות עושה אותה פת הבאה בכיסנין. לפיכך טאקו ובוריטו וכיוצא בהן טעונים נטילת ידיים, המוציא וברכת המזון (רמב״ם ברכות ג:ט; שו״ע או״ח קסח:ז, יז).",
+              "translation": "A wheat-flour tortilla that isn't sweet, hard or crunchy is ordinary bread, and a filling of meat, cheese or beans doesn't turn it into pat habbaʾa vĕkhisnin (snack bread, which takes Boreʾ Mine Mĕzonoth). So tacos, burritos and wraps need handwashing, HaMoṣiʾ and Birkath HaMazon (Rambam, Bĕrakhoth 3:9; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:7, 17)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-5",
+              "hebrewLead": "קלצונה.",
+              "lead": "Calzones.",
+              "hebrew": "בצק של לחם רגיל שממלאים אותו בשר, דגים או גבינה ואופין אותו בתנור, כגון קלצונה, מברך עליו המוציא וברכת המזון (רמב״ם ברכות ג:ט; שו״ע או״ח קסח:יז).",
+              "translation": "Ordinary bread dough filled with meat, fish or cheese and baked in the oven, like a calzone, takes HaMoṣiʾ and Birkath HaMazon (Rambam, Bĕrakhoth 3:9; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:17)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-6",
+              "hebrewLead": "פת במרק.",
+              "lead": "Bread Cooked in Soup.",
+              "hebrew": "פת שבישלה במרק, כגון פתות: אם יש בפרוסות כזית, או שניכר שהן פת, מברך המוציא; ואם לאו, מברך בורא מיני מזונות (רמב״ם ברכות ג:ח; סידור שיח ירושלים). ויש אומרים שאחר שנתבשלה אין הולכין אלא אחר הכזית, ואם אין בפרוסות כזית מברך בורא מיני מזונות, אף על פי שניכר שהן פת (שו״ע או״ח קסח:י).",
+              "translation": "Bread cooked in soup, like fattut: if the pieces are each a kĕzayith (an olive's bulk), or still clearly look like bread, say HaMoṣiʾ; if not, say Boreʾ Mine Mĕzonoth (Rambam, Bĕrakhoth 3:8; Siddur Siaḥ Yĕrushalayim). Some hold that once bread is cooked, only the size counts: pieces smaller than a kĕzayith take Boreʾ Mine Mĕzonoth even if they still look like bread (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:10)."
+            },
+            {
+              "type": "rubric",
+              "id": "bread-7",
+              "hebrewLead": "פת משאר מינים.",
+              "lead": "Breads Not Made from the Five Grains.",
+              "hebrew": "פת אורז, מברך עליה בורא מיני מזונות ולאחריה בורא נפשות. פת תירס או דוחן או שאר מיני קטניות, כגון טורטיה של תירס, מברך עליה שהכול ולאחריה בורא נפשות (רמב״ם ברכות ג:י; שו״ע או״ח רח:ז־ח).",
+              "translation": "Rice bread takes Boreʾ Mine Mĕzonoth before and Boreʾ Nĕfashoth after. Bread made from corn, millet or legumes, like a corn tortilla or taco shell, takes Shehakkol before and Boreʾ Nĕfashoth after (Rambam, Bĕrakhoth 3:10; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 208:7–8)."
+            },
+            {
+              "type": "links",
+              "id": "bread-after",
+              "label": "After eating bread:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/birkat-hamazon/",
+                  "label": "Birkath HaMazon →"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "rubric",
           "id": "rubric-2",
-          "hebrew": "על תבשיל מחמשת מיני דגן ועל מאפה ממינים אלה (חוץ מן הלחם), ועל האורז מברך",
-          "translation": "Over a cooked dish made from the five kinds of grain, over baked goods made from them (other than bread), and over rice, say:"
+          "hebrew": "🍰 על תבשיל מחמשת מיני דגן ועל מאפה ממינים אלה (חוץ מן הלחם), ועל האורז מברך",
+          "translation": "🍰 Over a cooked dish made from the five kinds of grain, over baked goods made from them (other than bread), and over rice, say:"
         },
         {
           "type": "text",
@@ -32,10 +106,88 @@
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine mĕzonoth."
         },
         {
+          "type": "expandable",
+          "id": "what-is-mezonot",
+          "label": "What gets Boreʾ Mine Mĕzonoth?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "mezonot-1",
+              "hebrewLead": "עוגות ועוגיות.",
+              "lead": "Cakes, Cookies and Pastries.",
+              "hebrew": "עיסה שלשו אותה בדבש, בסוכר, בשמן או בחלב, או שעירבו בה מיני תבלין, ואפאוה, כגון עוגות, עוגיות, ביסקויטים, כעכים ובייגלה, היא הנקראת פת הבאה בכיסנין, ומברך עליה בורא מיני מזונות ולאחריה מעין שלוש. והדבר תלוי בעיסה עצמה ולא במה שנותנים בתוכה (רמב״ם ברכות ג:ט; סידור שיח ירושלים; שו״ע או״ח קסח:ו־ז).",
+              "translation": "Dough kneaded with honey, sugar, oil or milk, or with spices mixed in, and then baked, like cake, cookies, biscuits, ka'ak and pretzels, is pat habbaʾa vĕkhisnin (snack bread). It takes Boreʾ Mine Mĕzonoth before and Mĕ'en Shalosh after. What matters is the dough itself, not what's put inside it (Rambam, Bĕrakhoth 3:9; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:6–7)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-2",
+              "hebrewLead": "מילוי מתוק ורקיקים.",
+              "lead": "Sweet Fillings and Crackers.",
+              "hebrew": "ויש אומרים שאף בצק שממלאים אותו דבש או סוכר, אגוזים, שקדים או תבלין, וכן רקיקים יבשים שכוססין אותם, אף על פי שאין בעיסתם תבלין, דינם כפת הבאה בכיסנין (שו״ע או״ח קסח:ז).",
+              "translation": "Some hold that pastry filled with honey, sugar, nuts or spices, and thin, dry crackers you crunch, even when nothing is added to their dough, also count as pat habbaʾa vĕkhisnin (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:7)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-3",
+              "hebrewLead": "קביעת סעודה.",
+              "lead": "Making a Meal of Them.",
+              "hebrew": "אם קבע סעודתו על אחד מאלו, נוטל ידיו בברכה, ומברך המוציא וברכת המזון. ושיעור קביעת סעודה תלוי במחשבתו של אדם, שרוצה להסתפק בזה לארוחה עד הסעודה הבאה (רמב״ם ברכות ג:ט; סידור שיח ירושלים). ויש אומרים שהולכין אחר השיעור שאחרים רגילים לקבוע עליו: אכל כשיעור הזה, מברך המוציא וברכת המזון אף על פי שלא שבע; ואם אכל פחות מזה, אינו מברך אלא בורא מיני מזונות ומעין שלוש, אף על פי שהוא קובע עליו (שו״ע או״ח קסח:ו).",
+              "translation": "If you make a meal of one of these, wash your hands with a bĕrakha and say HaMoṣiʾ and Birkath HaMazon. Whether it's a meal depends on your own intention: you mean for this to be your meal until the next one (Rambam, Bĕrakhoth 3:9; Siddur Siaḥ Yĕrushalayim). Some hold that it depends on the amount other people usually make a meal of. If you eat that much, say HaMoṣiʾ and Birkath HaMazon even if you aren't full; if you eat less, say only Boreʾ Mine Mĕzonoth and Mĕ'en Shalosh, even if you meant it as your meal (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:6)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-4",
+              "hebrewLead": "פסטה וקוסקוס.",
+              "lead": "Pasta and Couscous.",
+              "hebrew": "קמח או דגן גרוס ממין החיטים והשעורים שבישלו בקדירה, כגון פסטה, קוסקוס ודייסה, הוא הנקרא מעשה קדירה, ומברך עליו בורא מיני מזונות ולאחריו מעין שלוש, ואפילו קבע סעודתו עליו (רמב״ם ברכות ג:ד; שו״ע או״ח רח:ב; קסח:יג).",
+              "translation": "Flour or cracked grain from wheat or barley cooked in a pot, like pasta, couscous and porridge, is a cooked grain dish. It takes Boreʾ Mine Mĕzonoth before and Mĕ'en Shalosh after, even if you make a meal of it (Rambam, Bĕrakhoth 3:4; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 208:2, 168:13)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-5",
+              "hebrewLead": "מטוגנים.",
+              "lead": "Doughnuts, Pancakes and Crepes.",
+              "hebrew": "בצק או בלילה שטיגנו בשמן, כגון סופגניות ולביבות, וכן בלילה רכה ששופכין על המחבת והיא מתפשטת, כגון פנקייק, קרפ ולחוח, מברך עליהם בורא מיני מזונות ולאחריהם מעין שלוש, ואפילו קבע סעודתו עליהם (רמב״ם ברכות ג:ד; סידור שיח ירושלים; שו״ע או״ח קסח:יג, טו).",
+              "translation": "Dough or batter fried in oil, like doughnuts and fritters, and thin batter poured onto a pan to spread out, like pancakes, crepes and laḥuḥ, take Boreʾ Mine Mĕzonoth before and Mĕ'en Shalosh after, even if you make a meal of them (Rambam, Bĕrakhoth 3:4; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:13, 15)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-6",
+              "hebrewLead": "תבשיל שיש בו קמח.",
+              "lead": "Dishes with Flour or Bread Added.",
+              "hebrew": "תבשיל שעירבו בו קמח או פת ממין החיטים והשעורים כדי ליתן טעם, מברך עליו בורא מיני מזונות. ואם לא נתנום אלא לדבק או להקפות, כגון פירורי לחם בקציצות או קמח לעבות את המרק, מברך כברכת התבשיל (רמב״ם ברכות ג:ד־ו; שו״ע או״ח רח:ב).",
+              "translation": "A dish with wheat or barley flour or bread mixed in for its taste takes Boreʾ Mine Mĕzonoth. If it's only there to bind or thicken, like breadcrumbs in meatballs or flour in a soup, say the dish's own bĕrakha (Rambam, Bĕrakhoth 3:4–6; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 208:2)."
+            },
+            {
+              "type": "rubric",
+              "id": "mezonot-7",
+              "hebrewLead": "אורז.",
+              "lead": "Rice.",
+              "hebrew": "אורז מבושל, מברך עליו בורא מיני מזונות ולאחריו בורא נפשות, ובלבד שלא יהא מעורב עם דבר אחר (רמב״ם ברכות ג:י־יא; שו״ע או״ח רח:ז).",
+              "translation": "Cooked rice takes Boreʾ Mine Mĕzonoth before but Boreʾ Nĕfashoth after, as long as it isn't mixed into something else (Rambam, Bĕrakhoth 3:10–11; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 208:7)."
+            },
+            {
+              "type": "links",
+              "id": "mezonot-after",
+              "label": "After eating:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#mein-shalosh",
+                  "label": "Mĕ'en Shalosh →"
+                },
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#borei-nefashot",
+                  "label": "Boreʾ Nĕfashoth (rice) →"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "rubric",
           "id": "rubric-3",
-          "hebrew": "על היין מברך",
-          "translation": "Over wine, say:"
+          "hebrew": "🍷 על היין מברך",
+          "translation": "🍷 Over wine, say:"
         },
         {
           "type": "text",
@@ -45,10 +197,52 @@
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haggefen."
         },
         {
+          "type": "expandable",
+          "id": "what-is-gefen",
+          "label": "What counts as wine?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "gefen-1",
+              "hebrewLead": "יין ומיץ ענבים.",
+              "lead": "Wine and Grape Juice.",
+              "hebrew": "על היין, וכן הסוחט ענבים ושותה את מיצם, מברך בורא פרי הגפן ולאחריו מעין שלוש (רמב״ם ברכות ח:ב; סידור שיח ירושלים; שו״ע או״ח רב:א).",
+              "translation": "Wine, and juice squeezed from grapes, take Boreʾ Fĕri HaGefen before and Mĕ'en Shalosh after (Rambam, Bĕrakhoth 8:2; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 202:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "gefen-2",
+              "hebrewLead": "יין אחר.",
+              "lead": "A Second Wine.",
+              "hebrew": "היו שותין יין והביאו להם יין אחר, אינם חוזרים ומברכים בורא פרי הגפן, אבל מברכים הטוב והמטיב (רמב״ם ברכות ד:ט; סידור שיח ירושלים; שו״ע או״ח קעה:א).",
+              "translation": "If you're drinking wine and a different wine is brought, don't say Boreʾ Fĕri HaGefen again; say Haṭṭov Wĕhammeṭiv instead (Rambam, Bĕrakhoth 4:9; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 175:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "gefen-3",
+              "hebrewLead": "יין בתוך הסעודה.",
+              "lead": "Wine During a Meal.",
+              "hebrew": "המוציא פוטרת כל מה שבא מחמת הסעודה חוץ מן היין, שמברכין עליו בורא פרי הגפן אף בתוך הסעודה (רמב״ם ברכות ד:יא־יב; סידור שיח ירושלים).",
+              "translation": "HaMoṣiʾ covers everything served as part of the meal except wine, which takes its own Boreʾ Fĕri HaGefen even in the middle of the meal (Rambam, Bĕrakhoth 4:11–12; Siddur Siaḥ Yĕrushalayim)."
+            },
+            {
+              "type": "links",
+              "id": "gefen-after",
+              "label": "After drinking wine:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#mein-shalosh",
+                  "label": "Mĕ'en Shalosh →"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "rubric",
           "id": "rubric-4",
-          "hebrew": "על פירות העץ מברך",
-          "translation": "Over fruit that grows on trees, say:"
+          "hebrew": "🍎 על פירות העץ מברך",
+          "translation": "🍎 Over fruit that grows on trees, say:"
         },
         {
           "type": "text",
@@ -58,10 +252,79 @@
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri ha'eṣ."
         },
         {
+          "type": "expandable",
+          "id": "what-is-etz",
+          "label": "What counts as tree fruit?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "etz-1",
+              "hebrewLead": "מהו אילן.",
+              "lead": "What Is a Tree?",
+              "hebrew": "אין נקרא אילן אלא שמוציא פירותיו מעצו; אבל צמח שעציו כלים בחורף וחוזר ופורח משרשיו, אינו אילן, ומברך על פירותיו בורא פרי האדמה. לפיכך על בננות ותותים מברך בורא פרי האדמה (שו״ע או״ח רג:ב־ג; רמ״א שם בשם הגאונים; סידור שיח ירושלים).",
+              "translation": "A plant is a tree only if its fruit grows from its wood. A plant whose stems die back in the winter and grow again from the roots is not a tree, and its fruit takes Boreʾ Fĕri HaʾĂdhama. So bananas and strawberries take HaʾĂdhama (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 203:2–3; Rema there, in the name of the Gĕʾonim; Siddur Siaḥ Yĕrushalayim)."
+            },
+            {
+              "type": "rubric",
+              "id": "etz-2",
+              "hebrewLead": "מיץ פירות.",
+              "lead": "Fruit Juice.",
+              "hebrew": "הסוחט פירות ושותה את מימיהם, כגון מיץ תפוזים ומיץ תפוחים, מברך שהכול ולאחריו בורא נפשות, חוץ מן הענבים, שעל מיצם מברך בורא פרי הגפן (רמב״ם ברכות ח:ב; סידור שיח ירושלים; שו״ע או״ח רב:ח).",
+              "translation": "Juice squeezed from fruit, like orange juice or apple juice, takes Shehakkol before and Boreʾ Nĕfashoth after. Grapes are the exception: their juice takes Boreʾ Fĕri HaGefen (Rambam, Bĕrakhoth 8:2; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 202:8)."
+            },
+            {
+              "type": "rubric",
+              "id": "etz-3",
+              "hebrewLead": "פירות מבושלים.",
+              "lead": "Cooked Fruit.",
+              "hebrew": "פירות שטובים חיים ומבושלים, כגון תפוחים ואגסים, בין חיים בין מבושלים מברך עליהם בורא פרי העץ. אבל פירות שאין דרכן להתבשל שבישלן, מברך עליהם שהכול. ועל מי הבישול של פירות, כגון מי קומפוט, מברך שהכול (רמב״ם ברכות ח:ג; סידור שיח ירושלים; שו״ע או״ח רב:י, יב).",
+              "translation": "Fruit that's good both raw and cooked, like apples and pears, takes Boreʾ Fĕri Ha'eṣ either way. Fruit that isn't normally cooked takes Shehakkol once you cook it. The liquid fruit was cooked in, like compote syrup, takes Shehakkol (Rambam, Bĕrakhoth 8:3; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 202:10, 12)."
+            },
+            {
+              "type": "rubric",
+              "id": "etz-4",
+              "hebrewLead": "רסק ותמרים.",
+              "lead": "Applesauce and Dates.",
+              "hebrew": "רסק תפוחים, אגסים וכיוצא בהם, מברך עליו בורא פרי העץ. תמרים שמיעכן ועשאן כמו עיסה, מברך עליהם בורא פרי העץ ולאחריהם מעין שלוש; אבל דבש תמרים (סילאן), מברך עליו שהכול (רמב״ם ברכות ח:ד; סידור שיח ירושלים; שו״ע או״ח רב:ז־ח).",
+              "translation": "Applesauce, pear sauce and the like take Boreʾ Fĕri Ha'eṣ. Dates mashed into a paste take Boreʾ Fĕri Ha'eṣ before and Mĕ'en Shalosh after, but date syrup (silan) takes Shehakkol (Rambam, Bĕrakhoth 8:4; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 202:7–8)."
+            },
+            {
+              "type": "rubric",
+              "id": "etz-5",
+              "hebrewLead": "חמאת אגוזים.",
+              "lead": "Nut Butters.",
+              "hebrew": "פירות וזרעונים כתושים, כגון חמאת שקדים או חמאת בוטנים: אם עשויים ממין העץ בלבד, מברך בורא פרי העץ; ממין האדמה בלבד, מברך בורא פרי האדמה; ואם עירב משניהם, מברך שהכול (סידור שיח ירושלים).",
+              "translation": "Ground nuts and seeds, like almond butter or peanut butter: if made only from tree fruit, say Boreʾ Fĕri Ha'eṣ; only from produce of the ground (peanuts are a legume), say Boreʾ Fĕri HaʾĂdhama; if it mixes both, say Shehakkol (Siddur Siaḥ Yĕrushalayim)."
+            },
+            {
+              "type": "links",
+              "id": "etz-after-seven",
+              "label": "After grapes, figs, pomegranates, olives or dates:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#mein-shalosh",
+                  "label": "Mĕ'en Shalosh →"
+                }
+              ]
+            },
+            {
+              "type": "links",
+              "id": "etz-after",
+              "label": "After other fruit:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#borei-nefashot",
+                  "label": "Boreʾ Nĕfashoth →"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "rubric",
           "id": "rubric-5",
-          "hebrew": "על פירות האדמה מברך",
-          "translation": "Over produce that grows from the ground, say:"
+          "hebrew": "🥕 על פירות האדמה מברך",
+          "translation": "🥕 Over produce that grows from the ground, say:"
         },
         {
           "type": "text",
@@ -71,10 +334,76 @@
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ fĕri haʾădhama."
         },
         {
+          "type": "expandable",
+          "id": "what-is-adama",
+          "label": "What counts as produce of the ground?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "adama-1",
+              "hebrewLead": "ירקות חיים ומבושלים.",
+              "lead": "Raw and Cooked Vegetables.",
+              "hebrew": "ירקות שדרכן להיאכל חיים ומבושלים, כגון גזר ועגבניות, בין חיים בין מבושלים מברך בורא פרי האדמה. ירקות שאין דרכן להיאכל אלא מבושלים, כגון תפוחי אדמה וחצילים, מבושלים מברך בורא פרי האדמה, וחיים שהכול. וירקות שאין דרכן להיאכל אלא חיים שבישלן, מברך שהכול (רמב״ם ברכות ח:ג; סידור שיח ירושלים; שו״ע או״ח רה:א).",
+              "translation": "Vegetables eaten both raw and cooked, like carrots and tomatoes, take Boreʾ Fĕri HaʾĂdhama either way. Vegetables normally eaten only cooked, like potatoes and eggplant, take HaʾĂdhama cooked but Shehakkol raw. Vegetables normally eaten only raw take Shehakkol once you cook them (Rambam, Bĕrakhoth 8:3; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 205:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "adama-2",
+              "hebrewLead": "צ׳יפס ופירה.",
+              "lead": "French Fries, Chips and Mashed Potatoes.",
+              "hebrew": "חיתוך וריסוק אינם משנים את הברכה; לפיכך תפוחי אדמה מטוגנים, פרוסים או מרוסקים, מברך עליהם בורא פרי האדמה (סידור שיח ירושלים; שו״ע או״ח רה:ד).",
+              "translation": "Cutting or mashing doesn't change the bĕrakha, so fried, sliced or mashed potatoes take Boreʾ Fĕri HaʾĂdhama (Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 205:4)."
+            },
+            {
+              "type": "rubric",
+              "id": "adama-3",
+              "hebrewLead": "מרק ירקות.",
+              "lead": "Vegetable Soup.",
+              "hebrew": "ירקות שבישלן כדי לשתות את מימיהן, על המרק מברך בורא פרי האדמה. אבל אם בישלן עם בשר, כגון מרק עוף, מברך שהכול (רמב״ם ברכות ח:ד; סידור שיח ירושלים; שו״ע או״ח רה:ב).",
+              "translation": "Broth from vegetables cooked to make soup takes Boreʾ Fĕri HaʾĂdhama. If they were cooked with meat, as in chicken soup, the broth takes Shehakkol (Rambam, Bĕrakhoth 8:4; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 205:2)."
+            },
+            {
+              "type": "rubric",
+              "id": "adama-4",
+              "hebrewLead": "מיץ ירקות.",
+              "lead": "Vegetable Juice.",
+              "hebrew": "הסוחט ירקות ושותה את מימיהם, כגון מיץ גזר ומיץ עגבניות, מברך שהכול (רמב״ם ברכות ח:ב; שו״ע או״ח רה:ג).",
+              "translation": "Juice squeezed from vegetables, like carrot juice or tomato juice, takes Shehakkol (Rambam, Bĕrakhoth 8:2; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 205:3)."
+            },
+            {
+              "type": "rubric",
+              "id": "adama-5",
+              "hebrewLead": "קטניות ותירס.",
+              "lead": "Legumes, Corn and Popcorn.",
+              "hebrew": "קטניות ותבואה קלויים או מבושלים כשהגרעינים שלמים, כגון בוטנים, חומוס, תירס ופופקורן, מברך עליהם בורא פרי האדמה ולאחריהם בורא נפשות (רמב״ם ברכות ג:ב; סידור שיח ירושלים; שו״ע או״ח רח:ד).",
+              "translation": "Legumes and grain roasted or cooked with the kernels whole, like peanuts, chickpeas, corn and popcorn, take Boreʾ Fĕri HaʾĂdhama before and Boreʾ Nĕfashoth after (Rambam, Bĕrakhoth 3:2; Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 208:4)."
+            },
+            {
+              "type": "rubric",
+              "id": "adama-6",
+              "hebrewLead": "סוכר.",
+              "lead": "Sugar.",
+              "hebrew": "על הסוכר, אף על פי שעושין אותו מקנים, מברך שהכול, שאין זה פרי; וכן המוצץ קני סוכר, מברך שהכול (רמב״ם ברכות ח:ה; שו״ע או״ח רב:טו).",
+              "translation": "Sugar takes Shehakkol even though it's made from cane, because it isn't a fruit. Sucking on sugar cane also takes Shehakkol (Rambam, Bĕrakhoth 8:5; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 202:15)."
+            },
+            {
+              "type": "links",
+              "id": "adama-after",
+              "label": "After eating:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#borei-nefashot",
+                  "label": "Boreʾ Nĕfashoth →"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "rubric",
           "id": "rubric-6",
-          "hebrew": "על דבר שאין גדולו מן הארץ כגון בשר, דגים, חלב, גבינה, וכדומה. וכן על משקים (חוץ מן היין) מברך",
-          "translation": "Over anything that doesn't grow from the earth — meat, fish, milk, cheese and the like — and over drinks (other than wine), say:"
+          "hebrew": "🧀 על דבר שאין גדולו מן הארץ כגון בשר, דגים, חלב, גבינה, וכדומה. וכן על משקים (חוץ מן היין) מברך",
+          "translation": "🧀 Over anything that doesn't grow from the earth — meat, fish, milk, cheese and the like — and over drinks (other than wine), say:"
         },
         {
           "type": "text",
@@ -82,6 +411,110 @@
           "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, by whose word all things came to be.",
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, shehakkol nihya bidhvaro."
+        },
+        {
+          "type": "expandable",
+          "id": "what-is-shehakol",
+          "label": "What gets Shehakkol?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "shehakol-1",
+              "hebrewLead": "בשר וחלב.",
+              "lead": "Meat, Fish, Dairy and Eggs.",
+              "hebrew": "על דבר שאין גידולו מן הארץ, כגון בשר, עוף, דגים, ביצים, חלב, גבינה ודבש, מברך שהכול ולאחריו בורא נפשות (רמב״ם ברכות ח:א; שו״ע או״ח רד:א).",
+              "translation": "Anything that doesn't grow from the ground, like meat, poultry, fish, eggs, milk, cheese and honey, takes Shehakkol before and Boreʾ Nĕfashoth after (Rambam, Bĕrakhoth 8:1; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 204:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "shehakol-2",
+              "hebrewLead": "פטריות.",
+              "lead": "Mushrooms, Salt and Vinegar.",
+              "hebrew": "על הפטריות והכמהין, ועל המלח והחומץ, מברך שהכול (רמב״ם ברכות ח:ח; שו״ע או״ח רד:א).",
+              "translation": "Mushrooms and truffles, salt and vinegar take Shehakkol (Rambam, Bĕrakhoth 8:8; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 204:1)."
+            },
+            {
+              "type": "rubric",
+              "id": "shehakol-3",
+              "hebrewLead": "משקים.",
+              "lead": "Water and Other Drinks.",
+              "hebrew": "על כל המשקים חוץ מן היין, כגון בירה, מברך שהכול. והשותה מים שלא לרוות צמאו, כגון לבלוע בהם דבר, אינו מברך לא לפניו ולא לאחריו (רמב״ם ברכות ח:א, ח; שו״ע או״ח רד:א, ז).",
+              "translation": "Every drink other than wine, beer included, takes Shehakkol. Water you drink for some reason other than thirst, like washing something down, needs no bĕrakha before or after (Rambam, Bĕrakhoth 8:1, 8; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 204:1, 7)."
+            },
+            {
+              "type": "rubric",
+              "id": "shehakol-4",
+              "hebrewLead": "מאכל שנתקלקל.",
+              "lead": "Spoiled Food.",
+              "hebrew": "פת שעיפשה ותבשיל שנתקלקל, מברך עליהם שהכול. ומאכל שאינו ראוי לאכילה, אינו טעון ברכה כלל (רמב״ם ברכות ח:ז־ח; שו״ע או״ח רד:א).",
+              "translation": "Moldy bread and a dish that has gone off take Shehakkol. Food that isn't fit to eat at all needs no bĕrakha (Rambam, Bĕrakhoth 8:7–8; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 204:1)."
+            },
+            {
+              "type": "links",
+              "id": "shehakol-after",
+              "label": "After eating:",
+              "links": [
+                {
+                  "href": "/siddur/blessings/blessings-after-eating/other-foods/#borei-nefashot",
+                  "label": "Boreʾ Nĕfashoth →"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "general-rules",
+      "title": "General Rules",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "rules-1",
+          "hebrewLead": "עיקר וטפל.",
+          "lead": "Main Food and Side Food.",
+          "hebrew": "כל שהוא עיקר ועמו טפילה, מברך על העיקר ופוטר את הטפילה, בין שהיא מעורבת עמו בין שאינה מעורבת; כגון האוכל דג מליח ואוכל פת עמו כדי שלא יזיק המליח את גרונו, מברך על הדג ופוטר את הפת. וכן גביע גלידה, טפל לגלידה (רמב״ם ברכות ג:ה, ז; שו״ע או״ח ריב:א; קסח:ח).",
+          "translation": "When one food is the main one and another is only there to go with it, say the bĕrakha on the main food and it covers the side food, whether they're mixed together or not. If you eat bread only to take the sting out of salty fish, say the bĕrakha on the fish and it covers the bread. In the same way, an ice-cream cone is a side food to the ice cream (Rambam, Bĕrakhoth 3:5, 7; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 212:1, 168:8)."
+        },
+        {
+          "type": "rubric",
+          "id": "rules-2",
+          "hebrewLead": "תערובת.",
+          "lead": "Mixed Dishes.",
+          "hebrew": "סלט פירות שניכרת צורת כל אחד, מברך על פירות העץ בורא פרי העץ, ועל פירות האדמה בורא פרי האדמה. ומרק בשר עם ירקות, הבשר עיקר, ומברך שהכול (סידור שיח ירושלים; שו״ע או״ח רה:ב).",
+          "translation": "In a fruit salad where you can still recognize each fruit, say Boreʾ Fĕri Ha'eṣ for the tree fruit and Boreʾ Fĕri HaʾĂdhama for the rest. In a meat soup with vegetables, the meat is the main food, so say Shehakkol (Siddur Siaḥ Yĕrushalayim; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 205:2)."
+        },
+        {
+          "type": "rubric",
+          "id": "rules-3",
+          "hebrewLead": "קדימה.",
+          "lead": "Which Bĕrakha Comes First.",
+          "hebrew": "היו לפניו מינים הרבה: אם ברכותיהם שוות, מברך על אחד מהם ופוטר את השאר; ואם אינן שוות, מברך על כל אחד ברכה הראויה לו. ואיזה שחביב לו מקדים; ואם אינו רוצה בזה יותר מזה, מקדים משבעת המינים, וכל הקודם בפסוק \"ארץ חטה ושעורה וגפן ותאנה ורמון ארץ זית שמן ודבש\" קודם לברכה, והתמרים קודמים לענבים (רמב״ם ברכות ח:יג; שו״ע או״ח ריא:ב, ד). ויש אומרים שכשברכותיהם שוות, מקדים משבעת המינים אף על פי שאינו חביב לו; וכשאינן שוות, בורא פרי העץ ובורא פרי האדמה קודמות לשהכול (שו״ע או״ח ריא:א, ג).",
+          "translation": "With several foods in front of you: if they share a bĕrakha, say it once over one of them and it covers the rest; if not, say each one's own bĕrakha. Start with whichever you like best. If you have no preference, start with one of the seven species, in the order of the verse \"a land of wheat and barley, vines, figs and pomegranates, a land of olive oil and date honey\", with dates before grapes (Rambam, Bĕrakhoth 8:13; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 211:2, 4). Some hold that when the foods share a bĕrakha, one of the seven species comes first even if you don't prefer it, and that when they don't, Ha'eṣ and HaʾĂdhama come before Shehakkol (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 211:1, 3)."
+        },
+        {
+          "type": "rubric",
+          "id": "rules-4",
+          "hebrewLead": "בתוך הסעודה.",
+          "lead": "Foods During a Meal.",
+          "hebrew": "דברים הבאים בתוך הסעודה מחמת הסעודה, כגון בשר, דגים וירקות, אינם צריכים ברכה, שהמוציא וברכת המזון פוטרים הכול. ודברים שאינם מחמת הסעודה, כגון פירות, טעונים ברכה לפניהם ולא לאחריהם. ופירות, עוגות ועוגיות שמגישים לאחר הסעודה, קודם ברכת המזון, טעונים ברכה לפניהם ולאחריהם, אף על פי שעדיין הפת לפניהם (רמב״ם ברכות ד:יא; סידור שיח ירושלים). ויש אומרים שבזמן הזה, שאין מסלקים את הפת עד ברכת המזון, אין להם דין לאחר הסעודה, ואינם טעונים ברכה לאחריהם (שו״ע או״ח קעז:א־ב).",
+          "translation": "Foods that are part of the meal, like meat, fish and vegetables, need no bĕrakha of their own: HaMoṣiʾ and Birkath HaMazon cover everything. Foods that aren't part of the meal, like fruit, need a bĕrakha before but not after. Fruit, cake and cookies served at the end of the meal, before Birkath HaMazon, need a bĕrakha both before and after, even if the bread is still on the table (Rambam, Bĕrakhoth 4:11; Siddur Siaḥ Yĕrushalayim). Some hold that nowadays, since we don't clear away the bread before Birkath HaMazon, dessert doesn't count as after the meal and needs no bĕrakha afterward (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 177:1–2)."
+        },
+        {
+          "type": "rubric",
+          "id": "rules-5",
+          "hebrewLead": "טעות.",
+          "lead": "Saying the Wrong Bĕrakha.",
+          "hebrew": "בירך על פירות העץ בורא פרי האדמה, יצא; ועל פירות האדמה בורא פרי העץ, לא יצא. ועל הכול, אם אמר שהכול, יצא, ואפילו על הפת ועל היין (רמב״ם ברכות ח:י; שו״ע או״ח רו:א). לפיכך אם הוא מסופק אם פרי עץ הוא או פרי אדמה, מברך בורא פרי האדמה (שו״ע שם).",
+          "translation": "If you say HaʾĂdhama over tree fruit, it counts; if you say Ha'eṣ over produce of the ground, it doesn't. Shehakkol counts over anything after the fact, even bread and wine (Rambam, Bĕrakhoth 8:10; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 206:1). So if you aren't sure whether something is tree fruit or produce of the ground, say HaʾĂdhama (Shulḥan 'Arukh there)."
+        },
+        {
+          "type": "rubric",
+          "id": "rules-6",
+          "hebrewLead": "פחות מכשיעור.",
+          "lead": "Eating Only a Little.",
+          "hebrew": "האוכל פחות מכזית, או השותה פחות מרביעית, מברך לפניו, ולאחריו אינו מברך כלל (רמב״ם ברכות ג:יב; שו״ע או״ח קסח:ט).",
+          "translation": "If you eat less than a kĕzayith (an olive's bulk) or drink less than a rĕvi'ith, say the bĕrakha before, but no bĕrakha after (Rambam, Bĕrakhoth 3:12; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 168:9)."
         }
       ]
     },
@@ -92,8 +525,8 @@
         {
           "type": "rubric",
           "id": "rubric-7",
-          "hebrew": "על ריח טוב שבעצים מברך",
-          "translation": "Over a pleasant scent that comes from a tree, say:"
+          "hebrew": "🌹 על מיני עצי בשמים, כגון ההדס, הרוזמרין, הוורדים הריחניים וכיוצא בהם, מברך",
+          "translation": "🌹 Over fragrant trees and shrubs, like myrtle, rosemary and fragrant roses, say:"
         },
         {
           "type": "text",
@@ -105,8 +538,8 @@
         {
           "type": "rubric",
           "id": "rubric-8",
-          "hebrew": "על ריח טוב שבעשבים מברך",
-          "translation": "Over a pleasant scent that comes from an herb, say:"
+          "hebrew": "🌿 על מיני ריח עשבים, כגון הסיגליות וכיוצא בהם, מברך",
+          "translation": "🌿 Over fragrant herbs and flowers, like violets, say:"
         },
         {
           "type": "text",
@@ -118,8 +551,8 @@
         {
           "type": "rubric",
           "id": "rubric-9",
-          "hebrew": "על ריח טוב שאינו עץ ולא עשב, או שהוא מסופק בו בין עץ לעשב, מברך",
-          "translation": "Over a pleasant scent that comes from neither a tree nor an herb, or when you aren't sure which of the two it is, say:"
+          "hebrew": "✨ על שאר מיני בשמים מברך",
+          "translation": "✨ Over any other kind of fragrance, say:"
         },
         {
           "type": "text",
@@ -127,6 +560,95 @@
           "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא מִינֵי בְשָׂמִים׃",
           "translation": "Blessed are You, Adhonay our God, King of the universe, who creates kinds of fragrance.",
           "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ mine vĕsamim."
+        },
+        {
+          "type": "rubric",
+          "id": "rubric-10",
+          "hebrew": "🍋 המריח את הפירות שיש בהם ריח טוב מברך",
+          "translation": "🍋 When you smell fruit that has a pleasant scent, say:"
+        },
+        {
+          "type": "text",
+          "id": "hanoten-reah-tov",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, הַנּוֹתֵן רֵֽיחַ טוֹב בַּפֵּרוֹת׃",
+          "translation": "Blessed are You, Adhonay our God, King of the universe, who puts a pleasant scent in fruit.",
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, hannothen reaḥ ṭov bapperoth."
+        },
+        {
+          "type": "rubric",
+          "id": "rubric-11",
+          "hebrew": "🧴 על שמן אפרסמון וכיוצא בו מברך",
+          "translation": "🧴 Over balsam oil and the like, say:"
+        },
+        {
+          "type": "text",
+          "id": "shemen-arev",
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא שֶֽׁמֶן עָרֵב׃",
+          "translation": "Blessed are You, Adhonay our God, King of the universe, who creates sweet-scented oil.",
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu melekh ha'olam, boreʾ shemen 'arev."
+        },
+        {
+          "type": "expandable",
+          "id": "which-scent",
+          "label": "Which bĕrakha for which scent?",
+          "items": [
+            {
+              "type": "rubric",
+              "id": "scent-1",
+              "hebrewLead": "עצים.",
+              "lead": "Trees and Woody Plants.",
+              "hebrew": "על ריח העץ או מין העץ מברך בורא עצי בשמים, כגון הוורד ומי הוורד, ההדס, הלבונה והמצטיכי. וכן הסימלק, שיש מפרשים רוזמרין ויש מפרשים יסמין (רמב״ם ברכות ט:א, ו; שו״ע או״ח רטז:ב־ג, ז).",
+              "translation": "A scent from a tree or a woody plant takes Boreʾ 'Ăṣe Vĕsamim: roses and rose water, myrtle, frankincense and mastic. So does simlaq, which some identify as rosemary and others as jasmine (Rambam, Bĕrakhoth 9:1, 6; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 216:2–3, 7)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-2",
+              "hebrewLead": "עשבים ופרחים.",
+              "lead": "Herbs and Flowers.",
+              "hebrew": "על ריח העשב מברך בורא עשבי בשמים, כגון הסיגלים. נרגיס של גינה, בורא עצי בשמים; ושל שדה, בורא עשבי בשמים (רמב״ם ברכות ט:א, ו; שו״ע או״ח רטז:ב, ח־ט).",
+              "translation": "A scent from an herb takes Boreʾ 'Isbe Vĕsamim, as with violets. A garden narcissus takes 'Ăṣe Vĕsamim; a wild one takes 'Isbe Vĕsamim (Rambam, Bĕrakhoth 9:1, 6; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 216:2, 8–9)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-3",
+              "hebrewLead": "פירות ותבלינים.",
+              "lead": "Fruit and Kitchen Spices.",
+              "hebrew": "פרי הראוי לאכילה, כגון אתרוג ותפוח, וכן תבלינים שהם לאכילה, כגון אגוז מוסקט וציפורן, מברך עליהם הנותן ריח טוב בפירות. והני מילי כשנטלו להריח בו; אבל אם נטלו לאוכלו ולא נתכוון להריח, אינו מברך על הריח (רמב״ם ברכות ט:א; שו״ע או״ח רטז:ב).",
+              "translation": "Fruit you can eat, like an etrog or an apple, and spices meant for food, like nutmeg and cloves, take HaNothen Reaḥ Ṭov BaPeroth. That's only when you pick it up to smell it; if you pick it up to eat and don't mean to smell it, there's no bĕrakha for the scent (Rambam, Bĕrakhoth 9:1; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 216:2)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-4",
+              "hebrewLead": "שמנים ובשמים מעורבים.",
+              "lead": "Scented Oils and Perfume.",
+              "hebrew": "שמן זית שכתשו עד שחזר ריחו נודף, מברך בורא עצי בשמים. שמן שבישמו, וכן בושם שעירבו הרוכל ממינים הרבה, כגון בושם שלנו, מברך בורא מיני בשמים (רמב״ם ברכות ט:ג, ה). ויש אומרים ששמן שבישמו בעצים מברך עצי בשמים, ובעשבים עשבי בשמים, ורק אם עירב משניהם מיני בשמים (שו״ע או״ח רטז:ה־ו).",
+              "translation": "Olive oil crushed until it gives off a strong scent takes Boreʾ 'Ăṣe Vĕsamim. Spiced oil, and a blend a perfumer mixes from many scents, like our perfumes, take Boreʾ Mine Vĕsamim (Rambam, Bĕrakhoth 9:3, 5). Some hold that oil scented with woody spices takes 'Ăṣe Vĕsamim, oil scented with herbs takes 'Isbe Vĕsamim, and only a mix of both takes Mine Vĕsamim (Shulḥan 'Arukh, ʾOraḥ Ḥayyim 216:5–6)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-5",
+              "hebrewLead": "ספק.",
+              "lead": "When You Aren't Sure.",
+              "hebrew": "דבר שהוא ספק אם מן העץ אם מן האדמה, מברך בורא מיני בשמים; ועל הכול, אם אמר בורא מיני בשמים, יצא (רמב״ם ברכות ט:א, ה; שו״ע או״ח רטז:ב).",
+              "translation": "If you aren't sure whether a scent comes from a tree or an herb, say Boreʾ Mine Vĕsamim. It counts over every scent after the fact (Rambam, Bĕrakhoth 9:1, 5; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 216:2)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-6",
+              "hebrewLead": "חנות בשמים.",
+              "lead": "A Spice or Perfume Shop.",
+              "hebrew": "הנכנס לחנותו של בשם שיש בה מינים הרבה, מברך בורא מיני בשמים. ישב שם כל היום, אינו מברך אלא אחת; נכנס ויצא, נכנס ויצא, מברך על כל פעם ופעם (רמב״ם ברכות ט:ה; שו״ע או״ח ריז:א). ושלחן ערוך מוסיף, שאם היה בדעתו לחזור, אינו מברך שנית (שם).",
+              "translation": "Walking into a spice or perfume shop full of different scents, say Boreʾ Mine Vĕsamim. If you stay there all day, say it once; if you go in and out, say it each time you go in (Rambam, Bĕrakhoth 9:5; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 217:1). The Shulḥan 'Arukh adds that if you stepped out meaning to come back, you don't say it again (there)."
+            },
+            {
+              "type": "rubric",
+              "id": "scent-7",
+              "hebrewLead": "אין מברכין.",
+              "lead": "Scents That Get No Bĕrakha.",
+              "hebrew": "אין מברכין על ריח שלא נעשה להריח בו אלא להעביר ריח רע, כגון בשמים של בית הכיסא; ולא על ריח שלא נעשה להריח בעצמו, כגון בגדים מגומרים; ולא על ריח שאסור להריח בו (רמב״ם ברכות ט:ז־ח; שו״ע או״ח ריז:ב־ד).",
+              "translation": "There's no bĕrakha on a scent meant only to cover a bad smell, like an air freshener in a bathroom; on a scent not meant to be smelled for itself, like clothes that were scented; or on a scent you aren't allowed to smell (Rambam, Bĕrakhoth 9:7–8; Shulḥan 'Arukh, ʾOraḥ Ḥayyim 217:2–4)."
+            }
+          ]
         }
       ]
     }
