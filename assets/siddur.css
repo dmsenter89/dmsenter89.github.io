@@ -610,11 +610,34 @@ html.show-translation .siddur-rubric .siddur-translation {
 .cm-quiz { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.5rem; font-size: 0.9rem; cursor: pointer; }
 .cm-muted { color: var(--siddur-muted); }
 .cm-chain { margin: 0.5rem 0 1rem; font-size: 1.2rem; font-weight: 600; color: var(--siddur-accent); text-align: center; }
-.cm-spine { margin: 0 0 1.25rem; }
-.cm-bar { display: flex; gap: 2px; }
+.cm-tools { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.cm-printbtn {
+  margin-top: 0.5rem;
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--siddur-border);
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.cm-printbtn:hover { border-color: var(--siddur-accent); color: var(--siddur-accent); }
+.cm-print { display: none; }
+
+/* The poster: five columns sized 12:11:10:10:11 like the spine bar above
+   them, so the bar's period boundaries fall on the right parashiyyoth.
+   Narrow screens fall back to two columns. Wide screens let it spill past
+   the 720px text column. */
+.cm-poster { --gap: 0.45rem; container-type: inline-size; }
+@media (min-width: 769px) {
+  .cm-poster { width: max(100%, min(66rem, 100vw - 260px - 5rem)); }
+}
+.cm-spine { margin: 0 0 0.4rem; }
+.cm-bar { display: flex; gap: var(--gap); }
 .cm-bar > * { flex: var(--w) 1 0; min-width: 0; }
 .cm-books a {
-  padding: 0.3rem 0.2rem;
+  padding: 0.2rem;
   border-radius: 6px 6px 0 0;
   background: var(--siddur-sidebar-bg);
   border: 1px solid var(--siddur-border);
@@ -625,22 +648,102 @@ html.show-translation .siddur-rubric .siddur-translation {
   text-decoration: none;
   white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 .cm-books a:hover { color: var(--siddur-accent); }
-.cm-periods { height: 0.9rem; border-radius: 0 0 6px 6px; overflow: hidden; }
-.cm-spine .p0 { background: color-mix(in srgb, var(--siddur-accent) 30%, var(--siddur-bg)); }
-.cm-spine .p1 { background: var(--siddur-accent); }
-.cm-spine .p2 { background: color-mix(in srgb, var(--siddur-fg) 30%, var(--siddur-bg)); }
-.cm-spine .p3 { background: color-mix(in srgb, var(--siddur-accent) 60%, var(--siddur-bg)); }
-.cm-legend { list-style: none; padding: 0; margin: 0.75rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.5rem 1rem; font-size: 0.9rem; }
-.cm-legend li { padding-left: 1.3rem; position: relative; }
-.cm-legend i { position: absolute; left: 0; top: 0.3rem; width: 0.85rem; height: 0.85rem; border-radius: 3px; }
-.cm-spine figcaption { font-size: 0.9rem; }
-.cm-book { display: block; color: inherit; text-decoration: none; }
-.cm-book:hover .ey-name { color: var(--siddur-accent); }
-.cm-book .cm-word { font-weight: 600; color: var(--siddur-accent); }
-.cm-line { font-size: 0.9rem; color: var(--siddur-muted); }
+.cm-periods { height: 0.55rem; gap: 0; border-radius: 0 0 4px 4px; overflow: hidden; }
+.cm-poster .p0 { background: color-mix(in srgb, var(--siddur-accent) 25%, var(--siddur-bg)); }
+.cm-poster .p1 { background: var(--siddur-accent); color: var(--siddur-bg); }
+.cm-poster .p2 { background: color-mix(in srgb, var(--siddur-fg) 45%, var(--siddur-bg)); color: var(--siddur-bg); }
+.cm-poster .p3 { background: color-mix(in srgb, var(--siddur-accent) 55%, var(--siddur-bg)); }
+
+.cm-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem var(--gap); align-items: start; }
+@container (min-width: 46rem) {
+  .cm-cols { grid-template-columns: 12fr 11fr 10fr 10fr 11fr; }
+  .cm-rh { display: inline; }
+}
+.cm-col { min-width: 0; }
+.cm-colhead {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  padding: 0.1rem 0.15rem 0.3rem;
+  border-bottom: 2px solid var(--siddur-accent);
+  color: var(--siddur-fg);
+  text-decoration: none;
+  line-height: 1.15;
+}
+.cm-cname { font-weight: 700; font-size: 1rem; }
+.cm-cn { color: var(--siddur-accent); }
+.cm-theme { grid-row: 2; justify-self: start; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--siddur-accent); }
+.cm-count { grid-row: 1 / 3; grid-column: 2; display: grid; justify-items: center; font-size: 1.5rem; font-weight: 700; line-height: 1; color: var(--siddur-muted); font-variant-numeric: tabular-nums; }
+.cm-count small { font-size: 0.5rem; font-weight: 400; letter-spacing: 0.04em; }
+.cm-colhead:hover .cm-cname { color: var(--siddur-accent); }
+
+.cm-grp { margin-top: 0.4rem; border: 1px solid var(--siddur-border); border-radius: 8px; overflow: hidden; }
+.cm-gt { padding: 0.2rem 0.45rem 0.15rem; background: var(--siddur-sidebar-bg); border-bottom: 1px solid var(--siddur-border); font-size: 0.68rem; line-height: 1.25; color: var(--siddur-muted); }
+.cm-grp ol { list-style: none; margin: 0; padding: 0; }
+.cm-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "b n n" "b w h";
+  align-items: center;
+  column-gap: 0.4rem;
+  padding: 0.22rem 0.45rem;
+  border-top: 1px dashed var(--siddur-border);
+  color: var(--siddur-fg);
+  text-decoration: none;
+  line-height: 1.2;
+}
+.cm-grp li:first-child .cm-row { border-top: 0; }
+.cm-row:hover { background: var(--siddur-highlight); }
+.cm-b {
+  grid-area: b;
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.cm-ax .cm-b, .cm-axring { box-shadow: 0 0 0 1.5px var(--siddur-bg), 0 0 0 3px var(--siddur-fg); }
+.cm-rn { grid-area: n; font-size: 0.82rem; font-weight: 600; overflow-wrap: anywhere; }
+.cm-rw { grid-area: w; font-size: 0.82rem; font-weight: 600; color: var(--siddur-accent); }
+.cm-rh { display: none; grid-area: h; font: 0.78rem "Noto Serif Hebrew", serif; color: var(--siddur-muted); white-space: nowrap; }
+
+.cm-legend { list-style: none; padding: 0; margin: 0.9rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0.5rem 1rem; font-size: 0.85rem; }
+.cm-legend li { padding-left: 1.6rem; position: relative; }
+.cm-legend .cm-b { position: absolute; left: 0; top: 0.15rem; width: 0.95rem; height: 0.95rem; }
+.cm-spine-note { margin-top: 0.9rem; font-size: 0.9rem; }
+
+/* Print: just the poster, on one landscape US Letter page (the @page rule
+   is in the layout so other siddur pages keep portrait). Always light;
+   "Quiz me" prints a fill-in copy with ruled blanks. */
+@media print {
+  html:has(.cm-poster) {
+    --siddur-bg: #fff; --siddur-fg: #1a1a1a; --siddur-muted: #555; --siddur-border: #ccc;
+    --siddur-accent: #7a4a2a; --siddur-sidebar-bg: #f5f2ee; --siddur-highlight: transparent;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  html:has(.cm-poster) { font-size: 11.4pt; }
+  html:has(.cm-poster) body { background: #fff; }
+  .siddur-sidebar, .siddur-menu-toggle, .siddur-sidebar-backdrop { display: none !important; }
+  .siddur-main:has(.cm-poster) { padding: 0; max-width: none; }
+  .siddur-main:has(.cm-poster) > :not(#five-books), #five-books > :not(.cm-poster), .cm-note { display: none; }
+  #five-books { margin: 0; }
+  .cm-poster { width: auto; }
+  .cm-print { display: inline; color: var(--siddur-fg); }
+  .cm-chain { margin: 0 0 0.5rem; font-size: 1.35rem; }
+  .cm-cols { grid-template-columns: 12fr 11fr 10fr 10fr 11fr; }
+  .cm-rh { display: inline; }
+  .cm-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.6rem; margin-top: 0.6rem; font-size: 0.8rem; }
+  .cm-legend li { white-space: nowrap; }
+  .cm-poster a { break-inside: avoid; }
+  html .siddur-main:has(#cm-quiz:checked) .cm-word:not(.shown) { display: inline-block; min-width: 6em; background: none; border-bottom: 1px solid var(--siddur-muted); border-radius: 0; }
+}
 .cm-n { min-width: 1.1rem; color: var(--siddur-muted); font-variant-numeric: tabular-nums; }
 .cm-vv { margin-left: auto; font-size: 0.8rem; color: var(--siddur-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .cm-axis {

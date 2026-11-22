@@ -373,6 +373,13 @@ parashiyyoth (poster word, hook, Kaplan §, and paragraph `details` lines whose
 thread (stops link to parasha ids). Hand-edit the JSON; it was extracted once
 from the "Chumash Map: Content Draft" doc. Anything with class `cm-word`
 (book words, poster words) is blanked by the page's "Quiz me" checkbox.
+The "Five books" section is also the printable poster: printing the page
+prints only that section, on one US Letter landscape page (`@page` lives in
+the layout so other siddur pages stay portrait), and with "Quiz me" on it
+prints as a fill-in copy with ruled blanks. Badge colors are the spine period,
+found by comparing each parasha's running number (1–54) to the running total
+of the periods' `w`, so keep `w` in parasha counts. If the poster grows, check
+it still fits one page by printing to PDF.
 
 **Appendix > Pronunciation & Transliteration is auto-generated, not
 hand-authored.** Letter names, sound descriptions, and notes live as

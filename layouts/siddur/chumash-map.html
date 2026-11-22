@@ -14,7 +14,7 @@
 <h1 class="siddur-page-title">{{ .Title }}</h1>
 {{ with .Content }}<div class="siddur-prose">{{ . }}</div>{{ end }}
 
-<label class="cm-quiz"><input type="checkbox" id="cm-quiz"> Quiz me</label>
+<div class="cm-tools"><label class="cm-quiz"><input type="checkbox" id="cm-quiz"> Quiz me</label><button type="button" class="cm-printbtn" onclick="print()">Print poster</button></div>
 
 <nav class="ey-nav" aria-label="Sections">
   <a href="#five-books">Five books</a>
@@ -24,31 +24,52 @@
 
 <section class="ey-section" id="five-books">
   <h2>The Five Books</h2>
-  <p class="cm-chain">{{ range $i, $w := split $v.chain ", " }}{{ if $i }}<span aria-hidden="true"> · </span>{{ end }}<span class="cm-word">{{ $w }}</span>{{ end }}</p>
-
-  <figure class="cm-spine">
-    <div class="cm-bar cm-books">
-      {{- range $v.books }}<a href="#{{ .id }}" style="--w: {{ .count }}" title="{{ .name }}" lang="he">{{ .he }}</a>{{ end }}
+  {{- /* The poster: one column per book, sized by parasha count so the spine
+         bar lines up with the columns; badges are colored by spine period
+         (a parasha is in the period whose running total of w it falls under). */ -}}
+  {{- $cum := slice }}{{ $t := 0 }}
+  {{- range $v.spine.periods }}{{ $t = add $t .w }}{{ $cum = $cum | append $t }}{{ end }}
+  {{- $g := 0 }}
+  <div class="cm-poster">
+    <p class="cm-chain"><span class="cm-print">Ḥumash Map: </span>{{ range $i, $w := split $v.chain ", " }}{{ if $i }}<span aria-hidden="true"> · </span>{{ end }}<span class="cm-word">{{ $w }}</span>{{ end }}</p>
+    <div class="cm-spine">
+      <div class="cm-bar cm-books">
+        {{- range $v.books }}<a href="#{{ .id }}" style="--w: {{ .count }}" title="{{ .name }}" lang="he">{{ .he }}</a>{{ end }}
+      </div>
+      <div class="cm-bar cm-periods" aria-hidden="true">
+        {{- range $i, $p := $v.spine.periods }}<i class="p{{ $i }}" style="--w: {{ .w }}"></i>{{ end }}
+      </div>
     </div>
-    <div class="cm-bar cm-periods" aria-hidden="true">
-      {{- range $i, $p := $v.spine.periods }}<i class="p{{ $i }}" style="--w: {{ .w }}"></i>{{ end }}
+    <div class="cm-cols">
+      {{- range $v.books }}
+      <div class="cm-col" style="--w: {{ .count }}">
+        <a class="cm-colhead" href="#{{ .id }}" title="{{ .line }}">
+          <span class="cm-cname"><span class="cm-cn">{{ .n }}</span> {{ .name }}</span>
+          <span class="cm-theme cm-word">{{ .word }}</span>
+          <span class="cm-count">{{ .count }}<small>parashiyyoth</small></span>
+        </a>
+        {{- range .sections }}
+        <div class="cm-grp">
+          <div class="cm-gt">{{ .title }}</div>
+          <ol>
+            {{- range .parashiyyoth }}
+            {{- $g = add $g 1 }}{{ $p := 0 }}{{ range $cum }}{{ if lt . $g }}{{ $p = add $p 1 }}{{ end }}{{ end }}
+            <li><a class="cm-row{{ if .axis }} cm-ax{{ end }}" href="#{{ .id }}"><span class="cm-b p{{ $p }}">{{ .n }}</span><span class="cm-rn">{{ .name }}</span><span class="cm-rw"><span class="cm-word">{{ .word }}</span></span><span class="cm-rh" lang="he" dir="rtl">{{ .he }}</span></a></li>
+            {{- end }}
+          </ol>
+        </div>
+        {{- end }}
+      </div>
+      {{- end }}
     </div>
     <ul class="cm-legend">
       {{- range $i, $p := $v.spine.periods }}
-      <li><i class="p{{ $i }}"></i><strong>{{ .name }}</strong> <span class="ey-ref">{{ .ref }}</span><br><span class="cm-muted">{{ .note }}</span></li>
+      <li><i class="cm-b p{{ $i }}"></i><strong>{{ .name }}</strong> <span class="ey-ref">{{ .ref }}</span><span class="cm-note"><br><span class="cm-muted">{{ .note }}</span></span></li>
       {{- end }}
+      <li><i class="cm-b cm-axring"></i><strong>Axis event</strong> <span class="cm-note"><br><span class="cm-muted">Where its book turns</span></span></li>
     </ul>
-    <figcaption class="cm-muted">{{ $v.spine.intro | safeHTML }}</figcaption>
-  </figure>
-
-  <div class="ey-list">
-    {{- range $v.books }}
-    <a class="ey-item ey-static cm-book" href="#{{ .id }}">
-      <div class="ey-head"><span class="cm-n">{{ .n }}</span><span class="ey-name">{{ .name }}</span><span class="ey-he" lang="he" dir="rtl">{{ .he }}</span><span class="cm-word">{{ .word }}</span><span class="ey-count">{{ .count }} parashiyyoth · {{ .chapters }} chapters</span></div>
-      <div class="cm-line">{{ .line }}</div>
-    </a>
-    {{- end }}
   </div>
+  <p class="cm-muted cm-spine-note">{{ $v.spine.intro | safeHTML }}</p>
 </section>
 
 {{- range $v.books }}
@@ -90,6 +111,7 @@
 </section>
 {{- end }}
 
+<style>@page { size: letter landscape; margin: 0.35in; }</style>
 <script>
 // A link to a parasha (#lekh-lekha) opens it.
 function cmOpen() { const d = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.tagName === 'DETAILS') d.open = true; }
