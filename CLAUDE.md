@@ -148,6 +148,15 @@ along with the items and shows up twice. A link to a toggle radio's id
 preselects that toggle option. When adding Yom Ṭov, add a pill to the
 existing rows rather than a new row. Details in `siddur-build/README.md`.
 
+Printable posters are print CSS, not PDFs: the Ḥumash Map overview (shown on
+screen, prints as one Letter landscape page) and the print-only ʾAlef-Be
+poster on the Pronunciation page (two Letter portrait pages). Each page sets
+its own `@page` size inline, so other siddur pages stay portrait. Letter
+portrait is the default for new printables (the homeschool standard; larger
+sizes come from the printer's scaling). After changing one, print it to PDF
+with headless Chrome (`--print-to-pdf`) and check the page count. Details in
+`siddur-build/README.md`.
+
 ### Deployment
 
 Pushing to `master` (or `main`) triggers `.github/workflows/hugo.yml`, which builds with Hugo and publishes to GitHub Pages via `actions/deploy-pages`. No manual deployment step is needed. The repository's Pages source must be set to **GitHub Actions** in Settings → Pages.

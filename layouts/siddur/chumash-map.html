@@ -54,7 +54,7 @@
           <ol>
             {{- range .parashiyyoth }}
             {{- $g = add $g 1 }}{{ $p := 0 }}{{ range $cum }}{{ if lt . $g }}{{ $p = add $p 1 }}{{ end }}{{ end }}
-            <li><a class="cm-row{{ if .axis }} cm-ax{{ end }}" href="#{{ .id }}"><span class="cm-b p{{ $p }}">{{ .n }}</span><span class="cm-rn">{{ .name }}</span><span class="cm-rw"><span class="cm-word">{{ .word }}</span></span><span class="cm-rh" lang="he" dir="rtl">{{ .he }}</span></a></li>
+            <li><a class="cm-row{{ if .axis }} cm-ax{{ end }}" href="#{{ .id }}" title="{{ .hook }}"><span class="cm-b p{{ $p }}">{{ .n }}</span><span class="cm-rn">{{ .name }}</span><span class="cm-rw"><span class="cm-word">{{ .word }}</span></span><span class="cm-rh" lang="he" dir="rtl">{{ .he }}</span></a></li>
             {{- end }}
           </ol>
         </div>
