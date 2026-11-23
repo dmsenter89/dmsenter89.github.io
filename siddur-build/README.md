@@ -365,7 +365,9 @@ the page body and "How the plan was made" is front matter `notes`. The
 Sedher HaMishmara's word counts (the stats row and the Words column) come
 from `node mishmara-lengths.mjs`, which fetches each row's Torah, Nĕviʾim,
 Kĕthuvim and Mishna text from Sefaria and writes `lengths` and `stats` into
-its JSON. Re-run it after changing any of that table's readings. Words are
+its JSON. Re-run it after changing any of that table's readings
+(`just update-seder-hamishmarah` keeps the counts only while the rows are
+unchanged, and says so when they need redoing). Words are
 split on spaces and maqaf, matching the other two cycles' data to within
 about half a percent. A new Mishna name in the table needs a `MISHNA` entry
 in the script (site spelling → Sefaria title).

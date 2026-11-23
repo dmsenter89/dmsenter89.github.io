@@ -1,6 +1,6 @@
 // Usage: node generate-seder-hamishmarah.mjs
 //
-// Regenerates data/siddur/appendix/seder-hamishmarah.json from
+// Regenerates data/siddur/appendix/study-cycles/seder-hamishmarah.json from
 // seder-hamishmarah-source.json (the weekly Torah portion / Nevi'im /
 // Ketuvim / Mishnah table transcribed from Wikipedia's "Seder ha-Mishmarah"
 // article, English book names and verse ranges kept as-is). The two Hebrew
@@ -199,12 +199,22 @@ const data = {
     {
       id: "seder-hamishmarah",
       title: "Weekly Cycle",
+      stack: true,
       headers: ["Weekly Torah Portion", "Nĕviʾim", "Kĕthuvim", "Mishna"],
       rows,
     },
   ],
 };
 
-const path = "../data/siddur/appendix/seder-hamishmarah.json";
+const path = "../data/siddur/appendix/study-cycles/seder-hamishmarah.json";
+// Keep the word counts mishmara-lengths.mjs added, unless the rows changed.
+const table = data.tables[0];
+const old = JSON.parse(readFileSync(path, "utf8")).tables[0];
+if (JSON.stringify(old.rows) === JSON.stringify(table.rows)) {
+  table.lengths = old.lengths;
+  table.stats = old.stats;
+} else {
+  console.log("Rows changed: run `node mishmara-lengths.mjs` to recount the words.");
+}
 writeFileSync(path, JSON.stringify(data, null, 2) + "\n");
 console.log(`Wrote ${rows.length} rows to ${path}`);
