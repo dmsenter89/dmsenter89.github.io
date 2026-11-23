@@ -116,12 +116,6 @@
 // A link to a parasha (#lekh-lekha) opens it.
 function cmOpen() { const d = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.tagName === 'DETAILS') d.open = true; }
 cmOpen(); addEventListener('hashchange', cmOpen);
-// Quiz me: tap a blanked word to reveal it (without toggling its <details>).
-const cmQuiz = document.getElementById('cm-quiz');
-cmQuiz.addEventListener('change', () => document.querySelectorAll('.cm-word.shown').forEach(w => w.classList.remove('shown')));
-document.addEventListener('click', e => {
-  const w = cmQuiz.checked && e.target.closest('.cm-word');
-  if (w) { e.preventDefault(); w.classList.toggle('shown'); }
-});
 </script>
+{{ partial "siddur-quiz.html" . }}
 {{ end }}

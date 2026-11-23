@@ -385,6 +385,23 @@ found by comparing each parasha's running number (1–54) to the running total
 of the periods' `w`, so keep `w` in parasha counts. If the poster grows, check
 it still fits one page by printing to PDF.
 
+**Appendix > Taryag Miṣwoth > The Six Orders of Horeb** (`layout: "horeb"`)
+reads `data/siddur/appendix/horeb.json`: Hirsch's goal and three principles
+(justice, love, education) from Letter 10 of the *Nineteen Letters*, then the
+six orders in *Horeb*'s own order, each with its principle, Grunfeld's
+subtitle and start page, Hirsch's Letter 10 definition, a short `how` text
+(quotes are from Drachman's 1899 translation), and its chapters. The 118
+chapters and their § ranges (`s`, Hirsch's paragraphs, which is how Sefaria
+numbers *Horeb*) were extracted once from Sefaria's "Topic" grouping of the
+book; chapter titles are Grunfeld's, with Hebrew terms in the site's
+transliteration so a student can find them in his translation. Hand-edit the
+JSON. The principle bands span runs of adjacent orders with the same
+principle, computed in the layout. The overview prints alone on one Letter
+landscape page, Quiz me works as on the Ḥumash Map (the script is the shared
+`_partials/siddur-quiz.html`), and the Weiner comparison is screen only.
+After editing titles, print to PDF and check it's still one page: the
+Miṣwoth column is the tallest, and the principle legend is what spills first.
+
 **Appendix > Pronunciation & Transliteration is auto-generated, not
 hand-authored.** Letter names, sound descriptions, and notes live as
 hand-curated prose in the generator; only the "Write" symbols come from

@@ -1,0 +1,879 @@
+{
+ "goal": {
+  "q": "What does the Torah ask of us?",
+  "a": "How you may practise justice and love with all and towards all.",
+  "mission": "And, as Israel, to live by these principles and to preserve and teach them, for our own education and that of others.",
+  "src": "Nineteen Letters, Letter 10",
+  "ref": "Nineteen_Letters.10"
+ },
+ "principles": [
+  {
+   "id": "education",
+   "name": "Education",
+   "line": "Take these truths to heart, and win them back when life wears them away",
+   "def": "the training of oneself and others to such work by taking to heart these truths as life-principles, by holding them fast and preserving them for oneself and for others, and by endeavoring to regain them whenever the influences of worldly life have torn them from our possession."
+  },
+  {
+   "id": "justice",
+   "name": "Justice",
+   "line": "Respect every being as Hashem's creation; leave each its own",
+   "def": "consideration for every being as creature of God, for all possessions as arrangements willed by God, of all governments and systems as ordained by God and fulfillment of all duties towards them incumbent upon us."
+  },
+  {
+   "id": "love",
+   "name": "Love",
+   "line": "Be a blessing to every being, for no gain, only because Hashem asks it",
+   "def": "kindly acceptance of all beings as children of God, as brethren; promotion of their welfare, and the endeavor to bring them to the goal set for them by God, without motive or benefit, but simply to fulfill the Divine will and command."
+  }
+ ],
+ "weiner": {
+  "purpose": "<strong>Purpose:</strong> shĕlemuth, becoming like Hashem in character and wisdom, which brings dĕvequth, closeness to Him.",
+  "halves": [
+   {
+    "name": "Miṣwoth of emulating Hashem",
+    "hirsch": "Hirsch's justice and love",
+    "boxes": [
+     {
+      "name": "Ḥesedh",
+      "what": "His kindness: charity, lending, honouring parents, raising a family",
+      "part": "miswoth"
+     },
+     {
+      "name": "Limmudh",
+      "what": "His wisdom: learning and teaching Torah (Horeb ch. 75–80)",
+      "part": "miswoth"
+     },
+     {
+      "name": "Mishpaṭim",
+      "what": "His justice towards people",
+      "part": "mishpatim"
+     },
+     {
+      "name": "Pĕqudhim",
+      "what": "Stewardship of what is in our care: objects, plants, animals, our own bodies",
+      "part": "huqqim"
+     },
+     {
+      "name": "Ḥuqqim",
+      "what": "His holiness and self-mastery: kashruth, sexual morality",
+      "part": "huqqim"
+     }
+    ]
+   },
+   {
+    "name": "Miṣwoth that inspire a relationship with Hashem",
+    "hirsch": "Hirsch's education",
+    "boxes": [
+     {
+      "name": "Mo'ădhim",
+      "what": "Holy days: Shabbath and the festivals",
+      "part": "edhoth"
+     },
+     {
+      "name": "'Edhoth",
+      "what": "Symbols: Tĕfillin, Ṣiṣith, Mila, Mĕzuza",
+      "part": "edhoth"
+     },
+     {
+      "name": "Toroth",
+      "what": "Miṣwoth of the heart: love, awe and trust in Hashem",
+      "part": "toroth"
+     },
+     {
+      "name": "'Ăvodha",
+      "what": "Prayer and bĕrakhoth",
+      "part": "avodha"
+     }
+    ]
+   }
+  ]
+ },
+ "parts": [
+  {
+   "id": "toroth",
+   "name": "Toroth",
+   "he": "תּוֹרוֹת",
+   "page": 1,
+   "principle": "education",
+   "letter": 11,
+   "gloss": "Fundamental principles relating to mental and spiritual preparation for life",
+   "def": "The historically revealed ideas concerning God, the world, the mission of humanity and of Israel, not as mere doctrines of faith or science, but as principles to be acknowledged by mind and heart, and realized in life.",
+   "chapters": [
+    {
+     "n": 1,
+     "en": "The Sovereignty of God",
+     "he": "אלהות; קבלת עול מלכות שמים",
+     "s": "1-5"
+    },
+    {
+     "n": 2,
+     "en": "Unity of God",
+     "he": "אחדות",
+     "s": "6-7"
+    },
+    {
+     "n": 3,
+     "en": "Idolatry",
+     "he": "עבודה זרה ושתוף",
+     "s": "8-12"
+    },
+    {
+     "n": 4,
+     "en": "The World Around",
+     "he": "השקפתנו על העולם",
+     "s": "13-18"
+    },
+    {
+     "n": 5,
+     "en": "Self-Appraisal",
+     "he": "הערכתינו העצמית",
+     "s": "19-22"
+    },
+    {
+     "n": 6,
+     "en": "Outlook on Life",
+     "he": "השקפתנו על החיים",
+     "s": "23-32"
+    },
+    {
+     "n": 7,
+     "en": "Revelation",
+     "he": "התגלות; זכירת מעמד הר סיני",
+     "s": "33-37"
+    },
+    {
+     "n": 8,
+     "en": "Fear of God",
+     "he": "יראה",
+     "s": "38-48"
+    },
+    {
+     "n": 9,
+     "en": "Love of God",
+     "he": "אהבה",
+     "s": "49-68"
+    },
+    {
+     "n": 10,
+     "en": "Trust in God",
+     "he": "אמונה",
+     "s": "69-77"
+    },
+    {
+     "n": 11,
+     "en": "Training Through Suffering",
+     "he": "צרות",
+     "s": "78-91"
+    },
+    {
+     "n": 12,
+     "en": "Pride and Humility",
+     "he": "גאוה וענוה",
+     "s": "92-97"
+    },
+    {
+     "n": 13,
+     "en": "Covetousness",
+     "he": "תאוה",
+     "s": "98-105"
+    },
+    {
+     "n": 14,
+     "en": "Self-Sanctification",
+     "he": "התקדשות",
+     "s": "106-112"
+    },
+    {
+     "n": 15,
+     "en": "Hatred",
+     "he": "שנאה",
+     "s": "113-118"
+    },
+    {
+     "n": 16,
+     "en": "Love",
+     "he": "אהבת רֵעים",
+     "s": "119-124"
+    },
+    {
+     "n": 17,
+     "en": "Compassion",
+     "he": "רחמים",
+     "s": "125-128"
+    },
+    {
+     "n": 18,
+     "en": "Resentment",
+     "he": "נטירה",
+     "s": "129-132"
+    },
+    {
+     "n": 19,
+     "en": "Listening to Evil",
+     "he": "קבלת לשון הרע",
+     "s": "133-135"
+    },
+    {
+     "n": 20,
+     "en": "Judging One's Neighbour",
+     "he": "דון לכף זכות",
+     "s": "136-138"
+    }
+   ],
+   "how": "Everything starts here: what we know about Hashem, the world, humanity and Israel, held not as theory but as truths <q>which it is our duty to elevate into principles of our life</q>. Its later chapters turn inward and shape character. They ask you to put aside pride and craving, to feel with every being in its sorrow and joy, and to love them all <q>as children of thy God</q>. Every later section puts these principles into practice."
+  },
+  {
+   "id": "edhoth",
+   "name": "'Edhoth",
+   "he": "עֵדוֹת",
+   "page": 59,
+   "principle": "education",
+   "letter": 13,
+   "gloss": "Symbolic observances representing truths which form the basis of Israel's life",
+   "def": "Monuments or testimonies to truths essential to the concept of the mission of man and of Israel. These testimonies are symbolic words or actions which bear a lesson for the individual Jew, collective Israel, or mankind in general.",
+   "chapters": [
+    {
+     "n": 21,
+     "en": "Prohibition of Work on Shabbath",
+     "he": "שבת",
+     "s": "139-152"
+    },
+    {
+     "n": 22,
+     "en": "Prohibition of Work and Eating on Yom Kippur and Prohibition of Work on Rosh HashShana",
+     "he": "ראש השנה ויום הכפורים",
+     "s": "153-160"
+    },
+    {
+     "n": 23,
+     "en": "Prohibition of Work on Pesaḥ, Shavu'oth, Sukkoth, Shĕmini 'Ăṣereth",
+     "he": "מועדים",
+     "s": "161-177"
+    },
+    {
+     "n": 24,
+     "en": "The Celebration of Shabbath and Yom Ṭov",
+     "he": "מקרא קדש, כיבוד, עונג ושמחה",
+     "s": "178-185"
+    },
+    {
+     "n": 25,
+     "en": "Qiddush, Havdala and Tosefeth",
+     "he": "קידוש, הבדלה ותוספת",
+     "s": "186-196"
+    },
+    {
+     "n": 26,
+     "en": "The Prohibition Against the Enjoyment, Use and Possession of Ḥameṣ and the Commandment to Remove Ḥameṣ",
+     "he": "פסח; איסור חמץ",
+     "s": "197-204"
+    },
+    {
+     "n": 27,
+     "en": "The Eating of Maṣṣa",
+     "he": "מצות אכילת מצה",
+     "s": "205-206"
+    },
+    {
+     "n": 28,
+     "en": "Haggadha",
+     "he": "הגדה",
+     "s": "207-213"
+    },
+    {
+     "n": 29,
+     "en": "Sĕfira",
+     "he": "ספירה",
+     "s": "214-215"
+    },
+    {
+     "n": 30,
+     "en": "Sukka",
+     "he": "סוכה",
+     "s": "216-223"
+    },
+    {
+     "n": 31,
+     "en": "Lulav",
+     "he": "לולב",
+     "s": "224-227"
+    },
+    {
+     "n": 32,
+     "en": "The Shofar",
+     "he": "שופר",
+     "s": "228-233"
+    },
+    {
+     "n": 33,
+     "en": "Fast Days",
+     "he": "תעניות",
+     "s": "234-244"
+    },
+    {
+     "n": 34,
+     "en": "Ḥănukka and Purim",
+     "he": "חנוכה ופורים",
+     "s": "245-249"
+    },
+    {
+     "n": 35,
+     "en": "Ḥodhesh",
+     "he": "חדש",
+     "s": "250-261"
+    },
+    {
+     "n": 36,
+     "en": "Mila",
+     "he": "מילה",
+     "s": "262-268"
+    },
+    {
+     "n": 37,
+     "en": "Gidh HanNasheh",
+     "he": "גיד הנשה",
+     "s": "269-270"
+    },
+    {
+     "n": 38,
+     "en": "Tĕfillin",
+     "he": "תפילין",
+     "s": "271-276"
+    },
+    {
+     "n": 39,
+     "en": "Ṣiṣith",
+     "he": "ציצית",
+     "s": "277-286"
+    },
+    {
+     "n": 40,
+     "en": "Mĕzuza",
+     "he": "מזוזה",
+     "s": "287-290"
+    },
+    {
+     "n": 41,
+     "en": "Bĕkhor",
+     "he": "בכור",
+     "s": "291-299"
+    },
+    {
+     "n": 42,
+     "en": "Ḥadhash, 'Orla, Ḥalla",
+     "he": "חדש, ערלה וחלה",
+     "s": "300-307"
+    },
+    {
+     "n": 43,
+     "en": "ʾĂveluth",
+     "he": "אבלות",
+     "s": "308-320"
+    }
+   ],
+   "how": "Knowing a truth is not the same as living by it. <q>A truth, in order to produce results, must be impressed upon the mind and heart repeatedly and emphatically.</q> The 'Edhoth do it mostly with deeds rather than words. Shabbath says the world belongs to its Creator and is only lent to us. The festivals retell redemption and revelation, Ḥănukka and Purim say Hashem is with us in exile too, and Tĕfillin dedicate head, heart and hand. Each one teaches all at once, like a single thought."
+  },
+  {
+   "id": "mishpatim",
+   "name": "Mishpaṭim",
+   "he": "מִשְׁפָּטִים",
+   "page": 215,
+   "principle": "justice",
+   "letter": 11,
+   "gloss": "Declarations of justice towards human beings",
+   "def": "Statements of justice towards creatures similar and equal to yourself, by reason of this resemblance and equality, that is, of justice towards human beings.",
+   "chapters": [
+    {
+     "n": 44,
+     "en": "Justice",
+     "he": "צדק",
+     "s": "321-329"
+    },
+    {
+     "n": 45,
+     "en": "Respect for the Human Body: Prohibition of Murder, Injury, Beating",
+     "he": "כבוד גוף האדם; איסור רציחה והכאה",
+     "s": "330-333"
+    },
+    {
+     "n": 46,
+     "en": "Respect for Human Property: Prohibition of Stealing, Robbery, Withholding [Possessions]",
+     "he": "כבוד קנין האדם; איסור גנבה, גזלה ועושק",
+     "s": "334-343"
+    },
+    {
+     "n": 47,
+     "en": "Justice in Transfer of Property and in Services",
+     "he": "הצדק בהעברת הקנין וכח הפעולה",
+     "s": "344-356"
+    },
+    {
+     "n": 48,
+     "en": "Measuring and Counting",
+     "he": "מדה ומספר",
+     "s": "357-359"
+    },
+    {
+     "n": 49,
+     "en": "Responsibility for Damage Caused by Property or Physical Force",
+     "he": "האחריות עבור נזק הנגרם על ידי קנין או גוף",
+     "s": "360-367"
+    },
+    {
+     "n": 50,
+     "en": "Falsehood, Lying, Flattery, Hypocrisy",
+     "he": "איסור דיבור שקר, חנופה, גנבת דעת",
+     "s": "368-376"
+    },
+    {
+     "n": 51,
+     "en": "Restriction, Oppression and Vexation",
+     "he": "איסור לחץ, ענוי, אונאת דברים והלבנת פנים",
+     "s": "377-380"
+    },
+    {
+     "n": 52,
+     "en": "Abuse of Physical, Mental and Emotional Weakness",
+     "he": "איסור נתינת מכשול לפני עור",
+     "s": "381-385"
+    },
+    {
+     "n": 53,
+     "en": "Honour and Peace",
+     "he": "כבוד ושלום",
+     "s": "386-392"
+    },
+    {
+     "n": 54,
+     "en": "Witness and Judgment",
+     "he": "עדות ומשפט",
+     "s": "393-394"
+    },
+    {
+     "n": 55,
+     "en": "Cursing",
+     "he": "איסור קללה",
+     "s": "395"
+    }
+   ],
+   "how": "Once you know whose world this is, the first thing it asks is justice: <q>Respect every being around thee and all that is in thee as the creation of thy God.</q> The Mishpaṭim apply this to other people, your equals: their person, body and life, their property, their claim to truth, freedom and peace of mind, and their honour. These are the laws you can understand just by putting yourself in the other person's place."
+  },
+  {
+   "id": "huqqim",
+   "name": "Ḥuqqim",
+   "he": "חֻקִּים",
+   "page": 277,
+   "principle": "justice",
+   "letter": 11,
+   "gloss": "Laws of righteousness towards those beings which are subordinate to man: towards earth, plant, animal, towards one's own body, mind, spirit, and word",
+   "def": "Statements of justice towards subordinate creatures by reason of the obedience due to God; that is, justice towards the earth, plants, and animals, or, if they have become assimilated with your personality, towards your own body and soul.",
+   "chapters": [
+    {
+     "n": 56,
+     "en": "Respecting All Beings as God's Property",
+     "he": "איסור בל תשחית",
+     "s": "396-401"
+    },
+    {
+     "n": 57,
+     "en": "Regarding the Species as Divine Order",
+     "he": "כבוד המינים בתור סדר אלוקי",
+     "s": "402-410"
+    },
+    {
+     "n": 58,
+     "en": "Shilluaḥ HaqQen",
+     "he": "שלוח הקן",
+     "s": "411-413"
+    },
+    {
+     "n": 59,
+     "en": "ʾOtho wĕʾEth Bĕno",
+     "he": "אותו ואת בנו",
+     "s": "414"
+    },
+    {
+     "n": 60,
+     "en": "Respect for the Feelings and Instincts of Animals",
+     "he": "צער בעלי חיים",
+     "s": "415-417"
+    },
+    {
+     "n": 61,
+     "en": "Respect for the Human Corpse",
+     "he": "כבוד נבלת גוף האדם; קבורה",
+     "s": "418-425"
+    },
+    {
+     "n": 62,
+     "en": "Regard for One's Own Body: Suicide, Self-Injury, Self-Ruin, Self-Preservation",
+     "he": "כבוד גוף עצמו; מצות שמירת נפשו ואיסור אבוד לדעת",
+     "s": "426-429"
+    },
+    {
+     "n": 63,
+     "en": "Regarding the Body as the Instrument of the Spirit Exclusively Consecrated to God",
+     "he": "כבוד הגוף בתור כלי שרת; איסור גדידה, קרחה, שרט, כתבת קעקע",
+     "s": "430"
+    },
+    {
+     "n": 64,
+     "en": "Hair-Trimming and Clothing",
+     "he": "עדי השער והמלבוש",
+     "s": "431-433"
+    },
+    {
+     "n": 65,
+     "en": "Zĕnuth",
+     "he": "זנות",
+     "s": "434-438"
+    },
+    {
+     "n": 66,
+     "en": "'Erwa",
+     "he": "ערוה",
+     "s": "439-441"
+    },
+    {
+     "n": 67,
+     "en": "Guarding Against Immorality",
+     "he": "רחוק מהעריות",
+     "s": "442-446"
+    },
+    {
+     "n": 68,
+     "en": "Food",
+     "he": "המזון; מאכלות אסורות",
+     "s": "447-454"
+    },
+    {
+     "n": 69,
+     "en": "Covering and Ennobling of Animal Nature",
+     "he": "קדושת המחנה וצניעות",
+     "s": "455-466"
+    },
+    {
+     "n": 70,
+     "en": "Vows, Free Dedication, and Binding Oath",
+     "he": "נדר, נדבה ושבועת אסר",
+     "s": "467-474"
+    },
+    {
+     "n": 71,
+     "en": "The Majority Rule",
+     "he": "רוב, חזקה, ספק וספק ספקא",
+     "s": "475-479"
+    }
+   ],
+   "how": "The same justice reaches down to everything placed under your care: the earth, plants, animals, and your own body and mind. These laws can look arbitrary only because we cannot stand in a plant's or an animal's place the way we can stand in a neighbour's. If we could, Hirsch says, they would be as plain to us as the Mishpaṭim. So: <q>destroy none; abuse none; waste nothing; employ all things wisely</q>, and <q>respect even the feelings and desires of beasts</q>."
+  },
+  {
+   "id": "miswoth",
+   "name": "Miṣwoth",
+   "he": "מִצְוֹת",
+   "page": 357,
+   "principle": "love",
+   "letter": 12,
+   "gloss": "Commandments of love",
+   "def": "Precepts of love towards all beings without distinction, purely because of the bidding of God and in consideration of our duty as men and Israelites.",
+   "chapters": [
+    {
+     "n": 72,
+     "en": "To Strive Through Love to Draw Near to God",
+     "he": "ללכת בדרכי הבורא",
+     "s": "480-485"
+    },
+    {
+     "n": 73,
+     "en": "Parents",
+     "he": "כבוד אב ואם",
+     "s": "486-488"
+    },
+    {
+     "n": 74,
+     "en": "Respect for Age, Wisdom and Virtue",
+     "he": "הידור פני זקנים",
+     "s": "489-490"
+    },
+    {
+     "n": 75,
+     "en": "Study of the Torah",
+     "he": "תלמוד תורה",
+     "s": "491-495"
+    },
+    {
+     "n": 76,
+     "en": "Environment",
+     "he": "החברה",
+     "s": "496-499"
+    },
+    {
+     "n": 77,
+     "en": "Marriage with Non-Jews and Imitation of Strange Customs and Usages",
+     "he": "חתון וחקת הגוים",
+     "s": "500-505"
+    },
+    {
+     "n": 78,
+     "en": "Obedience to the Torah and its Guardians",
+     "he": "ציות לגדרי הדת",
+     "s": "506-512"
+    },
+    {
+     "n": 79,
+     "en": "Repentance, Tĕshuva",
+     "he": "תשובה",
+     "s": "513-522"
+    },
+    {
+     "n": 80,
+     "en": "Setting up House",
+     "he": "לכונן בית; פריה ורביה",
+     "s": "523-528"
+    },
+    {
+     "n": 81,
+     "en": "Qiddushin and Nissuʾin",
+     "he": "קידושין ונישואין",
+     "s": "529-542"
+    },
+    {
+     "n": 82,
+     "en": "Giṭṭin",
+     "he": "גיטין",
+     "s": "543"
+    },
+    {
+     "n": 83,
+     "en": "Ḥăliṣa",
+     "he": "חליצה",
+     "s": "544-546"
+    },
+    {
+     "n": 84,
+     "en": "Education",
+     "he": "חינוך",
+     "s": "547-556"
+    },
+    {
+     "n": 85,
+     "en": "Rescuing from Danger the Life, Property and Happiness of One's Neighbour",
+     "he": "הצלת חיים",
+     "s": "557-562"
+    },
+    {
+     "n": 86,
+     "en": "Active and Material Support of One's Neighbour in His Undertakings",
+     "he": "עזרה לזולת",
+     "s": "563-568"
+    },
+    {
+     "n": 87,
+     "en": "The Agricultural Worker's Right in Relation to the Produce on which He Labours",
+     "he": "אכילת פועל ממלאכתו",
+     "s": "569"
+    },
+    {
+     "n": 88,
+     "en": "Ṣĕdhaqa and Gĕmiluth Ḥăsadhim, Alms and Charity",
+     "he": "צדקה וגמילות חסדים",
+     "s": "570-580"
+    },
+    {
+     "n": 89,
+     "en": "Vengeance",
+     "he": "נקמה",
+     "s": "581"
+    },
+    {
+     "n": 90,
+     "en": "Teaching and Exhortation",
+     "he": "ללמד ולהוכיח",
+     "s": "582-584"
+    },
+    {
+     "n": 91,
+     "en": "General Rules on Equity, Love and Gratitude",
+     "he": "לעשות הישר והטוב",
+     "s": "585-587"
+    },
+    {
+     "n": 92,
+     "en": "Contribution to the Written Preservation of the Torah",
+     "he": "כתיבת התורה",
+     "s": "588-590"
+    },
+    {
+     "n": 93,
+     "en": "Contribution to the Preservation of the Name of God and to the Disappearance of Pagan Gods",
+     "he": "קדושת השם ואבוד עבודה זרה",
+     "s": "591-592"
+    },
+    {
+     "n": 94,
+     "en": "Oath, Perjury and Blasphemy",
+     "he": "שבועות, קללת השם, והזכרת שם לבטלה",
+     "s": "593-596"
+    },
+    {
+     "n": 95,
+     "en": "Duties Towards the Community",
+     "he": "חובות ציבוריות",
+     "s": "597-606"
+    },
+    {
+     "n": 96,
+     "en": "Duties of the Subject and of the Citizen",
+     "he": "חובת אזרחיות",
+     "s": "607-609"
+    },
+    {
+     "n": 97,
+     "en": "Profaning and Hallowing of the Holy Name",
+     "he": "איסור חילול השם ומצות קידוש השם",
+     "s": "610-615"
+    }
+   ],
+   "how": "Justice keeps you from doing harm; love makes you a blessing. <q>Strive, like Deity, to do all your deeds in love, and thus become a blessing to yourself and your surroundings.</q> The chapters follow that path outward. First you make yourself able to bless: parents, teachers, Torah study, tĕshuva. Then you build a home and raise children. Then you help your neighbour, your community and your country, and so hallow the Holy Name in the world."
+  },
+  {
+   "id": "avodha",
+   "name": "'Ăvodha",
+   "he": "עֲבוֹדָה",
+   "page": 469,
+   "principle": "education",
+   "letter": 14,
+   "gloss": "Divine Service",
+   "def": "Exaltation and sanctification of the inner powers by word-or-deed symbols to the end that our conception of our task be rendered clearer, and we be better fitted to fulfill our mission on earth.",
+   "chapters": [
+    {
+     "n": 98,
+     "en": "Prayer and Prayers",
+     "he": "תפילה",
+     "s": "616-626"
+    },
+    {
+     "n": 99,
+     "en": "Morning Divine Service",
+     "he": "שחרית",
+     "s": "627-634"
+    },
+    {
+     "n": 100,
+     "en": "Divine Morning Service on Special Days",
+     "he": "שחרית למועד וחג",
+     "s": "635-642"
+    },
+    {
+     "n": 101,
+     "en": "Minḥa Service",
+     "he": "מנחה",
+     "s": "643-644"
+    },
+    {
+     "n": 102,
+     "en": "Evening Service",
+     "he": "ערבית",
+     "s": "645-647"
+    },
+    {
+     "n": 103,
+     "en": "Evening Service on Special Days",
+     "he": "ערבית למועד וחג",
+     "s": "648-651"
+    },
+    {
+     "n": 104,
+     "en": "Musaf Service",
+     "he": "מוסף",
+     "s": "652-656"
+    },
+    {
+     "n": 105,
+     "en": "Nĕ'ila Service",
+     "he": "נעילה",
+     "s": "657-658"
+    },
+    {
+     "n": 106,
+     "en": "Communal Worship",
+     "he": "תפילת הצבור",
+     "s": "659-660"
+    },
+    {
+     "n": 107,
+     "en": "Qĕdhusha, Qaddish and Barĕkhu",
+     "he": "קדשה, קדיש וברכו",
+     "s": "661-663"
+    },
+    {
+     "n": 108,
+     "en": "Qĕriʾath HatTorah",
+     "he": "קריאת התורה",
+     "s": "664-667"
+    },
+    {
+     "n": 109,
+     "en": "Hafṭaroth",
+     "he": "הפטרות",
+     "s": "668-670"
+    },
+    {
+     "n": 110,
+     "en": "Piyyuṭim",
+     "he": "פיוטים",
+     "s": "671"
+    },
+    {
+     "n": 111,
+     "en": "Bĕrakhoth",
+     "he": "ברכות",
+     "s": "672-683"
+    },
+    {
+     "n": 112,
+     "en": "Blessing of the Priests",
+     "he": "ברכת כהנים, נשיאת כפים",
+     "s": "684-687"
+    },
+    {
+     "n": 113,
+     "en": "Language",
+     "he": "השפה",
+     "s": "688"
+    },
+    {
+     "n": 114,
+     "en": "Recitation, etc.",
+     "he": "ארשת שפתינו",
+     "s": "689-697"
+    },
+    {
+     "n": 115,
+     "en": "Reverence for the Temple of Zion and Schools",
+     "he": "יראת מקדש",
+     "s": "698-706"
+    },
+    {
+     "n": 116,
+     "en": "Idol-Worship",
+     "he": "איסור עבודת אלילים",
+     "s": "707-709"
+    },
+    {
+     "n": 117,
+     "en": "Prohibition on Making Pictures",
+     "he": "שלא לעשות צורות משמשי מרום",
+     "s": "710-711"
+    },
+    {
+     "n": 118,
+     "en": "'Ăvodha",
+     "he": "קדשת כהן, איסור במה, אבן משכית",
+     "s": "712-719"
+    }
+   ],
+   "how": "Daily life wears these truths down. 'Ăvodha is how we get them back: the effort <q>to regain the eternal verities of the higher life when they have gone astray from us</q>. Today that mostly means tĕfilla, which for Hirsch is less about asking than about forming <q>proper conceptions and resolutions concerning our own personality and our duties toward God, the world, and mankind</q>. That is why he calls our synagogues <q>schools for the grown-up</q>."
+  }
+ ]
+}

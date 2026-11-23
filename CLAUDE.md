@@ -153,7 +153,7 @@ half-letter (5.5×8.5in, the size of a small siddur): running header, page
 numbers, laid out by whichever display options are on (`@page` in
 `layouts/siddur/single.html`, rules under "Print: chapter pages" in
 `assets/siddur.css`). Posters replace that with their own `@page`: the Ḥumash
-Map overview (one Letter landscape page), the print-only ʾAlef-Be poster on
+Map and Six Orders of Horeb overviews (one Letter landscape page each), the print-only ʾAlef-Be poster on
 the Pronunciation page (two Letter portrait pages), and the For Toddlers page
 (one Letter portrait page per display option that's on). Posters are Letter
 portrait by default (the homeschool standard; larger sizes come from the

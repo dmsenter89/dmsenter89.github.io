@@ -726,16 +726,16 @@ html.show-translation .siddur-rubric .siddur-translation {
    is in the layout so other siddur pages keep portrait). Always light;
    "Quiz me" prints a fill-in copy with ruled blanks. */
 @media print {
-  html:has(.cm-poster, .ab-poster, .tp-poster) {
+  html:has(.cm-poster, .hb-poster, .ab-poster, .tp-poster) {
     --siddur-bg: #fff; --siddur-fg: #1a1a1a; --siddur-muted: #555; --siddur-border: #ccc;
     --siddur-accent: #7a4a2a; --siddur-sidebar-bg: #f5f2ee; --siddur-highlight: transparent;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
   html:has(.cm-poster) { font-size: 11.4pt; }
-  html:has(.cm-poster, .ab-poster, .tp-poster) body { background: #fff; }
+  html:has(.cm-poster, .hb-poster, .ab-poster, .tp-poster) body { background: #fff; }
   .siddur-sidebar, .siddur-menu-toggle, .siddur-sidebar-backdrop { display: none !important; }
-  .siddur-main:has(.cm-poster, .ab-poster, .tp-poster) { padding: 0; max-width: none; }
+  .siddur-main:has(.cm-poster, .hb-poster, .ab-poster, .tp-poster) { padding: 0; max-width: none; }
   .siddur-main:has(.cm-poster) > :not(#five-books), #five-books > :not(.cm-poster), .cm-note { display: none; }
   #five-books { margin: 0; }
   .cm-poster { width: auto; }
@@ -789,6 +789,111 @@ html.show-translation .siddur-rubric .siddur-translation {
   user-select: none;
 }
 .siddur-main:has(#cm-quiz:checked) .cm-aid { display: none; }
+
+/* --- Six Orders of Horeb (Appendix > Taryag Miṣwoth) --- */
+
+/* Reuses the Ḥumash Map's tools, quiz (.cm-word) and print colors. The
+   poster is a six-column grid: principle bands (spanning runs of orders),
+   then the order heads, then the chapter lists. The three principles keep
+   one color each everywhere on the page. */
+.hb-education { --hb: color-mix(in srgb, var(--siddur-accent) 22%, var(--siddur-bg)); --hb-fg: var(--siddur-fg); }
+.hb-justice { --hb: var(--siddur-accent); --hb-fg: var(--siddur-bg); }
+.hb-love { --hb: color-mix(in srgb, var(--siddur-fg) 55%, var(--siddur-bg)); --hb-fg: var(--siddur-bg); }
+.hb-poster { --gap: 0.4rem; }
+@media (min-width: 769px) {
+  .hb-poster { width: max(100%, min(70rem, 100vw - 260px - 5rem)); }
+}
+.hb-goal { margin: 0.25rem 0 0.75rem; text-align: center; }
+.hb-goal p { margin: 0; }
+.hb-q { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--siddur-muted); }
+.hb-a { font-size: 1.3rem; font-weight: 600; color: var(--siddur-accent); }
+.hb-m { font-size: 0.9rem; }
+.hb-m a { font-size: 0.8rem; white-space: nowrap; }
+/* Narrow screens: one column, each list under its head (inline `order`). */
+.hb-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--gap); }
+.hb-band { display: none; }
+.hb-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 0 0.35rem;
+  margin-top: 0.6rem;
+  padding: 0.35rem 0.5rem 0.4rem;
+  border-radius: 8px 8px 0 0;
+  background: var(--hb);
+  color: var(--hb-fg);
+  text-decoration: none;
+}
+.hb-num { grid-row: 1 / 3; align-self: center; font-size: 1.4rem; font-weight: 700; opacity: 0.6; }
+.hb-he { justify-self: start; font: 600 1.15rem "Noto Serif Hebrew", serif; line-height: 1.3; }
+.hb-name { font-weight: 700; font-size: 0.95rem; }
+.hb-gloss, .hb-tag { grid-column: 1 / 3; font-size: 0.7rem; line-height: 1.3; }
+.hb-gloss { font-style: italic; margin-top: 0.15rem; }
+.hb-tag { margin-top: 0.2rem; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.8; }
+.hb-chs { list-style: none; margin: 0; padding: 0.15rem 0; border: 1px solid var(--siddur-border); border-top: 0; border-radius: 0 0 8px 8px; font-size: 0.74rem; line-height: 1.25; }
+.hb-chs a { display: grid; grid-template-columns: 1.8rem 1fr; padding: 0.12rem 0.4rem 0.12rem 0.2rem; color: inherit; text-decoration: none; }
+.hb-chs a:hover { background: var(--siddur-highlight); color: var(--siddur-accent); }
+.hb-cn { text-align: right; padding-right: 0.3rem; color: var(--siddur-muted); font-variant-numeric: tabular-nums; }
+.hb-legend { list-style: none; padding: 0; margin: 0.8rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.4rem 1rem; font-size: 0.85rem; }
+.hb-legend li { position: relative; padding-left: 1.5rem; }
+.hb-legend i { position: absolute; left: 0; top: 0.2rem; width: 0.95rem; height: 0.95rem; border-radius: 3px; background: var(--hb); }
+
+/* Wide screens and print: the six orders side by side, under the bands.
+   Column weights follow how long each order's chapter titles run. */
+@media (min-width: 769px), print {
+  .hb-grid { grid-template-columns: 8fr 11fr 10fr 11fr 15fr 9.5fr; grid-template-rows: auto auto 1fr; }
+  .hb-band {
+    display: block;
+    grid-row: 1;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    background: var(--hb);
+    color: var(--hb-fg);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .hb-head { grid-row: 2; align-self: stretch; margin-top: 0.4rem; align-content: start; }
+  .hb-tag { display: none; }
+  .hb-chs { grid-row: 3; align-self: stretch; }
+}
+
+/* Order sections below the poster. */
+.hb-h2he { font: 600 1.1em "Noto Serif Hebrew", serif; color: var(--siddur-muted); }
+.hb-sub { margin: 0 0 0.35rem; }
+.hb-pill { display: inline-block; padding: 0 0.55rem; border-radius: 999px; background: var(--hb); color: var(--hb-fg); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.hb-def { margin: 0.6rem 0; padding: 0.1rem 0 0.1rem 0.9rem; border-left: 3px solid var(--siddur-border); font-style: italic; }
+.hb-def a { font-style: normal; font-size: 0.8rem; white-space: nowrap; }
+.hb-list { list-style: none; margin: 0.6rem 0 0; padding: 0; font-size: 0.92rem; }
+.hb-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; padding: 0.3rem 0.4rem; border-top: 1px dashed var(--siddur-border); scroll-margin-top: 4rem; }
+.hb-list li:first-child { border-top: 0; }
+.hb-len { flex: 1 1 14rem; }
+.hb-lhe { font: 0.85rem "Noto Serif Hebrew", serif; color: var(--siddur-muted); }
+.hb-list .cm-ref { margin-left: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hb-hit { animation: hb-hit 2s ease-out; }
+@keyframes hb-hit { from { background: var(--siddur-highlight); } }
+.hb-weiner td, .hb-weiner th { white-space: normal; vertical-align: top; }
+.hb-weiner .hb-whalf { width: 9rem; }
+.hb-weiner .hb-whalf small { display: block; margin-top: 0.3rem; font-weight: 400; font-style: italic; color: var(--siddur-muted); }
+.hb-weiner .hb-wtop { text-align: center; background: var(--siddur-sidebar-bg); }
+
+@media print {
+  html:has(.hb-poster) { font-size: 9.9pt; }
+  .siddur-main:has(.hb-poster) > :not(#overview), #overview > :not(.hb-poster) { display: none; }
+  #overview { margin: 0; }
+  .hb-poster { width: auto; }
+  .hb-goal { margin: 0 0 0.45rem; }
+  .hb-a { font-size: 1.25rem; }
+  .hb-chs { font-size: 0.7rem; line-height: 1.2; }
+  .hb-chs a { padding-top: 0.06rem; padding-bottom: 0.06rem; }
+  .hb-m a { color: var(--siddur-muted); }
+  .hb-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.4rem; margin-top: 0.45rem; font-size: 0.72rem; }
+  .hb-legend li { white-space: nowrap; padding-left: 1.2rem; }
+  .hb-legend i { width: 0.8rem; height: 0.8rem; }
+  html .siddur-main:has(#cm-quiz:checked) .hb-poster .cm-word:not(.shown) { display: inline-block; min-width: 5em; color: transparent; background: none; border-bottom: 1px solid var(--hb-fg, var(--siddur-muted)); border-radius: 0; }
+}
 
 /* --- ʾAlef-Be poster (print only, Pronunciation page) --- */
 

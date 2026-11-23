@@ -1,0 +1,109 @@
+{{ define "main" }}
+
+{{- /* Six Orders of Horeb (Appendix > Taryag Miṣwoth), from
+       data/siddur/appendix/horeb.json:
+         { goal: {q, a, mission, src, ref},
+           principles: [{id, name, line, def}],        Nineteen Letters 10
+           weiner: [{part, as}],                       screen-only comparison
+           parts: [{id, name, he, page, principle, letter, gloss, def, how,
+                    chapters: [{n, en, he, s}]}] }      s = Hirsch's § range
+       Chapter titles and part glosses are Grunfeld's; chapters and § ranges
+       come from Sefaria's "Topic" grouping of Horeb. The overview is the
+       printable poster; .cm-word is what "Quiz me" blanks (shared with the
+       Ḥumash Map, see siddur-quiz.html). */ -}}
+{{- $v := index hugo.Data.siddur.appendix "horeb" }}
+{{- $pr := dict }}{{ range $v.principles }}{{ $pr = merge $pr (dict .id .) }}{{ end }}
+{{- /* Runs of adjacent orders under the same principle, for the bands. */ -}}
+{{- $runs := slice }}{{ $cur := "" }}{{ $len := 0 }}
+{{- range $v.parts }}{{ if eq .principle $cur }}{{ $len = add $len 1 }}{{ else }}{{ if $cur }}{{ $runs = $runs | append (dict "p" $cur "n" $len) }}{{ end }}{{ $cur = .principle }}{{ $len = 1 }}{{ end }}{{ end }}
+{{- $runs = $runs | append (dict "p" $cur "n" $len) }}
+
+<h1 class="siddur-page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="siddur-prose">{{ . }}</div>{{ end }}
+
+<div class="cm-tools"><label class="cm-quiz"><input type="checkbox" id="cm-quiz"> Quiz me</label><button type="button" class="cm-printbtn" onclick="print()">Print poster</button></div>
+
+<nav class="ey-nav" aria-label="Sections">
+  <a href="#overview">Overview</a>
+  {{- range $v.parts }}<a href="#{{ .id }}">{{ .name }}</a>{{ end }}
+  <a href="#another-view">Another view</a>
+</nav>
+
+<section class="ey-section" id="overview">
+  <h2>The Six Orders</h2>
+  <div class="hb-poster">
+    {{- with $v.goal }}
+    <div class="hb-goal">
+      <p class="hb-q"><span class="cm-print">The Six Orders of Horeb · </span>{{ .q }}</p>
+      <p class="hb-a">“{{ .a }}”</p>
+      <p class="hb-m">{{ .mission }} <a class="cm-muted" href="https://www.sefaria.org/{{ .ref }}">Hirsch, {{ .src }}</a></p>
+    </div>
+    {{- end }}
+    <div class="hb-grid">
+      {{- range $runs }}<div class="hb-band hb-{{ .p }}" style="grid-column: span {{ .n }}"><span class="cm-word">{{ (index $pr .p).name }}</span></div>{{ end }}
+      {{- range $i, $p := $v.parts }}
+      <a class="hb-head hb-{{ .principle }}" href="#{{ .id }}" style="order: {{ mul $i 2 }}">
+        <span class="hb-num">{{ add $i 1 }}</span>
+        <span class="hb-he" lang="he" dir="rtl"><span class="cm-word">{{ .he }}</span></span>
+        <span class="hb-name"><span class="cm-word">{{ .name }}</span></span>
+        <span class="hb-gloss">{{ .gloss }}</span>
+        <span class="hb-tag">{{ (index $pr .principle).name }}</span>
+      </a>
+      {{- end }}
+      {{- range $i, $p := $v.parts }}
+      <ol class="hb-chs" style="order: {{ add (mul $i 2) 1 }}">
+        {{- range .chapters }}<li><a href="#ch-{{ .n }}"><span class="hb-cn">{{ .n }}</span>{{ .en }}</a></li>{{ end }}
+      </ol>
+      {{- end }}
+    </div>
+    <ul class="hb-legend">
+      {{- range $v.principles }}<li><i class="hb-{{ .id }}"></i><strong><span class="cm-word">{{ .name }}</span></strong> {{ .line }}</li>{{ end }}
+    </ul>
+  </div>
+</section>
+
+{{- range $i, $p := $v.parts }}
+{{- $pp := index $pr .principle }}
+<section class="ey-section" id="{{ .id }}">
+  <h2>{{ add $i 1 }}. <span class="cm-word">{{ .name }}</span> <span class="hb-h2he" lang="he" dir="rtl"><span class="cm-word">{{ .he }}</span></span></h2>
+  <p class="hb-sub"><em>{{ .gloss }}</em><span class="cm-muted"> · Grunfeld p. {{ .page }}</span></p>
+  <p class="hb-sub"><span class="hb-pill hb-{{ .principle }}"><span class="cm-word">{{ $pp.name }}</span></span> <span class="cm-muted">{{ $pp.line }}</span></p>
+  <blockquote class="hb-def">{{ .def }} <a class="cm-muted" href="https://www.sefaria.org/Nineteen_Letters.10">Nineteen Letters, Letter 10</a></blockquote>
+  <p class="cm-intro">{{ .how | safeHTML }} <a class="cm-muted" href="https://www.sefaria.org/Nineteen_Letters.{{ .letter }}">Letter {{ .letter }}</a></p>
+  <ol class="hb-list">
+    {{- range .chapters }}
+    <li id="ch-{{ .n }}"><span class="cm-n">{{ .n }}</span><span class="hb-len">{{ .en }}</span><span class="hb-lhe" lang="he" dir="rtl">{{ .he }}</span><a class="ey-ref cm-ref" href="https://www.sefaria.org/Horeb.{{ .s }}">§{{ replace .s "-" "–" }}</a></li>
+    {{- end }}
+  </ol>
+</section>
+{{- end }}
+
+<section class="ey-section" id="another-view">
+  <h2>Another Way to Cut It</h2>
+  <p class="cm-intro">Rabbi Yitzi Weiner's <em>On One Foot</em> (2014) builds a popular chart on Hirsch's orders. He splits three of them into nine boxes and groups the boxes into two halves: miṣwoth of emulating Hashem, and miṣwoth that inspire a relationship with Him. The first half is Hirsch's justice and love, the second his education. On top he puts a purpose taken from the Ramḥal rather than from Hirsch. It's a helpful lens, but it isn't Hirsch's own scheme, so the poster keeps to <em>Horeb</em>.</p>
+  {{- with $v.weiner }}
+  <div class="siddur-table-wrap"><table class="siddur-table hb-weiner">
+    <thead><tr><th>Half</th><th>On One Foot</th><th>What it covers</th><th>Horeb</th></tr></thead>
+    <tbody>
+      <tr><td colspan="4" class="hb-wtop">{{ .purpose | safeHTML }}</td></tr>
+      {{- range $h := .halves }}
+      {{- range $i, $b := .boxes }}{{ $part := index (where $v.parts "id" .part) 0 }}
+      <tr>
+        {{- if not $i }}<th rowspan="{{ len $h.boxes }}" class="hb-whalf">{{ $h.name }}<small>{{ $h.hirsch }}</small></th>{{ end }}
+        <td><strong>{{ .name }}</strong></td><td>{{ .what }}</td><td><a href="#{{ .part }}">{{ $part.name }}</a></td>
+      </tr>
+      {{- end }}
+      {{- end }}
+    </tbody>
+  </table></div>
+  {{- end }}
+</section>
+
+<style>@page { size: letter landscape; margin: 0.35in; }</style>
+<script>
+// A link to a chapter (#ch-56) scrolls to it; highlight it briefly.
+function hbFlash() { const li = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (li && li.tagName === 'LI') { li.classList.remove('hb-hit'); void li.offsetWidth; li.classList.add('hb-hit'); } }
+hbFlash(); addEventListener('hashchange', hbFlash);
+</script>
+{{ partial "siddur-quiz.html" . }}
+{{ end }}

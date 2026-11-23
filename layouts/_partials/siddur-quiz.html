@@ -1,0 +1,9 @@
+<script>
+// Quiz me (#cm-quiz): tap a blanked .cm-word to reveal it (without toggling its <details>).
+const cmQuiz = document.getElementById('cm-quiz');
+cmQuiz.addEventListener('change', () => document.querySelectorAll('.cm-word.shown').forEach(w => w.classList.remove('shown')));
+document.addEventListener('click', e => {
+  const w = cmQuiz.checked && e.target.closest('.cm-word');
+  if (w) { e.preventDefault(); w.classList.toggle('shown'); }
+});
+</script>
