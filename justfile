@@ -60,6 +60,10 @@ update file="":
 update-transliteration-table:
     cd siddur-build && node generate-transliteration-table.mjs
 
+# Check the 613-miṣwoth table (add --aht to cross-check against AlHatorah; needs network)
+check-miswoth *args:
+    cd siddur-build && node check-miswoth.mjs {{ args }}
+
 # Regenerate the Appendix > Seder ha-Mishmarah table from its source file
 update-seder-hamishmarah:
     cd siddur-build && node generate-seder-hamishmarah.mjs

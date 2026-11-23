@@ -1,0 +1,4981 @@
+{
+ "A1": {
+  "he": "מִצְוָה רִאשׁוֹנָה מִמִּצְווֹת עֲשֵׂה, לֵידַע שֶׁיֵּשׁ שָׁם אֱלוֹהַּ, שֶׁנֶּאֱמָר \"אָנֹכִי ה' אֱלֹהֶיךָ\" (שמות כ,ב; דברים ה,ו).",
+  "en": "To know that there is a God.",
+  "refs": [
+   "Exodus 20:2",
+   "Deuteronomy 5:6"
+  ],
+  "hinukh": 25
+ },
+ "A2": {
+  "he": "לְיַחֲדוֹ, שֶׁנֶּאֱמָר \"ה' אֱלֹהֵינוּ, ה' אֶחָד\" (דברים ו,ד).",
+  "en": "To acknowledge His unity.",
+  "refs": [
+   "Deuteronomy 6:4"
+  ],
+  "hinukh": 417
+ },
+ "A3": {
+  "he": "לְאָהֳבוֹ, שֶׁנֶּאֱמָר \"וְאָהַבְתָּ, אֵת ה' אֱלֹהֶיךָ\" (דברים ו,ה; דברים יא,א).",
+  "en": "To love Him.",
+  "refs": [
+   "Deuteronomy 6:5",
+   "Deuteronomy 11:1"
+  ],
+  "hinukh": 418
+ },
+ "A4": {
+  "he": "לְיִרְאָה מִמֶּנּוּ, שֶׁנֶּאֱמָר \"אֶת-ה' אֱלֹהֶיךָ תִּירָא\" (דברים ו,יג; דברים י,כ).",
+  "en": "To fear Him.",
+  "refs": [
+   "Deuteronomy 6:13",
+   "Deuteronomy 10:20"
+  ],
+  "hinukh": 432
+ },
+ "A5": {
+  "he": "לְהִתְפַּלַּל לוֹ, שֶׁנֶּאֱמָר \"וַעֲבַדְתֶּם, אֵת ה' אֱלֹהֵיכֶם\" (שמות כג,כה); עֲבוֹדָה זוֹ תְּפִלָּה.",
+  "en": "To pray to Him.",
+  "refs": [
+   "Exodus 23:25"
+  ],
+  "hinukh": 433
+ },
+ "A6": {
+  "he": "לְדָבְקָה בּוֹ, שֶׁנֶּאֱמָר \"וּבוֹ תִדְבָּק\" (דברים י,כ).",
+  "en": "To cleave to Him.",
+  "refs": [
+   "Deuteronomy 10:20"
+  ],
+  "hinukh": 434
+ },
+ "A7": {
+  "he": "לְהִשָּׁבַע בִּשְׁמוֹ, שֶׁנֶּאֱמָר \"וּבִשְׁמוֹ, תִּשָּׁבֵעַ\" (דברים ו,יג; דברים י,כ).",
+  "en": "To swear by His name.",
+  "refs": [
+   "Deuteronomy 6:13",
+   "Deuteronomy 10:20"
+  ],
+  "hinukh": 435
+ },
+ "A8": {
+  "he": "לְהִדַּמּוֹת בִּדְרָכָיו הַטּוֹבִים וְהַיְּשָׁרִים, שֶׁנֶּאֱמָר \"וְהָלַכְתָּ, בִּדְרָכָיו\" (דברים כח,ט).",
+  "en": "To resemble Him in His ways.",
+  "refs": [
+   "Deuteronomy 28:9"
+  ],
+  "hinukh": 611
+ },
+ "A9": {
+  "he": "לְקַדַּשׁ שְׁמוֹ, שֶׁנֶּאֱמָר \"וְנִקְדַּשְׁתִּי, בְּתוֹךְ בְּנֵי יִשְׂרָאֵל\" (ויקרא כב,לב).",
+  "en": "To sanctify His name.",
+  "refs": [
+   "Leviticus 22:32"
+  ],
+  "hinukh": 296
+ },
+ "A10": {
+  "he": "לִקְרוֹת קִרְיַת שְׁמַע פַּעֲמַיִם בְּכָל יוֹם, שֶׁנֶּאֱמָר \"וְדִבַּרְתָּ בָּם . . . וּבְשָׁכְבְּךָ וּבְקוּמֶךָ\" (דברים ו,ז).",
+  "en": "To recite the Shĕma' twice every day.",
+  "refs": [
+   "Deuteronomy 6:7"
+  ],
+  "hinukh": 420
+ },
+ "A11": {
+  "he": "לִלְמֹד תּוֹרָה וּלְלַמְּדָהּ, שֶׁנֶּאֱמָר \"וְשִׁנַּנְתָּם לְבָנֶיךָ\" (דברים ו,ז).",
+  "en": "To study and to teach others the Torah.",
+  "refs": [
+   "Deuteronomy 6:7"
+  ],
+  "hinukh": 419
+ },
+ "A12": {
+  "he": "לִקְשֹׁר תְּפִלִּין בָּרֹאשׁ, שֶׁנֶּאֱמָר \"וְהָיוּ לְטֹטָפֹת, בֵּין עֵינֶיךָ\" (דברים ו,ח).",
+  "en": "To put on tĕfillin on the head.",
+  "refs": [
+   "Deuteronomy 6:8"
+  ],
+  "hinukh": 422
+ },
+ "A13": {
+  "he": "לִקְשֹׁר תְּפִלִּין בַּיָּד, שֶׁנֶּאֱמָר \"וּקְשַׁרְתָּם לְאוֹת, עַל-יָדֶךָ\" (דברים ו,ח).",
+  "en": "To put on tĕfillin on the arm.",
+  "refs": [
+   "Deuteronomy 6:8"
+  ],
+  "hinukh": 421
+ },
+ "A14": {
+  "he": "לַעֲשׂוֹת צִיצִית, שֶׁנֶּאֱמָר \"וְעָשׂוּ לָהֶם צִיצִת\" (במדבר טו,לח).",
+  "en": "To make ṣiṣith.",
+  "refs": [
+   "Numbers 15:38"
+  ],
+  "hinukh": 386
+ },
+ "A15": {
+  "he": "לִקְבֹּעַ מְזוּזָה, שֶׁנֶּאֱמָר \"וּכְתַבְתָּם עַל-מְזֻזוֹת\" (דברים ו,ט; דברים יא,כ).",
+  "en": "To affix a mĕzuza.",
+  "refs": [
+   "Deuteronomy 6:9",
+   "Deuteronomy 11:20"
+  ],
+  "hinukh": 423
+ },
+ "A16": {
+  "he": "לְהַקְהִיל אֶת הָעָם לִשְׁמֹעַ תּוֹרָה בְּמוֹצָאֵי שְׁבִיעִית, שֶׁנֶּאֱמָר \"הַקְהֵל אֶת-הָעָם\" (דברים לא,יב).",
+  "en": "To gather the people to hear the Torah after every Shĕmiṭṭa year (haqhel).",
+  "refs": [
+   "Deuteronomy 31:12"
+  ],
+  "hinukh": 612
+ },
+ "A17": {
+  "he": "לִכְתֹּב כָּל אִישׁ סֵפֶר תּוֹרָה לְעַצְמוֹ, שֶׁנֶּאֱמָר \"כִּתְבוּ לָכֶם אֶת-הַשִּׁירָה הַזֹּאת\" (דברים לא,יט).",
+  "en": "To write a copy of the Torah for oneself.",
+  "refs": [
+   "Deuteronomy 31:19"
+  ],
+  "hinukh": 613,
+  "shm": 18
+ },
+ "A18": {
+  "he": "לִכְתֹּב הַמֶּלֶךְ סֵפֶר תּוֹרָה לְעַצְמוֹ, יָתֵר עַל הָאֶחָד שֶׁלְּכָל אָדָם, עַד שֶׁיִּהְיֶה לוֹ שְׁתֵּי תּוֹרוֹת, שֶׁנֶּאֱמָר \"וְכָתַב לוֹ אֶת-מִשְׁנֵה הַתּוֹרָה הַזֹּאת\" (דברים יז,יח).",
+  "en": "That the king write a special copy of the Torah for himself.",
+  "refs": [
+   "Deuteronomy 17:18"
+  ],
+  "hinukh": 503,
+  "shm": 17
+ },
+ "A19": {
+  "he": "לְבָרַךְ אַחַר הַמָּזוֹן, שֶׁנֶּאֱמָר \"וְאָכַלְתָּ, וְשָׂבָעְתָּ--וּבֵרַכְתָּ\" (דברים ח,י).",
+  "en": "To say a bĕrakha after eating.",
+  "refs": [
+   "Deuteronomy 8:10"
+  ],
+  "hinukh": 430
+ },
+ "A20": {
+  "he": "לִבְנוֹת בֵּית הַבְּחִירָה, שֶׁנֶּאֱמָר \"וְעָשׂוּ לִי, מִקְדָּשׁ\" (שמות כה,ח).",
+  "en": "To build the Miqdash.",
+  "refs": [
+   "Exodus 25:8"
+  ],
+  "hinukh": 95
+ },
+ "A21": {
+  "he": "לְיִרְאָה מִבַּיִת זֶה, שֶׁנֶּאֱמָר \"וּמִקְדָּשִׁי תִּירָאוּ\" (ויקרא יט,ל; ויקרא כו,ב).",
+  "en": "To hold the Miqdash in awe.",
+  "refs": [
+   "Leviticus 19:30",
+   "Leviticus 26:2"
+  ],
+  "hinukh": 254
+ },
+ "A22": {
+  "he": "לִשְׁמֹר בַּיִת זֶה תָּמִיד, שֶׁנֶּאֱמָר \"וְאַתָּה וּבָנֶיךָ אִתָּךְ, לִפְנֵי אֹהֶל הָעֵדֻת\" (במדבר יח,ב).",
+  "en": "To guard the Miqdash at all times.",
+  "refs": [
+   "Numbers 18:2"
+  ],
+  "hinukh": 388
+ },
+ "A23": {
+  "he": "לִהְיוֹת הַלֵּוִי עוֹבֵד בַּמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"וְעָבַד הַלֵּוִי הוּא\" (במדבר יח,כג).",
+  "en": "That the Lĕwiyyim serve in the Miqdash.",
+  "refs": [
+   "Numbers 18:23"
+  ],
+  "hinukh": 394
+ },
+ "A24": {
+  "he": "לְקַדַּשׁ הַכּוֹהֵן יָדָיו וְרַגְלָיו בְּשָׁעַת הָעֲבוֹדָה, שֶׁנֶּאֱמָר \"וְרָחֲצוּ אַהֲרֹן וּבָנָיו . . .\" (שמות ל,יט).",
+  "en": "That at services the kohănim wash their hands and feet.",
+  "refs": [
+   "Exodus 30:19"
+  ],
+  "hinukh": 106
+ },
+ "A25": {
+  "he": "לַעֲרֹךְ נֵרוֹת בַּמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"יַעֲרֹךְ אֹתוֹ אַהֲרֹן וּבָנָיו\" (שמות כז,כא).",
+  "en": "That the kohănim light the lamps in the Miqdash.",
+  "refs": [
+   "Exodus 27:21"
+  ],
+  "hinukh": 98
+ },
+ "A26": {
+  "he": "לְבָרַךְ הַכּוֹהֲנִים אֶת יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"כֹּה תְבָרְכוּ אֶת-בְּנֵי יִשְׂרָאֵל\" (במדבר ו,כג).",
+  "en": "That the kohănim bless Israel.",
+  "refs": [
+   "Numbers 6:23"
+  ],
+  "hinukh": 378
+ },
+ "A27": {
+  "he": "לְהַסְדִּיר לֶחֶם וּלְבוֹנָה לִפְנֵי ה' בְּכָל שַׁבָּת, שֶׁנֶּאֱמָר \"וְנָתַתָּ עַל-הַשֻּׁלְחָן לֶחֶם פָּנִים\" (שמות כה,ל).",
+  "en": "To set out the showbread and frankincense before Hashem every Shabbath.",
+  "refs": [
+   "Exodus 25:30"
+  ],
+  "hinukh": 97
+ },
+ "A28": {
+  "he": "לְהַקְטִיר קְטֹרֶת פַּעֲמַיִם בַּיּוֹם, שֶׁנֶּאֱמָר \"וְהִקְטִיר עָלָיו אַהֲרֹן, קְטֹרֶת סַמִּים\" (שמות ל,ז).",
+  "en": "To burn incense twice each day.",
+  "refs": [
+   "Exodus 30:7"
+  ],
+  "hinukh": 103
+ },
+ "A29": {
+  "he": "לַעֲרֹךְ אֵשׁ בְּמִזְבַּח הָעוֹלָה תָּמִיד, שֶׁנֶּאֱמָר \"אֵשׁ, תָּמִיד תּוּקַד עַל-הַמִּזְבֵּחַ\" (ויקרא ו,ו).",
+  "en": "To keep fire continually upon the altar.",
+  "refs": [
+   "Leviticus 6:6"
+  ],
+  "hinukh": 132
+ },
+ "A30": {
+  "he": "לְהָרִים הַדֶּשֶׁן מֵעַל הַמִּזְבֵּחַ בְּכָל יוֹם, שֶׁנֶּאֱמָר \"וְהֵרִים אֶת-הַדֶּשֶׁן\" (ויקרא ו,ג).",
+  "en": "To remove daily the ashes from the altar.",
+  "refs": [
+   "Leviticus 6:3"
+  ],
+  "hinukh": 131
+ },
+ "A31": {
+  "he": "לְשַׁלַּח טְמֵאִים מִמַּחֲנֵה שְׁכִינָה שְׁהוּא הַמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"וִישַׁלְּחוּ מִן-הַמַּחֲנֶה, כָּל-צָרוּעַ וְכָל-זָב\" (במדבר ה,ב).",
+  "en": "To put the impure persons out of the holy place.",
+  "refs": [
+   "Numbers 5:2"
+  ],
+  "hinukh": 362
+ },
+ "A32": {
+  "he": "לַחְלֹק כָּבוֹד לְזַרְעוֹ שֶׁלְּאַהֲרוֹן וּלְהַקְדִּימוֹ לְכָל דָּבָר שֶׁבִּקְדֻשָּׁה, שֶׁנֶּאֱמָר \"וְקִדַּשְׁתּוֹ\" (ויקרא כא,ח).",
+  "en": "That the Aaronites have the place of honor.",
+  "refs": [
+   "Leviticus 21:8"
+  ],
+  "hinukh": 269
+ },
+ "A33": {
+  "he": "לִהְיוֹת הַכּוֹהֲנִים לוֹבְשִׁים לָעֲבוֹדָה בִּגְדֵי כְּהֻנָּה, שֶׁנֶּאֱמָר \"וְעָשִׂיתָ בִגְדֵי-קֹדֶשׁ\" (שמות כח,ב).",
+  "en": "To clothe the Aaronites with priestly garments.",
+  "refs": [
+   "Exodus 28:2"
+  ],
+  "hinukh": 99
+ },
+ "A34": {
+  "he": "לָשֵׂאת הָאָרוֹן עַל הַכָּתֵף כְּשֶׁנּוֹשְׂאִין אוֹתוֹ, שֶׁנֶּאֱמָר \"בַּכָּתֵף יִשָּׂאוּ\" (במדבר ז,ט).",
+  "en": "To carry the Ark on the shoulder.",
+  "refs": [
+   "Numbers 7:9"
+  ],
+  "hinukh": 379
+ },
+ "A35": {
+  "he": "לִמְשֹׁחַ כּוֹהֲנִים גְּדוֹלִים וּמְלָכִים בְּשֶׁמֶן הַמִּשְׁחָה, שֶׁנֶּאֱמָר \"שֶׁמֶן מִשְׁחַת-קֹדֶשׁ יִהְיֶה זֶה\" (שמות ל,לא).",
+  "en": "To anoint the kohen gadhol and kings with the anointing oil.",
+  "refs": [
+   "Exodus 30:31"
+  ],
+  "hinukh": 107
+ },
+ "A36": {
+  "he": "לִהְיוֹת הַכּוֹהֲנִים עוֹבְדִין בַּמִּקְדָּשׁ מִשְׁמָרוֹת מִשְׁמָרוֹת, וּבַמּוֹעֲדִים עוֹבְדִין כְּאֶחָד, שֶׁנֶּאֱמָר \"וְכִי-יָבֹא הַלֵּוִי . . . לְבַד מִמְכָּרָיו, עַל-הָאָבוֹת\" (דברים יח,ו-ח).",
+  "en": "That the kohănim officiate by turns, save during holidays, when they officiate together.",
+  "refs": [
+   "Deuteronomy 18:6-8"
+  ],
+  "hinukh": 509
+ },
+ "A37": {
+  "he": "לִהְיוֹת הַכּוֹהֲנִים מִטַּמֵּאִין לִקְרוֹבֵיהֶם וּמִתְאַבְּלִין עֲלֵיהֶן כִּשְׁאָר יִשְׂרָאֵל שְׁהֶן מְצֻוִּין לְהִתְאַבַּל עַל מֵתֵיהֶן, שֶׁנֶּאֱמָר \"לָהּ, יִטַּמָּא\" (ויקרא כא,ג).",
+  "en": "That the kohănim mourn and contaminate themselves for the dead of amongst their near relatives.",
+  "refs": [
+   "Leviticus 21:3"
+  ],
+  "hinukh": 264
+ },
+ "A38": {
+  "he": "לִהְיוֹת כּוֹהֵן גָּדוֹל נוֹשֵׂא בְּתוּלָה, שֶׁנֶּאֱמָר \"וְהוּא, אִשָּׁה בִבְתוּלֶיהָ יִקָּח\" (ויקרא כא,יג).",
+  "en": "That the kohen gadhol marry a virgin.",
+  "refs": [
+   "Leviticus 21:13"
+  ],
+  "hinukh": 272
+ },
+ "A39": {
+  "he": "לְהַקְרִיב תְּמִידִין בְּכָל יוֹם, שֶׁנֶּאֱמָר \"שְׁנַיִם לַיּוֹם, עֹלָה תָמִיד\" (במדבר כח,ג).",
+  "en": "To offer the tamidh offerings every day.",
+  "refs": [
+   "Numbers 28:3"
+  ],
+  "hinukh": 401
+ },
+ "A40": {
+  "he": "לְהַקְרִיב כּוֹהֵן גָּדוֹל מִנְחָה בְּכָל יוֹם, שֶׁנֶּאֱמָר \"זֶה קָרְבַּן אַהֲרֹן וּבָנָיו\" (ויקרא ו,יג).",
+  "en": "That the kohen gadhol offer a minḥa every day.",
+  "refs": [
+   "Leviticus 6:13"
+  ],
+  "hinukh": 136
+ },
+ "A41": {
+  "he": "לְהוֹסִיף קָרְבָּן אַחֵר בְּכָל שַׁבָּת, שֶׁנֶּאֱמָר \"וּבְיוֹם, הַשַּׁבָּת--שְׁנֵי-כְבָשִׂים\" (במדבר כח,ט).",
+  "en": "To bring an additional (musaf) offering every Shabbath.",
+  "refs": [
+   "Numbers 28:9"
+  ],
+  "hinukh": 402
+ },
+ "A42": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּכָל רֹאשׁ חֹדֶשׁ וְחֹדֶשׁ, שֶׁנֶּאֱמָר \"וּבְרָאשֵׁי, חָדְשֵׁיכֶם\" (במדבר כח,יא).",
+  "en": "To bring an additional (musaf) offering on every Rosh Ḥodhesh.",
+  "refs": [
+   "Numbers 28:11"
+  ],
+  "hinukh": 403
+ },
+ "A43": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּחַג הַפֶּסַח, שֶׁנֶּאֱמָר \"שִׁבְעַת יָמִים, תַּקְרִיבוּ אִשֶּׁה לַה'\" (ויקרא כג,לו).",
+  "en": "To bring an additional (musaf) offering on Pesaḥ.",
+  "refs": [
+   "Leviticus 23:36"
+  ],
+  "hinukh": 299
+ },
+ "A44": {
+  "he": "לְהַקְרִיב מִנְחַת הָעֹמֶר מִמָּחֳרַת רִאשׁוֹן שֶׁלַּפֶּסַח עִם כֶּבֶשׂ אֶחָד, שֶׁנֶּאֱמָר \"וַהֲבֵאתֶם אֶת-עֹמֶר\" (ויקרא כג,י).",
+  "en": "To bring the 'Omer minḥa on the day after the first day of Pesaḥ, with one lamb.",
+  "refs": [
+   "Leviticus 23:10"
+  ],
+  "hinukh": 302
+ },
+ "A45": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּיוֹם עֲצֶרֶת, שֶׁנֶּאֱמָר \"וּבְיוֹם הַבִּכּוּרִים . . . וְהִקְרַבְתֶּם עוֹלָה\" (במדבר כח,כו-כז).",
+  "en": "To bring an additional (musaf) offering on Shavu'oth.",
+  "refs": [
+   "Numbers 28:26-27"
+  ],
+  "hinukh": 404
+ },
+ "A46": {
+  "he": "לְהָבִיא שְׁתֵּי הַלֶּחֶם עִם הַקָּרְבָּנוֹת הַקְּרֵבִין בִּגְלַל הַלֶּחֶם בְּיוֹם עֲצֶרֶת, שֶׁנֶּאֱמָר \"מִמּוֹשְׁבֹתֵיכֶם תָּבִיאּוּ לֶחֶם תְּנוּפָה . . . וְהִקְרַבְתֶּם עַל-הַלֶּחֶם\" (ויקרא כג,יז-יח).",
+  "en": "To bring the two loaves, with the offerings brought because of them, on Shavu'oth.",
+  "refs": [
+   "Leviticus 23:17-18"
+  ],
+  "hinukh": 307
+ },
+ "A47": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּרֹאשׁ הַשָּׁנָה, שֶׁנֶּאֱמָר \"וּבַחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ . . . וַעֲשִׂיתֶם עֹלָה\" (במדבר כט,א-ב).",
+  "en": "To bring an additional (musaf) offering on Rosh HashShana.",
+  "refs": [
+   "Numbers 29:1-2"
+  ],
+  "hinukh": 312
+ },
+ "A48": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּיוֹם הַצּוֹם, שֶׁנֶּאֱמָר \"וּבֶעָשׂוֹר לַחֹדֶשׁ הַשְּׁבִיעִי . . .\" (במדבר כט,ז).",
+  "en": "To bring an additional (musaf) offering on Yom HaKippurim.",
+  "refs": [
+   "Numbers 29:7"
+  ],
+  "hinukh": 314
+ },
+ "A49": {
+  "he": "לַעֲשׂוֹת עֲבוֹדַת הַיּוֹם בְּיוֹם הַצּוֹם, שֶׁנֶּאֱמָר \"בְּזֹאת יָבֹא אַהֲרֹן . . . וּמֵאֵת, עֲדַת בְּנֵי יִשְׂרָאֵל\" (ויקרא טז,ג-ה), וְכָל הָעֲבוֹדָה הַכְּתוּבָה בְּפָרָשַׁת \"אַחֲרֵי מוֹת\" (ויקרא טז,א).",
+  "en": "To perform the service of the day on Yom HaKippurim.",
+  "refs": [
+   "Leviticus 16:3-5",
+   "Leviticus 16:1"
+  ],
+  "hinukh": 185
+ },
+ "A50": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּחַג הַסֻּכּוֹת, שֶׁנֶּאֱמָר \"וְהִקְרַבְתֶּם עֹלָה אִשֵּׁה . . .\" (במדבר כט,יג).",
+  "en": "To bring an additional (musaf) offering on Sukkoth.",
+  "refs": [
+   "Numbers 29:13"
+  ],
+  "hinukh": 320
+ },
+ "A51": {
+  "he": "לְהוֹסִיף קָרְבָּן בְּיוֹם שְׁמִינִי עֲצֶרֶת, שֶׁיּוֹם זֶה רֶגֶל בִּפְנֵי עַצְמוֹ הוּא, שֶׁנֶּאֱמָר \"בַּיּוֹם, הַשְּׁמִינִי--עֲצֶרֶת\" (במדבר כט,לה).",
+  "en": "To bring an additional (musaf) offering on Shĕmini 'Ăṣereth, a festival in its own right.",
+  "refs": [
+   "Numbers 29:35"
+  ],
+  "hinukh": 322
+ },
+ "A52": {
+  "he": "לָחֹג בָּרְגָלִים, שֶׁנֶּאֱמָר \"שָׁלֹשׁ רְגָלִים, תָּחֹג לִי\" (שמות כג,יד).",
+  "en": "To celebrate the three pilgrimage festivals (Pesaḥ, Shavu'oth, Sukkoth).",
+  "refs": [
+   "Exodus 23:14"
+  ],
+  "hinukh": 88
+ },
+ "A53": {
+  "he": "לְהֵרָאוֹת בָּרְגָלִים, שֶׁנֶּאֱמָר \"שָׁלֹשׁ פְּעָמִים, בַּשָּׁנָה--יֵרָאֶה, כָּל-זְכוּרְךָ\" (שמות כג,יז; שמות לד,כג; דברים טז,טז).",
+  "en": "That every male appear at the feasts of each of these Three Festivals.",
+  "refs": [
+   "Exodus 23:17",
+   "Exodus 34:23",
+   "Deuteronomy 16:16"
+  ],
+  "hinukh": 489
+ },
+ "A54": {
+  "he": "לִשְׂמֹחַ בָּרְגָלִים, שֶׁנֶּאֱמָר \"וְשָׂמַחְתָּ, בְּחַגֶּךָ\" (דברים טז,יד).",
+  "en": "To rejoice at the Three Festivals.",
+  "refs": [
+   "Deuteronomy 16:14"
+  ],
+  "hinukh": 488
+ },
+ "A55": {
+  "he": "לִשְׁחֹט כֶּבֶשׂ הַפֶּסַח, שֶׁנֶּאֱמָר \"וְשָׁחֲטוּ אֹתוֹ, כֹּל קְהַל עֲדַת-יִשְׂרָאֵל\" (שמות יב,ו).",
+  "en": "To slaughter the Pesaḥ offering.",
+  "refs": [
+   "Exodus 12:6"
+  ],
+  "hinukh": 5
+ },
+ "A56": {
+  "he": "לֶאֱכֹל בְּשַׂר הַפֶּסַח בְּלֵיל חֲמִשָּׁה עָשָׂר, שֶׁנֶּאֱמָר \"וְאָכְלוּ אֶת-הַבָּשָׂר, בַּלַּיְלָה הַזֶּה\" (שמות יב,ח).",
+  "en": "To eat the meat of the Pesaḥ offering on the night of the fifteenth of Nisan.",
+  "refs": [
+   "Exodus 12:8"
+  ],
+  "hinukh": 6
+ },
+ "A57": {
+  "he": "לַעֲשׂוֹת פֶּסַח שֵׁנִי, שֶׁנֶּאֱמָר \"בַּחֹדֶשׁ הַשֵּׁנִי בְּאַרְבָּעָה עָשָׂר\" (במדבר ט,יא).",
+  "en": "To keep Pesaḥ Sheni (on the fourteenth of Iyyar).",
+  "refs": [
+   "Numbers 9:11"
+  ],
+  "hinukh": 380
+ },
+ "A58": {
+  "he": "לֶאֱכֹל פֶּסַח בּוֹ, שֶׁנֶּאֱמָר \"עַל-מַצּוֹת וּמְרֹרִים, יֹאכְלֻהוּ\" (במדבר ט,יא).",
+  "en": "To eat the Pesaḥ Sheni offering with maṣṣa and maror.",
+  "refs": [
+   "Numbers 9:11"
+  ],
+  "hinukh": 381
+ },
+ "A59": {
+  "he": "לִתְקֹעַ בַּחֲצוֹצְרוֹת עַל הַקָּרְבָּנוֹת וּבְשָׁעַת הַצָּרוֹת, שֶׁנֶּאֱמָר \"וּתְקַעְתֶּם בַּחֲצֹצְרֹת\" (במדבר י,י).",
+  "en": "To blow the trumpets over the sacrifices, and in time of tribulation.",
+  "refs": [
+   "Numbers 10:10"
+  ],
+  "hinukh": 384
+ },
+ "A60": {
+  "he": "לִהְיוֹת כָּל קָרְבָּנוֹת בְּהֵמָה מִיּוֹם שְׁמִינִי וָהָלְאָה, שֶׁנֶּאֱמָר \"וּמִיּוֹם הַשְּׁמִינִי, וָהָלְאָה\" (ויקרא כב,כז).",
+  "en": "That cattle, when sacrificed, be eight days old or more.",
+  "refs": [
+   "Leviticus 22:27"
+  ],
+  "hinukh": 293
+ },
+ "A61": {
+  "he": "לִהְיוֹת כָּל קָרְבָּן בְּהֵמָה תָּמִים, שֶׁנֶּאֱמָר \"תָּמִים יִהְיֶה לְרָצוֹן\" (ויקרא כב,כא).",
+  "en": "That every animal offering be whole, without blemish.",
+  "refs": [
+   "Leviticus 22:21"
+  ],
+  "hinukh": 286
+ },
+ "A62": {
+  "he": "לִמְלֹחַ כָּל קָרְבָּן, שֶׁנֶּאֱמָר \"עַל כָּל-קָרְבָּנְךָ, תַּקְרִיב מֶלַח\" (ויקרא ב,יג).",
+  "en": "That every offering be salted.",
+  "refs": [
+   "Leviticus 2:13"
+  ],
+  "hinukh": 119
+ },
+ "A63": {
+  "he": "מַעֲשֵׂה הָעוֹלָה, שֶׁנֶּאֱמָר \"אִם-עֹלָה קָרְבָּנוֹ\" (ויקרא א,ג).",
+  "en": "To bring the 'ola (burnt offering) as prescribed.",
+  "refs": [
+   "Leviticus 1:3"
+  ],
+  "hinukh": 115
+ },
+ "A64": {
+  "he": "מַעֲשֵׂה הַחַטָּאת, שֶׁנֶּאֱמָר \"זֹאת תּוֹרַת הַחַטָּאת\" (ויקרא ו,יח).",
+  "en": "To bring the ḥaṭṭaʾth as prescribed.",
+  "refs": [
+   "Leviticus 6:18"
+  ],
+  "hinukh": 138
+ },
+ "A65": {
+  "he": "מַעֲשֵׂה הָאָשָׁם, שֶׁנֶּאֱמָר \"זֹאת תּוֹרַת, הָאָשָׁם\" (ויקרא ז,א).",
+  "en": "To bring the ʾasham as prescribed.",
+  "refs": [
+   "Leviticus 7:1"
+  ],
+  "hinukh": 140
+ },
+ "A66": {
+  "he": "מַעֲשֵׂה זֶבַח הַשְּׁלָמִים, שֶׁנֶּאֱמָר \"וְזֹאת תּוֹרַת, זֶבַח הַשְּׁלָמִים\" (ויקרא ז,יא).",
+  "en": "To bring the shĕlamim (peace offering) as prescribed.",
+  "refs": [
+   "Leviticus 7:11"
+  ],
+  "hinukh": 141
+ },
+ "A67": {
+  "he": "מַעֲשֵׂה הַמִּנְחָה, שֶׁנֶּאֱמָר \"וְנֶפֶשׁ, כִּי-תַקְרִיב קָרְבַּן מִנְחָה\" (ויקרא ב,א).",
+  "en": "To bring the minḥa (grain offering) as prescribed.",
+  "refs": [
+   "Leviticus 2:1"
+  ],
+  "hinukh": 116
+ },
+ "A68": {
+  "he": "לְהַקְרִיב בֵּית דִּין קָרְבָּן אִם טָעוּ בַּהוֹרָאָה, שֶׁנֶּאֱמָר \"וְאִם כָּל-עֲדַת יִשְׂרָאֵל, יִשְׁגּוּ\" (ויקרא ד,יג).",
+  "en": "That the beth din bring an offering if it erred in a ruling.",
+  "refs": [
+   "Leviticus 4:13"
+  ],
+  "hinukh": 120
+ },
+ "A69": {
+  "he": "לְהַקְרִיב הַיָּחִיד קָרְבַּן חַטָּאת אִם שָׁגַג בְּמִצְוַת לֹא תַעֲשֶׂה שֶׁחַיָּבִין עָלֶיהָ כָּרֵת, שֶׁנֶּאֱמָר \"נֶפֶשׁ כִּי-תֶחֱטָא\" (ויקרא ד,ב).",
+  "en": "That one who transgressed by mistake a prohibition punishable by kareth bring a ḥaṭṭaʾth (sin offering).",
+  "refs": [
+   "Leviticus 4:2"
+  ],
+  "hinukh": 121
+ },
+ "A70": {
+  "he": "לְהַקְרִיב הַיָּחִיד קָרְבָּן אִם נִסְתַּפַּק לוֹ אִם חָטָא בְּחֵטְא שֶׁחַיָּבִין עָלָיו חַטָּאת אוֹ לֹא חָטָא, שֶׁנֶּאֱמָר \"וְלֹא-יָדַע וְאָשֵׁם . . . וְהֵבִיא אֶת-אֲשָׁמוֹ\" (ראה ויקרא ה,יז-יח); וְזֶה הוּא הַנִּקְרָא אָשָׁם תָּלוּי.",
+  "en": "That one unsure whether he transgressed such a prohibition bring an ʾasham taluy (provisional guilt offering).",
+  "refs": [
+   "Leviticus 5:17-18"
+  ],
+  "hinukh": 128
+ },
+ "A71": {
+  "he": "לְהַקְרִיב הַשּׁוֹגֵג בִּמְעִילָה, אוֹ הַחוֹטֶא בִּגְזֵלָה, אוֹ בְּשִׁפְחָה חֲרוּפָה, אוֹ שֶׁכָּפַר בַּפִּקָּדוֹן וְנִשְׁבַּע, קָרְבַּן אָשָׁם; וְזֶה הוּא הַנִּקְרָא אָשָׁם וַדַּאי.",
+  "en": "That one who misused sacred property by mistake, robbed, lay with a betrothed maidservant, or denied a deposit under oath bring an ʾasham waddaʾy (guilt offering).",
+  "refs": [
+   "Leviticus 5:15-20",
+   "Leviticus 5:25",
+   "Leviticus 19:21"
+  ],
+  "hinukh": 129
+ },
+ "A72": {
+  "he": "לְהַקְרִיב קָרְבַּן עוֹלֶה וְיוֹרֵד, שֶׁנֶּאֱמָר \"וְאִם-לֹא תַגִּיעַ יָדוֹ\" (ויקרא ה,ז), \"וְאִם-לֹא תַשִּׂיג יָדוֹ\" (ויקרא ה,יא).",
+  "en": "To bring an offering according to one's means (qorban 'oleh wĕyoredh).",
+  "refs": [
+   "Leviticus 5:7",
+   "Leviticus 5:11"
+  ],
+  "hinukh": 123
+ },
+ "A73": {
+  "he": "לְהִתְוַדּוֹת לִפְנֵי ה' מִכָּל חֵטְא שֶׁיַּעֲשֶׂה הָאָדָם, בְּשָׁעַת הַקָּרְבָּן וְשֶׁלֹּא בְּשָׁעַת הַקָּרְבָּן, שֶׁנֶּאֱמָר \"וְהִתְוַדּוּ, אֶת-חַטָּאתָם אֲשֶׁר עָשׂוּ\" (במדבר ה,ז).",
+  "en": "To confess before Hashem any wrong one has done.",
+  "refs": [
+   "Numbers 5:7"
+  ],
+  "hinukh": 364
+ },
+ "A74": {
+  "he": "לְהַקְרִיב הַזָּב קָרְבָּן אַחַר שֶׁיִּטְהַר, שֶׁנֶּאֱמָר \"וְכִי-יִטְהַר הַזָּב . . .\" (ויקרא טו,יג).",
+  "en": "That a man having an issue offer a sacrifice.",
+  "refs": [
+   "Leviticus 15:13"
+  ],
+  "hinukh": 179
+ },
+ "A75": {
+  "he": "לְהַקְרִיב הַזָּבָה קָרְבָּן אַחַר שֶׁתִּטְהַר, שֶׁנֶּאֱמָר \"וְאִם-טָהֲרָה, מִזּוֹבָהּ\" (ויקרא טו,כח).",
+  "en": "That a woman having an issue offer a sacrifice.",
+  "refs": [
+   "Leviticus 15:28"
+  ],
+  "hinukh": 183
+ },
+ "A76": {
+  "he": "לְהַקְרִיב הַיּוֹלֶדֶת קָרְבָּן אַחַר שֶׁתִּטְהַר, שֶׁנֶּאֱמָר \"וּבִמְלֹאת יְמֵי טָהֳרָהּ\" (ויקרא יב,ו).",
+  "en": "That a woman offer a sacrifice after childbirth.",
+  "refs": [
+   "Leviticus 12:6"
+  ],
+  "hinukh": 168
+ },
+ "A77": {
+  "he": "לְהַקְרִיב הַמְּצֹרָע קָרְבָּן אַחַר שֶׁיִּטְהַר, שֶׁנֶּאֱמָר \"וּבַיּוֹם הַשְּׁמִינִי\" (ויקרא יד,י).",
+  "en": "That a mĕṣora' bring an offering once purified.",
+  "refs": [
+   "Leviticus 14:10"
+  ],
+  "hinukh": 176
+ },
+ "A78": {
+  "he": "לְעַשַּׂר הַבְּהֵמָה, שֶׁנֶּאֱמָר \"וְכָל-מַעְשַׂר בָּקָר וָצֹאן\" (ויקרא כז,לב).",
+  "en": "To set aside ma'ăser (the tenth) from cattle.",
+  "refs": [
+   "Leviticus 27:32"
+  ],
+  "hinukh": 360
+ },
+ "A79": {
+  "he": "לְקַדַּשׁ בְּכוֹר הַבְּהֵמָה הַטְּהוֹרָה וּלְהַקְרִיבוֹ, שֶׁנֶּאֱמָר \"כָּל-הַבְּכוֹר אֲשֶׁר יִוָּלֵד\" (דברים טו,יט).",
+  "en": "To consecrate the firstborn of a kosher animal and offer it.",
+  "refs": [
+   "Deuteronomy 15:19"
+  ],
+  "hinukh": 18
+ },
+ "A80": {
+  "he": "לִפְדּוֹת בְּכוֹר אָדָם, שֶׁנֶּאֱמָר \"אַךְ פָּדֹה תִפְדֶּה, אֵת בְּכוֹר הָאָדָם\" (במדבר יח,טו).",
+  "en": "To redeem the firstborn son.",
+  "refs": [
+   "Numbers 18:15"
+  ],
+  "hinukh": 392
+ },
+ "A81": {
+  "he": "לִפְדּוֹת פֶּטֶר חֲמוֹר, שֶׁנֶּאֱמָר \"וּפֶטֶר חֲמוֹר תִּפְדֶּה בְשֶׂה\" (שמות לד,כ).",
+  "en": "To redeem the firstborn donkey.",
+  "refs": [
+   "Exodus 34:20"
+  ],
+  "hinukh": 22
+ },
+ "A82": {
+  "he": "לַעֲרֹף פֶּטֶר חֲמוֹר, שֶׁנֶּאֱמָר \"וְאִם-לֹא תִפְדֶּה וַעֲרַפְתּוֹ\" (שמות יג,יג; שמות לד,כ).",
+  "en": "To break the neck of the firstborn donkey if it is not redeemed.",
+  "refs": [
+   "Exodus 13:13",
+   "Exodus 34:20"
+  ],
+  "hinukh": 23
+ },
+ "A83": {
+  "he": "לְהָבִיא כָּל הַקָּרְבָּנוֹת שֶׁיֵּשׁ עַל הָאָדָם בְּחוֹבָה אוֹ בִּנְדָבָה בְּרֶגֶל רִאשׁוֹן שֶׁפָּגַע בּוֹ, שֶׁנֶּאֱמָר \"וּבָאתָ שָּׁמָּה. וַהֲבֵאתֶם שָׁמָּה\" (דברים יב,ה-ו).",
+  "en": "To bring every offering one owes, obligatory or freewill, at the first pilgrimage festival that comes.",
+  "refs": [
+   "Deuteronomy 12:5-6"
+  ],
+  "hinukh": 438
+ },
+ "A84": {
+  "he": "לְהַקְרִיב כָּל הַקָּרְבָּנוֹת בְּבֵית הַבְּחִירָה, שֶׁנֶּאֱמָר \"וְשָׁם תַּעֲשֶׂה, כֹּל אֲשֶׁר אָנֹכִי מְצַוֶּךָּ\" (דברים יב,יד).",
+  "en": "To offer all offerings in the Miqdash.",
+  "refs": [
+   "Deuteronomy 12:14"
+  ],
+  "hinukh": 440
+ },
+ "A85": {
+  "he": "לְהִטַּפַּל בַּהֲבָאַת הַקָּרְבָּנוֹת מֵחוּצָה לָאָרֶץ לְבֵית הַבְּחִירָה, שֶׁנֶּאֱמָר \"רַק קָדָשֶׁיךָ אֲשֶׁר-יִהְיוּ לְךָ, וּנְדָרֶיךָ, תִּשָּׂא וּבָאתָ\" (דברים יב,כו); מִפִּי הַשְּׁמוּעָה לָמְדוּ שְׁאֵינוּ מְדַבֵּר אֵלָא בְּקָדְשֵׁי חוּצָה לָאָרֶץ.",
+  "en": "To bring offerings from outside the Land of Israel to the Miqdash.",
+  "refs": [
+   "Deuteronomy 12:26"
+  ],
+  "hinukh": 453
+ },
+ "A86": {
+  "he": "לִפְדּוֹת קֳדָשִׁים בַּעֲלֵי מוּמִין וְיִהְיוּ מֻתָּרִין בַּאֲכִילָה, שֶׁנֶּאֱמָר \"רַק בְּכָל-אַוַּת נַפְשְׁךָ תִּזְבַּח וְאָכַלְתָּ בָשָׂר\" (דברים יב,טו); מִפִּי הַשְּׁמוּעָה לָמְדוּ שְׁאֵינוּ מְדַבֵּר אֵלָא בִּפְסוּלֵי הַמֻּקְדָּשִׁין שֶׁיִּפָּדוּ.",
+  "en": "To redeem consecrated animals that became blemished.",
+  "refs": [
+   "Deuteronomy 12:15"
+  ],
+  "hinukh": 441
+ },
+ "A87": {
+  "he": "לִהְיוֹת הַתְּמוּרָה קֹדֶשׁ, שֶׁנֶּאֱמָר \"וְהָיָה-הוּא וּתְמוּרָתוֹ יִהְיֶה-קֹּדֶשׁ\" (ויקרא כז,י; ויקרא כז,לג).",
+  "en": "That an animal exchanged for an offering is also holy.",
+  "refs": [
+   "Leviticus 27:10",
+   "Leviticus 27:33"
+  ],
+  "hinukh": 352
+ },
+ "A88": {
+  "he": "לֶאֱכֹל שְׁיַרֵי מְנָחוֹת, שֶׁנֶּאֱמָר \"וְהַנּוֹתֶרֶת מִמֶּנָּה, יֹאכְלוּ אַהֲרֹן וּבָנָיו\" (ויקרא ו,ט).",
+  "en": "That the kohănim eat what is left of the minḥa offerings.",
+  "refs": [
+   "Leviticus 6:9"
+  ],
+  "hinukh": 134
+ },
+ "A89": {
+  "he": "לֶאֱכֹל בְּשַׂר חַטָּאת וְאָשָׁם, שֶׁנֶּאֱמָר \"וְאָכְלוּ אֹתָם אֲשֶׁר כֻּפַּר בָּהֶם\" (שמות כט,לג).",
+  "en": "That the meat of the ḥaṭṭaʾth and ʾasham be eaten.",
+  "refs": [
+   "Exodus 29:33"
+  ],
+  "hinukh": 102
+ },
+ "A90": {
+  "he": "לִשְׂרֹף בְּשַׂר קֹדֶשׁ שֶׁנִּטְמָא, שֶׁנֶּאֱמָר \"וְהַבָּשָׂר אֲשֶׁר-יִגַּע בְּכָל-טָמֵא\" (ויקרא ז,יט).",
+  "en": "To burn consecrated meat that has become ṭameʾ.",
+  "refs": [
+   "Leviticus 7:19"
+  ],
+  "hinukh": 146
+ },
+ "A91": {
+  "he": "לִשְׂרֹף נוֹתָר, שֶׁנֶּאֱמָר \"וְהַנּוֹתָר, מִבְּשַׂר הַזָּבַח--בַּיּוֹם, הַשְּׁלִישִׁי, בָּאֵשׁ, יִשָּׂרֵף\" (ויקרא ז,יז).",
+  "en": "To burn nothar (meat of an offering left past its time).",
+  "refs": [
+   "Leviticus 7:17"
+  ],
+  "hinukh": 143
+ },
+ "A92": {
+  "he": "לְגַדַּל הַנָּזִיר שְׂעָרוֹ, שֶׁנֶּאֱמָר \"גַּדֵּל פֶּרַע, שְׂעַר רֹאשׁוֹ\" (במדבר ו,ה).",
+  "en": "That the nazir let his hair grow.",
+  "refs": [
+   "Numbers 6:5"
+  ],
+  "hinukh": 374
+ },
+ "A93": {
+  "he": "לְגַלַּח הַנָּזִיר שְׂעָרוֹ עַל קָרְבְּנוֹתָיו בִּמְלֹאת יְמֵי נִזְרוֹ, אוֹ בְּתוֹךְ יְמֵי נִזְרוֹ אִם נִטְמָא, שֶׁנֶּאֱמָר \"וְכִי-יָמוּת מֵת עָלָיו\" (במדבר ו,ט).",
+  "en": "That the nazir shave his hair at the end of his nezer.",
+  "refs": [
+   "Numbers 6:9"
+  ],
+  "hinukh": 377
+ },
+ "A94": {
+  "he": "לְקַיַּם אָדָם כָּל שֶׁהוֹצִיא בִּשְׂפָתָיו, מִקָּרְבָּן אוֹ צְדָקָה וְכַיּוֹצֶא בָּהֶן, שֶׁנֶּאֱמָר \"מוֹצָא שְׂפָתֶיךָ, תִּשְׁמֹר וְעָשִׂיתָ\" (דברים כג,כד).",
+  "en": "That a man keep his vow.",
+  "refs": [
+   "Deuteronomy 23:24"
+  ],
+  "hinukh": 575
+ },
+ "A95": {
+  "he": "לָדוּן בַּהֲפֵר נְדָרִים בְּכָל הַדִּינִין הָאֲמוּרִין בַּפָּרָשָׁה.",
+  "en": "To judge according to the provisions of the Torah in annulling vows.",
+  "refs": [
+   "Numbers 30:3"
+  ],
+  "hinukh": 406
+ },
+ "A96": {
+  "he": "לִהְיוֹת כָּל נוֹגֵעַ בַּנְּבֵלָה טָמֵא, שֶׁנֶּאֱמָר \"וְכִי יָמוּת מִן-הַבְּהֵמָה\" (ויקרא יא,לט).",
+  "en": "That whoever touches the carcass of an animal that died on its own becomes ṭameʾ.",
+  "refs": [
+   "Leviticus 11:39"
+  ],
+  "hinukh": 161
+ },
+ "A97": {
+  "he": "לִהְיוֹת שְׁמוֹנָה שְׁרָצִים מְטַמְּאִין, שֶׁנֶּאֱמָר \"וְזֶה לָכֶם הַטָּמֵא\" (ויקרא יא,כט).",
+  "en": "That there are eight species of swarming things which contaminate.",
+  "refs": [
+   "Leviticus 11:29"
+  ],
+  "hinukh": 159
+ },
+ "A98": {
+  "he": "לִהְיוֹת הָאֹכָלִין מִטַּמְּאִין, שֶׁנֶּאֱמָר \"מִכָּל-הָאֹכֶל אֲשֶׁר יֵאָכֵל\" (ויקרא יא,לד).",
+  "en": "That food becomes ṭameʾ through contact with ṭum'a.",
+  "refs": [
+   "Leviticus 11:34"
+  ],
+  "hinukh": 160
+ },
+ "A99": {
+  "he": "לִהְיוֹת הַנִּדָּה טְמֵאָה וּמְטַמְּאָה לַאֲחֵרִים.",
+  "en": "That a menstrous woman contaminates.",
+  "refs": [
+   "Leviticus 15:19"
+  ],
+  "hinukh": 181
+ },
+ "A100": {
+  "he": "לִהְיוֹת הַיּוֹלֶדֶת טְמֵאָה כַּנִּדָּה.",
+  "en": "That a woman after childbirth is ṭameʾ.",
+  "refs": [
+   "Leviticus 12:2",
+   "Leviticus 12:4"
+  ],
+  "hinukh": 166
+ },
+ "A101": {
+  "he": "לִהְיוֹת הַמְּצֹרָע טָמֵא וּמְטַמֵּא.",
+  "en": "That a mĕṣora' is ṭameʾ and makes others ṭameʾ.",
+  "refs": [
+   "Leviticus 13:2",
+   "Leviticus 13:3"
+  ],
+  "hinukh": 169
+ },
+ "A102": {
+  "he": "לִהְיוֹת בֶּגֶד מְנֻגַּע טָמֵא וּמְטַמֵּא.",
+  "en": "That a garment with ṣara'ath makes others ṭameʾ.",
+  "refs": [
+   "Leviticus 13:47"
+  ],
+  "hinukh": 172
+ },
+ "A103": {
+  "he": "לִהְיוֹת בַּיִת מְנֻגַּע מְטַמֵּא.",
+  "en": "That a house with ṣara'ath makes others ṭameʾ.",
+  "refs": [
+   "Leviticus 14:34",
+   "Leviticus 14:35"
+  ],
+  "hinukh": 177
+ },
+ "A104": {
+  "he": "לִהְיוֹת הַזָּב מְטַמֵּא.",
+  "en": "That a man having a running issue contaminates.",
+  "refs": [
+   "Leviticus 15:3-4",
+   "Leviticus 15:16"
+  ],
+  "hinukh": 178
+ },
+ "A105": {
+  "he": "לִהְיוֹת שִׁכְבַת זֶרַע מְטַמְּאָה.",
+  "en": "That the seed of copulation contaminates.",
+  "refs": [
+   "Leviticus 15:16",
+   "Leviticus 15:32"
+  ],
+  "hinukh": 180
+ },
+ "A106": {
+  "he": "לִהְיוֹת זָבָה מְטַמְּאָה.",
+  "en": "That a woman having a running issue contaminates.",
+  "refs": [
+   "Leviticus 15:19"
+  ],
+  "hinukh": 182
+ },
+ "A107": {
+  "he": "לִהְיוֹת הַמֵּת מְטַמֵּא.",
+  "en": "That a corpse contaminates.",
+  "refs": [
+   "Numbers 19:2",
+   "Numbers 19:14"
+  ],
+  "hinukh": 398
+ },
+ "A108": {
+  "he": "לִהְיוֹת מֵי נִדָּה מְטַמְּאִין לְאָדָם טָהוֹר, וּמְטַהֲרִין מִטֻּמְאַת מֵת בִּלְבָד. וְכָל אֵלּוּ הַדִּינִין שֶׁלִּטְמָאוֹת אֵלּוּ, רֹב מִשְׁפָּט כָּל טֻמְאָה וְטֻמְאָה מֵהֶן מְבֹאָר בְּתוֹרָה שֶׁבִּכְתָב.",
+  "en": "That the water of the red heifer makes a ṭahor person ṭameʾ, and purifies only from the ṭum'a of the dead.",
+  "refs": [
+   "Leviticus 15:16",
+   "Numbers 19:21"
+  ],
+  "hinukh": 399
+ },
+ "A109": {
+  "he": "לִהְיוֹת הַטַּהְרָה מִכָּל הַטְּמָאוֹת בִּטְבִילָה בְּמֵי מִקְוָה, שֶׁנֶּאֱמָר \"וְרָחַץ בַּמַּיִם אֶת-כָּל-בְּשָׂרוֹ\" (ויקרא טו,טז); כָּךְ לָמְדוּ מִפִּי הַשְּׁמוּעָה שֶׁרְחִיצָה זוֹ בְּמַיִם שֶׁכָּל גּוּפוֹ עוֹלֶה בָּהֶן בְּבַת אַחַת.",
+  "en": "To purify from every ṭum'a by immersing in a miqweh.",
+  "refs": [
+   "Leviticus 15:16"
+  ],
+  "hinukh": 175
+ },
+ "A110": {
+  "he": "לִהְיוֹת הַטַּהְרָה מִן הַצָּרַעַת בֵּין צָרַעַת אָדָם בֵּין צָרַעַת בַּיִת בְּעֵץ אֶרֶז וְאֵזוֹב וּשְׁנִי תּוֹלַעַת וּשְׁתֵּי צִפֳּרִים וּמַיִם חַיִּים, שֶׁנֶּאֱמָר \"זֹאת תִּהְיֶה תּוֹרַת הַמְּצֹרָע\" (ויקרא יד,ב).",
+  "en": "That ṣara'ath be purified with cedar wood, hyssop and crimson wool.",
+  "refs": [
+   "Leviticus 14:2"
+  ],
+  "hinukh": 173
+ },
+ "A111": {
+  "he": "לִהְיוֹת הַמְּצֹרָע מְגַלֵּחַ כָּל שְׂעָרוֹ, שֶׁנֶּאֱמָר \"וְהָיָה בַיּוֹם הַשְּׁבִיעִי יְגַלַּח אֶת-כָּל-שְׂעָרוֹ\" (ויקרא יד,ט).",
+  "en": "That the mĕṣora' shave all his hair.",
+  "refs": [
+   "Leviticus 14:9"
+  ],
+  "hinukh": 174
+ },
+ "A112": {
+  "he": "לִהְיוֹת הַמְּצֹרָע יָדוּעַ לַכֹּל בַּדְּבָרִים הָאֲמוּרִים בּוֹ, \"בְּגָדָיו יִהְיוּ פְרֻמִים וְרֹאשׁוֹ יִהְיֶה פָרוּעַ, וְעַל-שָׂפָם, יַעְטֶה; וְטָמֵא טָמֵא, יִקְרָא\" (ויקרא יג,מה). וְכֵן שְׁאָר הַטְּמֵאִים צְרִיכִין לְהוֹדִיעַ אֶת עַצְמָן.",
+  "en": "That the mĕṣora' be recognizable by his torn clothes and uncovered head.",
+  "refs": [
+   "Leviticus 13:45"
+  ],
+  "hinukh": 171
+ },
+ "A113": {
+  "he": "לַעֲשׂוֹת פָּרָה אֲדֻמָּה לִהְיוֹת אֶפְרָהּ מוּכָן, שֶׁנֶּאֱמָר \"וְהָיְתָה לַעֲדַת בְּנֵי-יִשְׂרָאֵל\" (במדבר יט,ט).",
+  "en": "To burn a red heifer and preserve its ashes.",
+  "refs": [
+   "Numbers 19:9"
+  ],
+  "hinukh": 397
+ },
+ "A114": {
+  "he": "לִהְיוֹת מַעְרִיךְ אָדָם נוֹתֵן דָּמִים הַקְּצוּבִין בַּפָּרָשָׁה, שֶׁנֶּאֱמָר \"אִישׁ, כִּי יַפְלִא נֶדֶר\" (ויקרא כז,ב).",
+  "en": "That one who vows the equivalent of a person pay the appointed sum named in the Torah.",
+  "refs": [
+   "Leviticus 27:2"
+  ],
+  "hinukh": 350
+ },
+ "A115": {
+  "he": "לִהְיוֹת מַעְרִיךְ בְּהֵמָה טְמֵאָה נוֹתֵן דָּמֶיהָ, שֶׁנֶּאֱמָר \"וְהֶעֱמִיד אֶת-הַבְּהֵמָה\" (ויקרא כז,יא).",
+  "en": "That one who pledges the value of a non-kosher animal pays its price.",
+  "refs": [
+   "Leviticus 27:11"
+  ],
+  "hinukh": 353
+ },
+ "A116": {
+  "he": "לִהְיוֹת מַעְרִיךְ בֵּיתוֹ נוֹתֵן כְּעֵרֶךְ הַכּוֹהֵן, שֶׁנֶּאֱמָר \"וְאִישׁ, כִּי-יַקְדִּשׁ אֶת-בֵּיתוֹ\" (ויקרא כז,יד).",
+  "en": "That one who vows the equivalent of a house shall pay the appointed sum as the kohen shall direct.",
+  "refs": [
+   "Leviticus 27:14"
+  ],
+  "hinukh": 354
+ },
+ "A117": {
+  "he": "לִתֵּן מַקְדִּישׁ שָׂדֵהוּ עֶרְכָּהּ הָאָמוּר בַּתּוֹרָה, שֶׁנֶּאֱמָר \"וְאִם מִשְּׂדֵה אֲחֻזָּתוֹ\" (ויקרא כז,טז).",
+  "en": "That one who vows the equivalent of his field shall pay the appointed sum as the kohen shall direct.",
+  "refs": [
+   "Leviticus 27:16"
+  ],
+  "hinukh": 355
+ },
+ "A118": {
+  "he": "לְהוֹסִיף הַמּוֹעֵל אוֹ אוֹכֵל תְּרוּמָה חֹמֶשׁ עַל הַקֶּרֶן וּלְהַחְזִירוֹ, שֶׁנֶּאֱמָר \"וְאֵת אֲשֶׁר חָטָא מִן-הַקֹּדֶשׁ יְשַׁלֵּם\" (ויקרא ה,טז).",
+  "en": "That he who trespasses through ignorance in holy things, shall make restitution.",
+  "refs": [
+   "Leviticus 5:16"
+  ],
+  "hinukh": 127
+ },
+ "A119": {
+  "he": "לִהְיוֹת נֶטַע רְבָעִי קֹדֶשׁ, שֶׁנֶּאֱמָר \"יִהְיֶה, כָּל-פִּרְיוֹ--קֹדֶשׁ הִלּוּלִים\" (ויקרא יט,כד).",
+  "en": "That fruit-bearing plants shall be sacred during the fourth year.",
+  "refs": [
+   "Leviticus 19:24"
+  ],
+  "hinukh": 247
+ },
+ "A120": {
+  "he": "לְהַנִּיחַ פֵּאָה.",
+  "en": "To leave to the poor the corners of the field unreaped.",
+  "refs": [
+   "Leviticus 19:9",
+   "Leviticus 19:10"
+  ],
+  "hinukh": 216
+ },
+ "A121": {
+  "he": "לְהַנִּיחַ לֶקֶט.",
+  "en": "To leave to the poor the gleanings of the harvest.",
+  "refs": [
+   "Leviticus 19:9",
+   "Leviticus 19:10"
+  ],
+  "hinukh": 218
+ },
+ "A122": {
+  "he": "לְהַנִּיחַ עֹמֶר הַשִּׁכְחָה.",
+  "en": "To leave to the poor the forgotten sheaf.",
+  "refs": [
+   "Deuteronomy 24:19-20"
+  ],
+  "hinukh": 592
+ },
+ "A123": {
+  "he": "לְהַנִּיחַ עוֹלֵלוֹת בַּכֶּרֶם.",
+  "en": "To leave to the poor the gleanings of the vineyards.",
+  "refs": [
+   "Exodus 23:19",
+   "Exodus 34:26",
+   "Leviticus 19:10",
+   "Deuteronomy 24:19",
+   "Deuteronomy 24:21"
+  ],
+  "hinukh": 220
+ },
+ "A124": {
+  "he": "לְהַנִּיחַ פֶּרֶט הַכֶּרֶם. לְפִי שֶׁבְּכָל אֵלּוּ נֶאֱמָר \"לֶעָנִי וְלַגֵּר תַּעֲזֹב אֹתָם\" (ויקרא יט,י; ויקרא כג,כב); וְזוֹ הִיא מִצְוַת עֲשֵׂה שֶׁלָּהֶם.",
+  "en": "To leave to the poor the residue of the grapes.",
+  "refs": [
+   "Leviticus 19:10",
+   "Leviticus 23:22"
+  ],
+  "hinukh": 222
+ },
+ "A125": {
+  "he": "לְהָבִיא בִּכּוּרִים לְבֵית הַבְּחִירָה, שֶׁנֶּאֱמָר \"רֵאשִׁית, בִּכּוּרֵי אַדְמָתְךָ\" (שמות כג,יט; שמות לד,כו).",
+  "en": "To bring the first fruits (bikkurim) to the Miqdash.",
+  "refs": [
+   "Exodus 23:19",
+   "Exodus 34:26"
+  ],
+  "hinukh": 91
+ },
+ "A126": {
+  "he": "לְהַפְרִישׁ תְּרוּמָה גְּדוֹלָה לַכּוֹהֵן, שֶׁנֶּאֱמָר \"רֵאשִׁית דְּגָנְךָ . . .\" (דברים יח,ד).",
+  "en": "To set aside tĕruma gĕdhola for the kohen.",
+  "refs": [
+   "Deuteronomy 18:4"
+  ],
+  "hinukh": 507
+ },
+ "A127": {
+  "he": "לְהַפְרִישׁ מַעְשַׂר דָּגָן לַלְּוִיִּים, שֶׁנֶּאֱמָר \"וְכָל-מַעְשַׂר הָאָרֶץ\" (ויקרא כז,ל).",
+  "en": "To set aside ma'ăser riʾshon (first tithe) from grain for the Lĕwiyyim.",
+  "refs": [
+   "Leviticus 27:30"
+  ],
+  "hinukh": 395
+ },
+ "A128": {
+  "he": "לְהַפְרִישׁ מַעֲשֵׂר שֵׁנִי לְהֵאָכֵל לִבְעָלָיו בִּירוּשָׁלַיִם, שֶׁנֶּאֱמָר \"עַשֵּׂר תְּעַשֵּׂר, אֵת כָּל-תְּבוּאַת זַרְעֶךָ\" (דברים יד,כב); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁזֶּה הוּא מַעֲשֵׂר שֵׁנִי.",
+  "en": "To set aside ma'ăser sheni (second tithe), to be eaten by its owner in Jerusalem.",
+  "refs": [
+   "Deuteronomy 14:22"
+  ],
+  "hinukh": 473
+ },
+ "A129": {
+  "he": "לִהְיוֹת הַלְּוִיִּים מַפְרִישִׁין מַעֲשֵׂר מִן הַמַּעֲשֵׂר שֶׁלָּקְחוּ מִיִּשְׂרָאֵל וְנוֹתְנִין אוֹתוֹ לַכּוֹהֲנִים, שֶׁנֶּאֱמָר \"וְאֶל-הַלְוִיִּם תְּדַבֵּר\" (במדבר יח,כו).",
+  "en": "That the Lĕwiyyim give the kohen a tenth of the ma'ăser they receive.",
+  "refs": [
+   "Numbers 18:26"
+  ],
+  "hinukh": 396
+ },
+ "A130": {
+  "he": "לְהַפְרִישׁ מַעְשַׂר עָנִי תַּחַת מַעֲשֵׂר שֵׁנִי בַּשְּׁלִישִׁית וּבַשִּׁשִּׁית בַּשָּׁבוּעַ, שֶׁנֶּאֱמָר \"מִקְצֵה שָׁלֹשׁ שָׁנִים, תּוֹצִיא אֶת-כָּל-מַעְשַׂר תְּבוּאָתְךָ\" (דברים יד,כח).",
+  "en": "To set aside ma'ăser 'ani (the tithe for the poor) instead of ma'ăser sheni in the third and sixth years of the cycle.",
+  "refs": [
+   "Deuteronomy 14:28"
+  ],
+  "hinukh": 474
+ },
+ "A131": {
+  "he": "לְהִתְוַדּוֹת וִדּוּי מַעֲשֵׂר, שֶׁנֶּאֱמָר \"וְאָמַרְתָּ לִפְנֵי ה' אֱלֹהֶיךָ בִּעַרְתִּי הַקֹּדֶשׁ\" (דברים כו,יג).",
+  "en": "To recite the confession over the tithes (widduy ma'ăser).",
+  "refs": [
+   "Deuteronomy 26:13"
+  ],
+  "hinukh": 607
+ },
+ "A132": {
+  "he": "לִקְרוֹת עַל הַבִּכּוּרִים, שֶׁנֶּאֱמָר \"וְעָנִיתָ וְאָמַרְתָּ לִפְנֵי ה' אֱלֹהֶיךָ\" (דברים כו,ה).",
+  "en": "To recite the declaration over the first fruits.",
+  "refs": [
+   "Deuteronomy 26:5"
+  ],
+  "hinukh": 606
+ },
+ "A133": {
+  "he": "לְהַפְרִישׁ חַלָּה לַכּוֹהֵן, שֶׁנֶּאֱמָר \"רֵאשִׁית, עֲרִסֹתֵכֶם--חַלָּה, תָּרִימוּ\" (במדבר טו,כ).",
+  "en": "To set aside ḥalla for the kohen.",
+  "refs": [
+   "Numbers 15:20"
+  ],
+  "hinukh": 385
+ },
+ "A134": {
+  "he": "לְהַשְׁמִיט קַרְקָע, שֶׁנֶּאֱמָר \"וְהַשְּׁבִיעִת תִּשְׁמְטֶנָּה וּנְטַשְׁתָּהּ\" (שמות כג,יא).",
+  "en": "To let the field rest fallow every seventh year.",
+  "refs": [
+   "Exodus 23:11"
+  ],
+  "hinukh": 84
+ },
+ "A135": {
+  "he": "לִשְׁבֹּת מֵעֲבוֹדַת הָאָרֶץ, שֶׁנֶּאֱמָר \"בֶּחָרִישׁ וּבַקָּצִיר, תִּשְׁבֹּת\" (שמות לד,כא).",
+  "en": "To rest from working the land in the Shĕmiṭṭa year.",
+  "refs": [
+   "Exodus 34:21"
+  ],
+  "hinukh": 112
+ },
+ "A136": {
+  "he": "לְקַדַּשׁ שְׁנַת יוֹבֵל בִּשְׁבִיתָה כַּשְּׁמִטָּה, שֶׁנֶּאֱמָר \"וְקִדַּשְׁתֶּם, אֵת שְׁנַת הַחֲמִשִּׁים\" (ויקרא כה,י).",
+  "en": "To make the Yovel year holy by resting, as in the Shĕmiṭṭa year.",
+  "refs": [
+   "Leviticus 25:10"
+  ],
+  "hinukh": 332
+ },
+ "A137": {
+  "he": "לִתְקֹעַ בַּשּׁוֹפָר בִּשְׁנַת הַיּוֹבֵל, שֶׁנֶּאֱמָר \"וְהַעֲבַרְתָּ שׁוֹפַר תְּרוּעָה\" (ויקרא כה,ט).",
+  "en": "To sound the shofar in the Yovel year.",
+  "refs": [
+   "Leviticus 25:9"
+  ],
+  "hinukh": 331
+ },
+ "A138": {
+  "he": "לִתֵּן גְּאֻלָּה לָאָרֶץ בִּשְׁנַת יוֹבֵל, שֶׁנֶּאֱמָר \"וּבְכֹל, אֶרֶץ אֲחֻזַּתְכֶם, גְּאֻלָּה, תִּתְּנוּ לָאָרֶץ\" (ויקרא כה,כד).",
+  "en": "To grant a redemption for the land in that year.",
+  "refs": [
+   "Leviticus 25:24"
+  ],
+  "hinukh": 340
+ },
+ "A139": {
+  "he": "לִהְיוֹת גְּאֻלַּת בָּתֵּי עָרֵי חוֹמָה עַד שָׁנָה, שֶׁנֶּאֱמָר \"וְאִישׁ, כִּי-יִמְכֹּר בֵּית-מוֹשַׁב עִיר חוֹמָה\" (ויקרא כה,כט).",
+  "en": "To allow the redemption of a house sold in a walled city, within the year.",
+  "refs": [
+   "Leviticus 25:29"
+  ],
+  "hinukh": 341
+ },
+ "A140": {
+  "he": "לִמְנוֹת שְׁנֵי יוֹבֵל שָׁנִים וּשְׁמִטִּים, שֶׁנֶּאֱמָר \"וְסָפַרְתָּ לְךָ, שֶׁבַע שַׁבְּתֹת שָׁנִים\" (ויקרא כה,ח).",
+  "en": "To count the years of the Yovel and the Shĕmiṭṭa cycles.",
+  "refs": [
+   "Leviticus 25:8"
+  ],
+  "hinukh": 330
+ },
+ "A141": {
+  "he": "לְהַשְׁמִיט כְּסָפִים בַּשְּׁבִיעִית, שֶׁנֶּאֱמָר \"שָׁמוֹט כָּל-בַּעַל מַשֵּׁה יָדוֹ\" (דברים טו,ב).",
+  "en": "To release all debts in the seventh year.",
+  "refs": [
+   "Deuteronomy 15:2"
+  ],
+  "hinukh": 477
+ },
+ "A142": {
+  "he": "לִנְגֹשׂ לַנָּכְרִי, שֶׁנֶּאֱמָר \"אֶת-הַנָּכְרִי, תִּגֹּשׂ; וַאֲשֶׁר יִהְיֶה לְךָ\" (דברים טו,ג).",
+  "en": "To exact the debt of an alien.",
+  "refs": [
+   "Deuteronomy 15:3"
+  ],
+  "hinukh": 476
+ },
+ "A143": {
+  "he": "לִתֵּן מִן הַבְּהֵמָה לַכּוֹהֵן הַזְּרוֹעַ וְהַלְּחָיַיִם וְהַקֵּבָה, שֶׁנֶּאֱמָר \"וְנָתַן, לַכֹּהֵן, הַזְּרֹעַ\" (דברים יח,ג).",
+  "en": "To give the kohen his share of the cattle sacrifices.",
+  "refs": [
+   "Deuteronomy 18:3"
+  ],
+  "hinukh": 506
+ },
+ "A144": {
+  "he": "לִתֵּן רֵאשִׁית הַגֵּז לַכּוֹהֵן, שֶׁנֶּאֱמָר \"וְרֵאשִׁית גֵּז צֹאנְךָ--תִּתֶּן-לוֹ\" (דברים יח,ד).",
+  "en": "To give the first of the fleece to the kohen.",
+  "refs": [
+   "Deuteronomy 18:4"
+  ],
+  "hinukh": 508
+ },
+ "A145": {
+  "he": "לָדוּן בְּדִינֵי חֲרָמִים, מֵהֶם לַה' וּמֵהֶם לַכּוֹהֵן, שֶׁנֶּאֱמָר \"אַךְ-כָּל-חֵרֶם . . .\" (ויקרא כז,כח).",
+  "en": "To judge the laws of ḥerem, what is for Hashem and what is for the kohen.",
+  "refs": [
+   "Leviticus 27:28"
+  ],
+  "hinukh": 357
+ },
+ "A146": {
+  "he": "לִשְׁחֹט בְּהֵמָה חַיָּה וָעוֹף וְאַחַר כָּךְ יֹאכַל בְּשָׂרָן, שֶׁנֶּאֱמָר \"וְזָבַחְתָּ מִבְּקָרְךָ וּמִצֹּאנְךָ\" (דברים יב,כא).",
+  "en": "To perform the right method of slaughtering cattle, wild animals and fowl.",
+  "refs": [
+   "Deuteronomy 12:21"
+  ],
+  "hinukh": 451
+ },
+ "A147": {
+  "he": "לְכַסּוֹת דַּם חַיָּה וָעוֹף, שֶׁנֶּאֱמָר \"וְשָׁפַךְ, אֶת-דָּמוֹ, וְכִסָּהוּ, בֶּעָפָר\" (ויקרא יז,יג).",
+  "en": "To cover the blood after slaughter of wild animals and fowl.",
+  "refs": [
+   "Leviticus 17:13"
+  ],
+  "hinukh": 187
+ },
+ "A148": {
+  "he": "לְשַׁלַּח הַקֵּן, שֶׁנֶּאֱמָר \"שַׁלֵּחַ תְּשַׁלַּח אֶת-הָאֵם, וְאֶת-הַבָּנִים תִּקַּח-לָךְ\" (דברים כב,ז).",
+  "en": "To set free the parent bird when taking a nest.",
+  "refs": [
+   "Deuteronomy 22:7"
+  ],
+  "hinukh": 545
+ },
+ "A149": {
+  "he": "לִבְדֹּק בְּסִימָנֵי בְּהֵמָה, שֶׁנֶּאֱמָר \"זֹאת הַחַיָּה אֲשֶׁר תֹּאכְלוּ\" (ויקרא יא,ב).",
+  "en": "To check the signs of a kosher animal.",
+  "refs": [
+   "Leviticus 11:2"
+  ],
+  "hinukh": 153
+ },
+ "A150": {
+  "he": "לִבְדֹּק בְּסִימָנֵי הָעוֹף עַד שֶׁיַּבְדִּיל בֵּין טָמֵא שֶׁבּוֹ לְטָהוֹר שֶׁבּוֹ, שֶׁנֶּאֱמָר \"כָּל-צִפּוֹר טְהֹרָה, תֹּאכֵלוּ\" (דברים יד,יא).",
+  "en": "To check the signs of birds, to tell kosher birds from non-kosher ones.",
+  "refs": [
+   "Deuteronomy 14:11"
+  ],
+  "hinukh": 470
+ },
+ "A151": {
+  "he": "לִבְדֹּק בְּסִימָנֵי חֲגָבִים לֵידַע טָהוֹר מִן הַטָּמֵא, שֶׁנֶּאֱמָר \"אֲשֶׁר-לוֹ כְרָעַיִם\" (ויקרא יא,כא).",
+  "en": "To check the signs of locusts, to tell kosher locusts from non-kosher ones.",
+  "refs": [
+   "Leviticus 11:21"
+  ],
+  "hinukh": 158
+ },
+ "A152": {
+  "he": "לִבְדֹּק בְּסִימָנֵי דָּגִים, שֶׁנֶּאֱמָר \"אֶת-זֶה, תֹּאכְלוּ, מִכֹּל, אֲשֶׁר בַּמָּיִם\" (ויקרא יא,ט; דברים יד,ט).",
+  "en": "To check the signs of fish.",
+  "refs": [
+   "Leviticus 11:9",
+   "Deuteronomy 14:9"
+  ],
+  "hinukh": 155
+ },
+ "A153": {
+  "he": "לְקַדַּשׁ חֳדָשִׁים וְלַחְשֹׁב שָׁנִים וָחֳדָשִׁים בְּבֵית דִּין בִּלְבָד, שֶׁנֶּאֱמָר \"הַחֹדֶשׁ הַזֶּה לָכֶם, רֹאשׁ חֳדָשִׁים\" (שמות יב,ב).",
+  "en": "That only the beth din sanctify the new months and calculate the years and months.",
+  "refs": [
+   "Exodus 12:2"
+  ],
+  "hinukh": 4
+ },
+ "A154": {
+  "he": "לִשְׁבֹּת בַּשַּׁבָּת, שֶׁנֶּאֱמָר \"וּבַיּוֹם הַשְּׁבִיעִי תִּשְׁבֹּת\" (שמות כג,יב; שמות לד,כא).",
+  "en": "To rest on Shabbath.",
+  "refs": [
+   "Exodus 23:12",
+   "Exodus 34:21"
+  ],
+  "hinukh": 85
+ },
+ "A155": {
+  "he": "לְקַדַּשׁ שַׁבָּת, שֶׁנֶּאֱמָר \"זָכוֹר אֶת-יוֹם הַשַּׁבָּת, לְקַדְּשׁוֹ\" (שמות כ,ז).",
+  "en": "To sanctify Shabbath.",
+  "refs": [
+   "Exodus 20:7"
+  ],
+  "hinukh": 31
+ },
+ "A156": {
+  "he": "לְבַעַר חָמֵץ, שֶׁנֶּאֱמָר \"בַּיּוֹם הָרִאשׁוֹן, תַּשְׁבִּיתוּ שְּׂאֹר מִבָּתֵּיכֶם\" (שמות יב,טו).",
+  "en": "To remove ḥameṣ.",
+  "refs": [
+   "Exodus 12:15"
+  ],
+  "hinukh": 9
+ },
+ "A157": {
+  "he": "לְסַפַּר בִּיצִיאַת מִצְרַיִם בַּלַּיְלָה הָרִאשׁוֹן שֶׁלְּחַג הַמַּצּוֹת, שֶׁנֶּאֱמָר \"וְהִגַּדְתָּ לְבִנְךָ\" (שמות יג,ח).",
+  "en": "To tell the story of the Exodus on the first night of Pesaḥ.",
+  "refs": [
+   "Exodus 13:8"
+  ],
+  "hinukh": 21
+ },
+ "A158": {
+  "he": "לֶאֱכֹל מַצָּה בְּלֵיל זֶה, שֶׁנֶּאֱמָר \"בָּעֶרֶב, תֹּאכְלוּ, מַצֹּת\" (שמות יב,יח).",
+  "en": "To eat maṣṣa on that night.",
+  "refs": [
+   "Exodus 12:18"
+  ],
+  "hinukh": 10
+ },
+ "A159": {
+  "he": "לִשְׁבֹּת בָּרִאשׁוֹן שֶׁלַּפֶּסַח, שֶׁנֶּאֱמָר \"בַּיּוֹם הָרִאשׁוֹן, מִקְרָא-קֹדֶשׁ\" (שמות יב,טז).",
+  "en": "To rest on the first day of Pesaḥ.",
+  "refs": [
+   "Exodus 12:16"
+  ],
+  "hinukh": 297
+ },
+ "A160": {
+  "he": "לִשְׁבֹּת בַּשְּׁבִיעִי בּוֹ, שֶׁנֶּאֱמָר \"וּבַיּוֹם הַשְּׁבִיעִי, מִקְרָא-קֹדֶשׁ\" (שמות יב,טז; במדבר כח,כה).",
+  "en": "To rest on the seventh day of Pesaḥ.",
+  "refs": [
+   "Exodus 12:16",
+   "Numbers 28:25"
+  ],
+  "hinukh": 300
+ },
+ "A161": {
+  "he": "לִסְפֹּר מִקְּצִירַת הָעֹמֶר תִּשְׁעָה וְאַרְבָּעִים יוֹם, שֶׁנֶּאֱמָר \"וּסְפַרְתֶּם לָכֶם, מִמָּחֳרַת הַשַּׁבָּת\" (ויקרא כג,טו).",
+  "en": "To count forty-nine days from the cutting of the 'Omer.",
+  "refs": [
+   "Leviticus 23:15"
+  ],
+  "hinukh": 306
+ },
+ "A162": {
+  "he": "לִשְׁבֹּת בְּיוֹם חֲמִשִּׁים, שֶׁנֶּאֱמָר \"וּקְרָאתֶם בְּעֶצֶם הַיּוֹם הַזֶּה, מִקְרָא-קֹדֶשׁ\" (ויקרא כג,כא).",
+  "en": "To rest on the fiftieth day (Shavu'oth).",
+  "refs": [
+   "Leviticus 23:21"
+  ],
+  "hinukh": 308
+ },
+ "A163": {
+  "he": "לִשְׁבֹּת בָּרִאשׁוֹן שֶׁלְּחֹדֶשׁ הַשְּׁבִיעִי, שֶׁנֶּאֱמָר \"בְּאֶחָד לַחֹדֶשׁ, יִהְיֶה לָכֶם שַׁבָּתוֹן\" (ויקרא כג,כד).",
+  "en": "To rest on the first day of the seventh month (Rosh HashShana).",
+  "refs": [
+   "Leviticus 23:24"
+  ],
+  "hinukh": 310
+ },
+ "A164": {
+  "he": "לְהִתְעַנּוֹת בָּעֲשִׂירִי בּוֹ, שֶׁנֶּאֱמָר \"וּבֶעָשׂוֹר לַחֹדֶשׁ תְּעַנּוּ אֶת-נַפְשֹׁתֵיכֶם\" (ראה ויקרא טז,כט; במדבר כט,ז).",
+  "en": "To fast on Yom HaKippurim.",
+  "refs": [
+   "Leviticus 16:29",
+   "Numbers 29:7"
+  ],
+  "hinukh": 313
+ },
+ "A165": {
+  "he": "לִשְׁבֹּת בְּיוֹם הַצּוֹם, שֶׁנֶּאֱמָר \"שַׁבַּת שַׁבָּתוֹן הוּא לָכֶם\" (ויקרא כג,לב).",
+  "en": "To rest on Yom HaKippurim.",
+  "refs": [
+   "Leviticus 23:32"
+  ],
+  "hinukh": 317
+ },
+ "A166": {
+  "he": "לִשְׁבֹּת בָּרִאשׁוֹן שֶׁלְּחַג הַסֻּכּוֹת, שֶׁנֶּאֱמָר \"בַּיּוֹם הָרִאשׁוֹן, מִקְרָא-קֹדֶשׁ\" (ויקרא כג,לה).",
+  "en": "To rest on the first day of Sukkoth.",
+  "refs": [
+   "Leviticus 23:35"
+  ],
+  "hinukh": 318
+ },
+ "A167": {
+  "he": "לִשְׁבֹּת בַּשְּׁמִינִי שֶׁלֶּחָג, שֶׁנֶּאֱמָר \"וּבַיּוֹם הַשְּׁמִינִי מִקְרָא-קֹדֶשׁ\" (ראה ויקרא כג,לו).",
+  "en": "To rest on the eighth day of the festival (Shĕmini 'Ăṣereth).",
+  "refs": [
+   "Leviticus 23:36"
+  ],
+  "hinukh": 321
+ },
+ "A168": {
+  "he": "לֵישֵׁב בַּסֻּכָּה שִׁבְעַת יָמִים, שֶׁנֶּאֱמָר \"בַּסֻּכֹּת תֵּשְׁבוּ, שִׁבְעַת יָמִים\" (ויקרא כג,מב).",
+  "en": "To dwell in a sukka for seven days.",
+  "refs": [
+   "Leviticus 23:42"
+  ],
+  "hinukh": 325
+ },
+ "A169": {
+  "he": "לִטֹּל לוֹלָב, שֶׁנֶּאֱמָר \"וּלְקַחְתֶּם לָכֶם בַּיּוֹם הָרִאשׁוֹן, פְּרִי עֵץ הָדָר\" (ויקרא כג,מ).",
+  "en": "To take the lulav.",
+  "refs": [
+   "Leviticus 23:40"
+  ],
+  "hinukh": 324
+ },
+ "A170": {
+  "he": "לִשְׁמֹעַ קוֹל שׁוֹפָר בְּרֹאשׁ הַשָּׁנָה, שֶׁנֶּאֱמָר \"יוֹם תְּרוּעָה, יִהְיֶה לָכֶם\" (במדבר כט,א).",
+  "en": "To hear the sound of the shofar on Rosh HashShana.",
+  "refs": [
+   "Numbers 29:1"
+  ],
+  "hinukh": 405
+ },
+ "A171": {
+  "he": "לִתֵּן מַחֲצִית הַשֶּׁקֶל בְּכָל שָׁנָה, שֶׁנֶּאֱמָר \"זֶה יִתְּנוּ, כָּל-הָעֹבֵר\" (שמות ל,יג).",
+  "en": "To give a minimum of half a shekel each year as ransom for charity.",
+  "refs": [
+   "Exodus 30:13"
+  ],
+  "hinukh": 105
+ },
+ "A172": {
+  "he": "לִשְׁמֹעַ מִכָּל נָבִיא שֶׁיִּהְיֶה בְּכָל דּוֹר וָדוֹר אִם לֹא יוֹסִיף וְלֹא יִגְרַע, שֶׁנֶּאֱמָר \"אֵלָיו, תִּשְׁמָעוּן\" (דברים יח,טו).",
+  "en": "To obey the prophet of each generation, if he neither adds nor takes away anything from the Torah.",
+  "refs": [
+   "Deuteronomy 18:15"
+  ],
+  "hinukh": 516
+ },
+ "A173": {
+  "he": "לְמַנּוֹת מֶלֶךְ, שֶׁנֶּאֱמָר \"שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ\" (דברים יז,טו).",
+  "en": "To name a king.",
+  "refs": [
+   "Deuteronomy 17:15"
+  ],
+  "hinukh": 497
+ },
+ "A174": {
+  "he": "לִשְׁמֹעַ מִכָּל בֵּית דִּין הַגָּדוֹל שֶׁיַּעַמְדוּ לָהֶם לְיִשְׂרָאֵל, שֶׁנֶּאֱמָר \"וְעַל-הַמִּשְׁפָּט אֲשֶׁר-יֹאמְרוּ לְךָ--תַּעֲשֶׂה\" (דברים יז,יא).",
+  "en": "To obey every Great Sanhedrin that serves Israel.",
+  "refs": [
+   "Deuteronomy 17:11"
+  ],
+  "hinukh": 495
+ },
+ "A175": {
+  "he": "לִנְטוֹת אַחֲרֵי רַבִּים אִם תִּהְיֶה מַחְלֹקֶת בֵּין הַסַּנְהֶדְּרִין בַּדִּינִין, שֶׁנֶּאֱמָר \"אַחֲרֵי רַבִּים--לְהַטֹּת\" (שמות כג,ב).",
+  "en": "To follow the majority when the Sanhedrin disagree.",
+  "refs": [
+   "Exodus 23:2"
+  ],
+  "hinukh": 78
+ },
+ "A176": {
+  "he": "לְמַנּוֹת שׁוֹפְטִים וְשׁוֹטְרִים בְּכָל קָהָל וְקָהָל מִיִּשְׂרָאֵל, שֶׁנֶּאֱמָר \"שֹׁפְטִים וְשֹׁטְרִים, תִּתֶּן-לְךָ\" (דברים טז,יח).",
+  "en": "To appoint judges in every town.",
+  "refs": [
+   "Deuteronomy 16:18"
+  ],
+  "hinukh": 491
+ },
+ "A177": {
+  "he": "לְהַשְׁווֹת בֵּין בַּעֲלֵי דִּינִין בְּשָׁעָה שֶׁעוֹמְדִין בַּדִּין, שֶׁנֶּאֱמָר \"בְּצֶדֶק, תִּשְׁפֹּט עֲמִיתֶךָ\" (ויקרא יט,טו).",
+  "en": "To administer justice impartially.",
+  "refs": [
+   "Leviticus 19:15"
+  ],
+  "hinukh": 235
+ },
+ "A178": {
+  "he": "לְהָעִיד בְּבֵית דִּין לְמִי שֶׁיֵּשׁ לוֹ עֵדוּת, שֶׁנֶּאֱמָר \"וְהוּא עֵד, אוֹ רָאָה אוֹ יָדָע\" (ויקרא ה,א).",
+  "en": "That whoever possesses evidence shall testify in open court.",
+  "refs": [
+   "Leviticus 5:1"
+  ],
+  "hinukh": 122
+ },
+ "A179": {
+  "he": "לַחְקֹר הָעֵדִים הַרְבֵּה, שֶׁנֶּאֱמָר \"וְדָרַשְׁתָּ וְחָקַרְתָּ וְשָׁאַלְתָּ, הֵיטֵב\" (דברים יג,טו).",
+  "en": "To examine witnesses diligently.",
+  "refs": [
+   "Deuteronomy 13:15"
+  ],
+  "hinukh": 463
+ },
+ "A180": {
+  "he": "לַעֲשׂוֹת לְעֵדִים זוֹמְמִים כְּמוֹ שֶׁדִּמּוּ לַעֲשׂוֹת, שֶׁנֶּאֱמָר \"וַעֲשִׂיתֶם לוֹ, כַּאֲשֶׁר זָמַם\" (דברים יט,יט).",
+  "en": "To do to plotting witnesses what they planned to do to others.",
+  "refs": [
+   "Deuteronomy 19:19"
+  ],
+  "hinukh": 524
+ },
+ "A181": {
+  "he": "לַעֲרֹף אֶת הָעֶגְלָה כְּמִצְוָתָהּ, שֶׁנֶּאֱמָר \"וְעָרְפוּ-שָׁם אֶת-הָעֶגְלָה, בַּנָּחַל\" (דברים כא,ד).",
+  "en": "To decapitate the heifer in the rough valley as commanded.",
+  "refs": [
+   "Deuteronomy 21:4"
+  ],
+  "hinukh": 530
+ },
+ "A182": {
+  "he": "לְהָכִין שֵׁשׁ עָרֵי מִקְלָט, שֶׁנֶּאֱמָר \"תָּכִין לְךָ, הַדֶּרֶךְ, וְשִׁלַּשְׁתָּ אֶת-גְּבוּל אַרְצְךָ\" (דברים יט,ג).",
+  "en": "To establish six cities of refuge for those who had committed excusable homicide.",
+  "refs": [
+   "Deuteronomy 19:3"
+  ],
+  "hinukh": 520
+ },
+ "A183": {
+  "he": "לָתֵת לַלְּוִיִּים עָרִים לָשֶׁבֶת, וְגַם הֶם קוֹלְטוֹת, שֶׁנֶּאֱמָר \"וְנָתְנוּ לַלְוִיִּם . . . עָרִים\" (במדבר לה,ב).",
+  "en": "To give the Lĕwiyyim cities to live in, which also serve as cities of refuge.",
+  "refs": [
+   "Numbers 35:2"
+  ],
+  "hinukh": 408
+ },
+ "A184": {
+  "he": "לַעֲשׂוֹת מַעֲקֶה, שֶׁנֶּאֱמָר \"וְעָשִׂיתָ מַעֲקֶה לְגַגֶּךָ\" (דברים כב,ח).",
+  "en": "To make battlements on the house-tops.",
+  "refs": [
+   "Deuteronomy 22:8"
+  ],
+  "hinukh": 546
+ },
+ "A185": {
+  "he": "לְאַבַּד עֲבוֹדָה זָרָה וְכָל מְשַׁמְּשֶׁיהָ, שֶׁנֶּאֱמָר \"אַבֵּד תְּאַבְּדוּן אֶת-כָּל-הַמְּקֹמוֹת\" (דברים יב,ב).",
+  "en": "To destroy idolatry and everything that serves it.",
+  "refs": [
+   "Deuteronomy 12:2"
+  ],
+  "hinukh": 436
+ },
+ "A186": {
+  "he": "לַהְרֹג אַנְשֵׁי עִיר הַנִּדַּחַת וְלִשְׂרֹף אֶת הָעִיר, שֶׁנֶּאֱמָר \"וְשָׂרַפְתָּ בָאֵשׁ . . .\" (דברים יג,יז).",
+  "en": "To burn their city.",
+  "refs": [
+   "Deuteronomy 13:17"
+  ],
+  "hinukh": 464
+ },
+ "A187": {
+  "he": "לְאַבַּד שִׁבְעָה עֲמָמִים מֵאֶרֶץ יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"הַחֲרֵם תַּחֲרִימֵם\" (דברים כ,יז).",
+  "en": "To destroy the seven Canaanite nations before taking possession and settling in Palestine.",
+  "refs": [
+   "Deuteronomy 20:17"
+  ],
+  "hinukh": 425
+ },
+ "A188": {
+  "he": "לְהַכְרִית זַרְעוֹ שֶׁלַּעֲמָלֵק, שֶׁנֶּאֱמָר \"תִּמְחֶה אֶת-זֵכֶר עֲמָלֵק\" (דברים כה,יט).",
+  "en": "To destroy the seed of Amalek and blot out his remembrance from off the face of the earth.",
+  "refs": [
+   "Deuteronomy 25:19"
+  ],
+  "hinukh": 604
+ },
+ "A189": {
+  "he": "לִזְכֹּר מַה שֶׁעָשָׂה עֲמָלֵק תָּמִיד, שֶׁנֶּאֱמָר \"זָכוֹר, אֵת אֲשֶׁר-עָשָׂה לְךָ עֲמָלֵק\" (דברים כה,יז).",
+  "en": "To remember always what 'Ămaleq did to us.",
+  "refs": [
+   "Deuteronomy 25:17"
+  ],
+  "hinukh": 603
+ },
+ "A190": {
+  "he": "לַעֲשׂוֹת בְּמִלְחֶמֶת הָרְשׁוּת כַּמִּשְׁפָּט הַכָּתוּב בַּתּוֹרָה, שֶׁנֶּאֱמָר \"כִּי-תִקְרַב אֶל-עִיר\" (דברים כ,י).",
+  "en": "To observe the procedure of the Torah in voluntary battle by proposing peace to the invaded city.",
+  "refs": [
+   "Deuteronomy 20:10"
+  ],
+  "hinukh": 527
+ },
+ "A191": {
+  "he": "לִמְשֹׁחַ כּוֹהֵן לַמִּלְחָמָה, שֶׁנֶּאֱמָר \"וְהָיָה, כְּקָרָבְכֶם אֶל-הַמִּלְחָמָה; וְנִגַּשׁ הַכֹּהֵן\" (דברים כ,ב).",
+  "en": "To anoint the kohen for war.",
+  "refs": [
+   "Deuteronomy 20:2"
+  ],
+  "hinukh": 526
+ },
+ "A192": {
+  "he": "לְהַתְקִין יָד בַּמַּחֲנֶה, שֶׁנֶּאֱמָר \"וְיָד תִּהְיֶה לְךָ, מִחוּץ לַמַּחֲנֶה\" (דברים כג,יג).",
+  "en": "To keep the military camp premises pure.",
+  "refs": [
+   "Deuteronomy 23:13"
+  ],
+  "hinukh": 566
+ },
+ "A193": {
+  "he": "לְהַתְקִין יָתֵד, שֶׁנֶּאֱמָר \"וְיָתֵד תִּהְיֶה לְךָ, עַל-אֲזֵנֶךָ\" (דברים כג,יד).",
+  "en": "To keep the military camp in sanitary condition.",
+  "refs": [
+   "Deuteronomy 23:14"
+  ],
+  "hinukh": 567
+ },
+ "A194": {
+  "he": "לְהָשִׁיב אֶת הַגָּזֵל, שֶׁנֶּאֱמָר \"וְהֵשִׁיב אֶת-הַגְּזֵלָה אֲשֶׁר גָּזָל\" (ויקרא ה,כג).",
+  "en": "To restore plunder.",
+  "refs": [
+   "Leviticus 5:23"
+  ],
+  "hinukh": 130
+ },
+ "A195": {
+  "he": "לִתֵּן צְדָקָה, שֶׁנֶּאֱמָר \"פָּתֹחַ תִּפְתַּח אֶת-יָדְךָ\" (דברים טו,ח; דברים טו,יא).",
+  "en": "To give alms.",
+  "refs": [
+   "Deuteronomy 15:8",
+   "Deuteronomy 15:11"
+  ],
+  "hinukh": 479
+ },
+ "A196": {
+  "he": "לְהַעְנִיק לְעֶבֶד עִבְרִי, שֶׁנֶּאֱמָר \"הַעֲנֵיק תַּעֲנִיק, לוֹ\" (דברים טו,יד); וְכֵן לְאָמָה עִבְרִיָּה.",
+  "en": "To give generous gifts to a Hebrew servant when he goes free.",
+  "refs": [
+   "Deuteronomy 15:14"
+  ],
+  "hinukh": 482
+ },
+ "A197": {
+  "he": "לְהַלְווֹת לֶעָנִי, שֶׁנֶּאֱמָר \"אִם-כֶּסֶף תַּלְוֶה אֶת-עַמִּי, אֶת-הֶעָנִי\" (שמות כב,כד); \"אִם\" זֶה אֵינוּ רְשׁוּת אֵלָא מִצְוָה, שֶׁנֶּאֱמָר \"וְהַעֲבֵט, תַּעֲבִיטֶנּוּ\" (דברים טו,ח).",
+  "en": "To lend money to the poor.",
+  "refs": [
+   "Exodus 22:24",
+   "Deuteronomy 15:8"
+  ],
+  "hinukh": 66
+ },
+ "A198": {
+  "he": "לְהַלְווֹת לַנָּכְרִי בְּרִבִּית, שֶׁנֶּאֱמָר \"לַנָּכְרִי תַשִּׁיךְ\" (דברים כג,כא); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁזּוֹ מִצְוַת עֲשֵׂה.",
+  "en": "To lend at interest to a gentile.",
+  "refs": [
+   "Deuteronomy 23:21"
+  ],
+  "hinukh": 573
+ },
+ "A199": {
+  "he": "לְהָשִׁיב הַמַּשְׁכּוֹן לִבְעָלָיו, שֶׁנֶּאֱמָר \"הָשֵׁב תָּשִׁיב לוֹ אֶת-הַעֲבוֹט\" (דברים כד,יג).",
+  "en": "To restore a pledge to its owner.",
+  "refs": [
+   "Deuteronomy 24:13"
+  ],
+  "hinukh": 587
+ },
+ "A200": {
+  "he": "לִתֵּן שְׂכַר שָׂכִיר בִּזְמַנּוֹ, שֶׁנֶּאֱמָר \"בְּיוֹמוֹ תִתֵּן שְׂכָרוֹ\" (דברים כד,טו).",
+  "en": "To pay a laborer his wages daily.",
+  "refs": [
+   "Deuteronomy 24:15"
+  ],
+  "hinukh": 588
+ },
+ "A201": {
+  "he": "לִהְיוֹת הַשָּׂכִיר אוֹכֵל בִּזְמָן שְׂכִירוּתוֹ, שֶׁנֶּאֱמָר \"כִּי תָבֹא בְּכֶרֶם רֵעֶךָ . . . כִּי תָבֹא בְּקָמַת רֵעֶךָ\" (דברים כג,כה-כו).",
+  "en": "To permit a laborer to eat during work.",
+  "refs": [
+   "Deuteronomy 23:25-26"
+  ],
+  "hinukh": 576
+ },
+ "A202": {
+  "he": "לַעֲזֹב מֵעַל חֲבֵרוֹ אוֹ מֵעַל בְּהֶמְתּוֹ, שֶׁנֶּאֱמָר \"עָזֹב תַּעֲזֹב, עִמּוֹ\" (שמות כג,ה).",
+  "en": "To help unload a neighbor's beast.",
+  "refs": [
+   "Exodus 23:5"
+  ],
+  "hinukh": 80
+ },
+ "A203": {
+  "he": "לְהָקִים הַמַּשָּׂא עַל הַבְּהֵמָה, שֶׁנֶּאֱמָר \"הָקֵם תָּקִים, עִמּוֹ\" (דברים כב,ד).",
+  "en": "To help load upon a neighbor's beast.",
+  "refs": [
+   "Deuteronomy 22:4"
+  ],
+  "hinukh": 541
+ },
+ "A204": {
+  "he": "לְהָשִׁיב הָאֲבֵדָה, שֶׁנֶּאֱמָר \"הָשֵׁב תְּשִׁיבֵם, לְאָחִיךָ\" (דברים כב,א).",
+  "en": "To restore lost property.",
+  "refs": [
+   "Deuteronomy 22:1"
+  ],
+  "hinukh": 538
+ },
+ "A205": {
+  "he": "לְהוֹכִיחַ הַחוֹטֶא, שֶׁנֶּאֱמָר \"הוֹכֵחַ תּוֹכִיחַ אֶת-עֲמִיתֶךָ\" (ויקרא יט,יז).",
+  "en": "To rebuke someone who does wrong.",
+  "refs": [
+   "Leviticus 19:17"
+  ],
+  "hinukh": 239
+ },
+ "A206": {
+  "he": "לֶאֱהֹב כָּל אָדָם מִבְּנֵי בְּרִית, שֶׁנֶּאֱמָר \"וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ\" (ויקרא יט,יח).",
+  "en": "To love the children of the covenant.",
+  "refs": [
+   "Leviticus 19:18"
+  ],
+  "hinukh": 243
+ },
+ "A207": {
+  "he": "לֶאֱהֹב אֶת הַגֵּר, שֶׁנֶּאֱמָר \"וַאֲהַבְתֶּם, אֶת-הַגֵּר\" (דברים י,יט).",
+  "en": "To love the convert (ger).",
+  "refs": [
+   "Deuteronomy 10:19"
+  ],
+  "hinukh": 431
+ },
+ "A208": {
+  "he": "לְצַדַּק מֹאזְנַיִם עִם הַמִּשְׁקָלוֹת, שֶׁנֶּאֱמָר \"מֹאזְנֵי צֶדֶק אַבְנֵי-צֶדֶק\" (ויקרא יט,לו).",
+  "en": "To have just balances and weights.",
+  "refs": [
+   "Leviticus 19:36"
+  ],
+  "hinukh": 259
+ },
+ "A209": {
+  "he": "לְכַבַּד הַחֲכָמִים, שֶׁנֶּאֱמָר \"מִפְּנֵי שֵׂיבָה תָּקוּם\" (ויקרא יט,לב).",
+  "en": "To honor the wise.",
+  "refs": [
+   "Leviticus 19:32"
+  ],
+  "hinukh": 257
+ },
+ "A210": {
+  "he": "לְכַבַּד אָב וָאֵם, שֶׁנֶּאֱמָר \"כַּבֵּד אֶת-אָבִיךָ, וְאֶת-אִמֶּךָ\" (שמות כ,יא; דברים ה,טו).",
+  "en": "To honor parents.",
+  "refs": [
+   "Exodus 20:11",
+   "Deuteronomy 5:15"
+  ],
+  "hinukh": 33
+ },
+ "A211": {
+  "he": "לְיִרְאָה מֵאָב וָאֵם, שֶׁנֶּאֱמָר \"אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ\" (ויקרא יט,ג).",
+  "en": "To fear parents.",
+  "refs": [
+   "Leviticus 19:3"
+  ],
+  "hinukh": 212
+ },
+ "A212": {
+  "he": "לִפְרוֹת וְלִרְבּוֹת, שֶׁנֶּאֱמָר \"פְּרוּ וּרְבוּ\" (בראשית ט,ז).",
+  "en": "To perpetuate the human species by marriage.",
+  "refs": [
+   "Genesis 9:7"
+  ],
+  "hinukh": 1
+ },
+ "A213": {
+  "he": "לִבְעֹל בְּקִדּוּשִׁין, שֶׁנֶּאֱמָר \"כִּי-יִקַּח אִישׁ, אִשָּׁה; וּבָא אֵלֶיהָ\" (דברים כב,יג; וראה דברים כד,א).",
+  "en": "To sanctify the woman to oneself before having her as wife.",
+  "refs": [
+   "Deuteronomy 22:13",
+   "Deuteronomy 24:1"
+  ],
+  "hinukh": 552
+ },
+ "A214": {
+  "he": "לְשַׂמַּח חָתָן אֶת אִשְׁתּוֹ שָׁנָה, שֶׁנֶּאֱמָר \"נָקִי יִהְיֶה לְבֵיתוֹ, שָׁנָה אֶחָת\" (דברים כד,ה).",
+  "en": "That the bridegroom rejoice for a year with his wife.",
+  "refs": [
+   "Deuteronomy 24:5"
+  ],
+  "hinukh": 582
+ },
+ "A215": {
+  "he": "לָמוּל אֶת הַבֵּן, שֶׁנֶּאֱמָר \"וּבַיּוֹם, הַשְּׁמִינִי, יִמּוֹל, בְּשַׂר עָרְלָתוֹ\" (ויקרא יב,ג).",
+  "en": "To circumcise the males.",
+  "refs": [
+   "Leviticus 12:3"
+  ],
+  "hinukh": 2
+ },
+ "A216": {
+  "he": "לְיַבַּם אֵשֶׁת אָח, שֶׁנֶּאֱמָר \"יְבָמָהּ יָבֹא עָלֶיהָ\" (דברים כה,ה).",
+  "en": "To marry the wife of a brother who dies childless.",
+  "refs": [
+   "Deuteronomy 25:5"
+  ],
+  "hinukh": 598
+ },
+ "A217": {
+  "he": "לַחְלֹץ לַיָּבָם, שֶׁנֶּאֱמָר \"וְחָלְצָה נַעֲלוֹ\" (דברים כה,ט).",
+  "en": "That the widow perform ḥăliṣa if her brother-in-law will not marry her.",
+  "refs": [
+   "Deuteronomy 25:9"
+  ],
+  "hinukh": 599
+ },
+ "A218": {
+  "he": "לִשָּׂא אוֹנֵס אֶת אֲנוּסָתוֹ, שֶׁנֶּאֱמָר \"וְלוֹ-תִהְיֶה לְאִשָּׁה\" (דברים כב,כט).",
+  "en": "That the violator of a virgin shall marry her.",
+  "refs": [
+   "Deuteronomy 22:29"
+  ],
+  "hinukh": 557
+ },
+ "A219": {
+  "he": "לֵישֵׁב מוֹצִיא שֵׁם רָע עִם אִשְׁתּוֹ כָּל יָמָיו, שֶׁנֶּאֱמָר \"וְלוֹ-תִהְיֶה לְאִשָּׁה\" (דברים כב,יט).",
+  "en": "That one who defames his wife's honor must live with his wife forever.",
+  "refs": [
+   "Deuteronomy 22:19"
+  ],
+  "hinukh": 553
+ },
+ "A220": {
+  "he": "לָדוּן בִּמְפַתֶּה בַּחֲמִשִּׁים שֶׁקֶל עִם שְׁאָר דִּינָיו, שֶׁנֶּאֱמָר \"כִּי-יְפַתֶּה אִישׁ\" (שמות כב,טו).",
+  "en": "That the seducer pay a penalty.",
+  "refs": [
+   "Exodus 22:15"
+  ],
+  "hinukh": 61
+ },
+ "A221": {
+  "he": "לַעֲשׂוֹת לִיפַת תֹּאַר כַּכָּתוּב, שֶׁנֶּאֱמָר \"וְרָאִיתָ, בַּשִּׁבְיָה\" (דברים כא,יא).",
+  "en": "That the beautiful female captives must be dealt with in a manner written in the Torah.",
+  "refs": [
+   "Deuteronomy 21:11"
+  ],
+  "hinukh": 532
+ },
+ "A222": {
+  "he": "לְגָרַשׁ בַּשְּׁטָר, שֶׁנֶּאֱמָר \"וְכָתַב לָהּ סֵפֶר כְּרִיתֻת וְנָתַן בְּיָדָהּ\" (דברים כד,א; דברים כד,ג).",
+  "en": "To divorce by a written instrument.",
+  "refs": [
+   "Deuteronomy 24:1",
+   "Deuteronomy 24:3"
+  ],
+  "hinukh": 579
+ },
+ "A223": {
+  "he": "לַעֲשׂוֹת לַסּוֹטָה כְּתוֹרָתָהּ, שֶׁנֶּאֱמָר \"וְעָשָׂה לָהּ הַכֹּהֵן, אֵת כָּל-הַתּוֹרָה הַזֹּאת\" (במדבר ה,ל).",
+  "en": "That the suspected adulteress be subjected to trial of jealousy.",
+  "refs": [
+   "Numbers 5:30"
+  ],
+  "hinukh": 365
+ },
+ "A224": {
+  "he": "לְהַלְקוֹת הָרְשָׁעִים, שֶׁנֶּאֱמָר \"וְהִפִּילוֹ הַשֹּׁפֵט וְהִכָּהוּ\" (דברים כה,ב).",
+  "en": "To give lashes to the wicked.",
+  "refs": [
+   "Deuteronomy 25:2"
+  ],
+  "hinukh": 594
+ },
+ "A225": {
+  "he": "לְהַגְלוֹת רוֹצֵחַ בִּשְׁגָגָה, שֶׁנֶּאֱמָר \"וְיָשַׁב שָׁם, עַד-מוֹת הַכֹּהֵן\" (ראה במדבר לה,כה).",
+  "en": "To exile one who commits homicide through ignorance.",
+  "refs": [
+   "Numbers 35:25"
+  ],
+  "hinukh": 410
+ },
+ "A226": {
+  "he": "לִהְיוֹת בֵּית דִּין הוֹרְגִין בְּסַיִף, שֶׁנֶּאֱמָר \"נָקֹם, יִנָּקֵם\" (שמות כא,כ).",
+  "en": "That execution be effected by means of the sword by beheading.",
+  "refs": [
+   "Exodus 21:20"
+  ],
+  "hinukh": 50
+ },
+ "A227": {
+  "he": "לִהְיוֹת בֵּית דִּין הוֹרְגִין בְּחָנֵק, שֶׁנֶּאֱמָר \"מוֹת-יוּמַת הַנֹּאֵף, וְהַנֹּאָפֶת\" (ויקרא כ,י).",
+  "en": "That execution be effected by means of strangling.",
+  "refs": [
+   "Leviticus 20:10"
+  ],
+  "hinukh": 47
+ },
+ "A228": {
+  "he": "לִהְיוֹת בֵּית דִּין שׂוֹרְפִין בְּאֵשׁ, שֶׁנֶּאֱמָר \"בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ, וְאֶתְהֶן\" (ויקרא כ,יד).",
+  "en": "That execution be effected by means of burning.",
+  "refs": [
+   "Leviticus 20:14"
+  ],
+  "hinukh": 261
+ },
+ "A229": {
+  "he": "לִהְיוֹת בֵּית דִּין סוֹקְלִין בַּאֲבָנִים, שֶׁנֶּאֱמָר \"וּסְקַלְתֶּם אֹתָם\" (דברים כב,כד).",
+  "en": "That execution be effected by means of stoning.",
+  "refs": [
+   "Deuteronomy 22:24"
+  ],
+  "hinukh": 555
+ },
+ "A230": {
+  "he": "לִתְלוֹת מִי שֶׁנִּתְחַיַּב תְּלִיָּה, שֶׁנֶּאֱמָר \"וְתָלִיתָ אֹתוֹ, עַל-עֵץ\" (דברים כא,כב).",
+  "en": "That execution be effected by means of hanging.",
+  "refs": [
+   "Deuteronomy 21:22"
+  ],
+  "hinukh": 535
+ },
+ "A231": {
+  "he": "לִקְבֹּר הַנֶּהְרָג בְּיוֹמוֹ, שֶׁנֶּאֱמָר \"כִּי-קָבוֹר תִּקְבְּרֶנּוּ בַּיּוֹם הַהוּא\" (דברים כא,כג).",
+  "en": "To bury one who was put to death, on the same day.",
+  "refs": [
+   "Deuteronomy 21:23"
+  ],
+  "hinukh": 537
+ },
+ "A232": {
+  "he": "לָדוּן בְּעֶבֶד עִבְרִי כְּהִלְכּוֹתָיו, שֶׁנֶּאֱמָר \"כִּי תִקְנֶה עֶבֶד עִבְרִי\" (שמות כא,ב).",
+  "en": "To judge the Hebrew servant according to law.",
+  "refs": [
+   "Exodus 21:2"
+  ],
+  "hinukh": 42
+ },
+ "A233": {
+  "he": "לְיַעַד אָמָה עִבְרִיָּה, שֶׁנֶּאֱמָר \"אֲשֶׁר-לוֹ יְעָדָהּ . . . וְאִם-לִבְנוֹ, יִיעָדֶנָּה\" (שמות כא,ח-ט).",
+  "en": "To designate a Hebrew maidservant as a wife.",
+  "refs": [
+   "Exodus 21:8-9"
+  ],
+  "hinukh": 43
+ },
+ "A234": {
+  "he": "לִפְדּוֹת אָמָה עִבְרִיָּה, שֶׁנֶּאֱמָר \"וְהֶפְדָּהּ\" (שמות כא,ח).",
+  "en": "To redeem a Hebrew maidservant.",
+  "refs": [
+   "Exodus 21:8"
+  ],
+  "hinukh": 44
+ },
+ "A235": {
+  "he": "לַעֲבֹד בְּעֶבֶד כְּנַעֲנִי לְעוֹלָם, שֶׁנֶּאֱמָר \"לְעֹלָם, בָּהֶם תַּעֲבֹדוּ\" (ויקרא כה,מו).",
+  "en": "To keep a Canaanite slave in service permanently.",
+  "refs": [
+   "Leviticus 25:46"
+  ],
+  "hinukh": 347
+ },
+ "A236": {
+  "he": "לִהְיוֹת הַחוֹבֵל מְשַׁלֵּם מָמוֹן, שֶׁנֶּאֱמָר \"וְכִי-יְרִיבֻן אֲנָשִׁים--וְהִכָּה\" (שמות כא,יח).",
+  "en": "That he who wounds another pay a fine.",
+  "refs": [
+   "Exodus 21:18"
+  ],
+  "hinukh": 49
+ },
+ "A237": {
+  "he": "לָדוּן בְּנִזְקֵי בְּהֵמָה, שֶׁנֶּאֱמָר \"כִּי-יִגֹּף שׁוֹר-אִישׁ אֶת-שׁוֹר רֵעֵהוּ\" (שמות כא,לה).",
+  "en": "To judge all injuries between animals.",
+  "refs": [
+   "Exodus 21:35"
+  ],
+  "hinukh": 51
+ },
+ "A238": {
+  "he": "לָדוּן בְּנִזְקֵי הַבּוֹר, שֶׁנֶּאֱמָר \"כִּי-יִפְתַּח אִישׁ בּוֹר\" (שמות כא,לג).",
+  "en": "To judge all injuries sustained by animals through pitfalls,.",
+  "refs": [
+   "Exodus 21:33"
+  ],
+  "hinukh": 53
+ },
+ "A239": {
+  "he": "לָדוּן בַּגַּנָּב בְּתַשְׁלוּמִין אוֹ בְּמִיתָה, שֶׁנֶּאֱמָר \"וְכִי יִגְנֹב\" (ראה שמות כא,לז), \"אִם-בַּמַּחְתֶּרֶת\" (שמות כב,א), \"וְגֹנֵב אִישׁ\" (שמות כא,טז).",
+  "en": "To punish the abducter with death, and to compel the thief to make restitution.",
+  "refs": [
+   "Exodus 21:37",
+   "Exodus 22:1",
+   "Exodus 21:16"
+  ],
+  "hinukh": 54
+ },
+ "A240": {
+  "he": "לָדוּן בְּנִזְקֵי הֶבְעֵר, שֶׁנֶּאֱמָר \"כִּי יַבְעֶר-אִישׁ, שָׂדֶה אוֹ-כֶרֶם\" (שמות כב,ד).",
+  "en": "To give judgment in cases of trespass by cattle.",
+  "refs": [
+   "Exodus 22:4"
+  ],
+  "hinukh": 55
+ },
+ "A241": {
+  "he": "לָדוּן בְּנִזְקֵי הָאֵשׁ, שֶׁנֶּאֱמָר \"כִּי-תֵצֵא אֵשׁ וּמָצְאָה קֹצִים\" (שמות כב,ה).",
+  "en": "To give judgment in cases of injuries by fire.",
+  "refs": [
+   "Exodus 22:5"
+  ],
+  "hinukh": 56
+ },
+ "A242": {
+  "he": "לָדוּן בְּדִין שׁוֹמֵר חִנָּם, שֶׁנֶּאֱמָר \"כִּי-יִתֵּן אִישׁ אֶל-רֵעֵהוּ כֶּסֶף אוֹ-כֵלִים\" (שמות כב,ו).",
+  "en": "To give judgment in cases of robbery of money or goods left in charge of an unpaid keeper.",
+  "refs": [
+   "Exodus 22:6"
+  ],
+  "hinukh": 57
+ },
+ "A243": {
+  "he": "לָדוּן בְּדִין נוֹשֵׂא שָׂכָר וְשׂוֹכֵר, שֶׁנֶּאֱמָר \"כִּי-יִתֵּן אִישׁ אֶל-רֵעֵהוּ חֲמוֹר אוֹ-שׁוֹר\" (שמות כב,ט).",
+  "en": "To judge as to losses caused by a hireling.",
+  "refs": [
+   "Exodus 22:9"
+  ],
+  "hinukh": 59
+ },
+ "A244": {
+  "he": "לָדוּן בְּדִין הַשּׁוֹאֵל, שֶׁנֶּאֱמָר \"וְכִי-יִשְׁאַל אִישׁ מֵעִם רֵעֵהוּ\" (שמות כב,יג).",
+  "en": "To judge as to losses caused by the borrower.",
+  "refs": [
+   "Exodus 22:13"
+  ],
+  "hinukh": 60
+ },
+ "A245": {
+  "he": "לָדוּן בְּדִין מֶקָּח וּמִמְכָּר, שֶׁנֶּאֱמָר \"וְכִי-תִמְכְּרוּ מִמְכָּר\" (ויקרא כה,יד).",
+  "en": "To judge in disputes between buyer and seller.",
+  "refs": [
+   "Leviticus 25:14"
+  ],
+  "hinukh": 336
+ },
+ "A246": {
+  "he": "לָדוּן בְּדִין טוֹעֵן וְכוֹפֵר, שֶׁנֶּאֱמָר \"עַל-כָּל-דְּבַר-פֶּשַׁע\" (שמות כב,ח).",
+  "en": "To judge in disputes between plaintiff and defendant.",
+  "refs": [
+   "Exodus 22:8"
+  ],
+  "hinukh": 58
+ },
+ "A247": {
+  "he": "לְהַצִּיל הַנִּרְדָּף וְאַפִלּוּ בְּנֶפֶשׁ הָרוֹדֵף, שֶׁנֶּאֱמָר \"וְקַצֹּתָה, אֶת-כַּפָּהּ\" (דברים כה,יב).",
+  "en": "To rescue the persecuted, even at the cost of the life of the persecutor,.",
+  "refs": [
+   "Deuteronomy 25:12"
+  ],
+  "hinukh": 600
+ },
+ "A248": {
+  "he": "לָדוּן בְּדִינֵי נְחָלוֹת, שֶׁנֶּאֱמָר \"אִישׁ כִּי-יָמוּת, וּבֵן אֵין לוֹ . . . וְהָיְתָה לִבְנֵי יִשְׂרָאֵל\" (במדבר כז,ח-יא).",
+  "en": "To judge in disputes concerning inheritances.",
+  "refs": [
+   "Numbers 27:8-11"
+  ],
+  "hinukh": 400
+ },
+ "L1": {
+  "he": "מִצְוָה רִאשׁוֹנָה מִמִּצְווֹת לֹא תַעֲשֶׂה, שֶׁלֹּא לַעֲלוֹת בְּמַחְשָׁבָה שֶׁיֵּשׁ שָׁם אֱלוֹהַּ זוּלָתִי ה', שֶׁנֶּאֱמָר \"לֹא-יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים\" (שמות כ,ב; דברים ה,ו).",
+  "en": "Not to entertain the thought that there is any god other than Hashem.",
+  "refs": [
+   "Exodus 20:2",
+   "Deuteronomy 5:6"
+  ],
+  "hinukh": 26
+ },
+ "L2": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת פֶּסֶל, לֹא יַעֲשֶׂה בְּיָדוֹ וְלֹא יַעֲשׂוּ לוֹ אֲחֵרִים, שֶׁנֶּאֱמָר \"לֹא-תַעֲשֶׂה לְךָ פֶסֶל, וְכָל-תְּמוּנָה\" (שמות כ,ג; וראה דברים ה,ז).",
+  "en": "Not to make, or order others to make, any images.",
+  "refs": [
+   "Exodus 20:3",
+   "Deuteronomy 5:7"
+  ],
+  "hinukh": 27
+ },
+ "L3": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת עֲבוֹדָה זָרָה וְאַפִלּוּ לַאֲחֵרִים, שֶׁנֶּאֱמָר \"וֵאלֹהֵי מַסֵּכָה, לֹא תַעֲשׂוּ לָכֶם\" (ויקרא יט,ד).",
+  "en": "Not to make an idol, even for others.",
+  "refs": [
+   "Leviticus 19:4"
+  ],
+  "hinukh": 214
+ },
+ "L4": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת צוּרוֹת לְנוֹאי, וְאַף עַל פִּי שְׁאֵין עוֹבְדִין אוֹתָן, שֶׁנֶּאֱמָר \"לֹא תַעֲשׂוּן, אִתִּי: אֱלֹהֵי כֶסֶף\" (שמות כ,יט).",
+  "en": "Not to make figures, even for decoration and even if no one worships them.",
+  "refs": [
+   "Exodus 20:19"
+  ],
+  "hinukh": 39
+ },
+ "L5": {
+  "he": "שֶׁלֹּא לְהִשְׁתַּחֲווֹת לַעֲבוֹדָה זָרָה, אַף עַל פִּי שְׁאֵין דֶּרֶךְ עֲבוֹדָתָהּ בְּהִשְׁתַּחֲוָיָה, שֶׁנֶּאֱמָר \"לֹא-תִשְׁתַּחֲוֶה לָהֶם\" (שמות כ,ד; דברים ה,ח).",
+  "en": "Not to bow down to an idol, even if bowing is not how it is worshipped.",
+  "refs": [
+   "Exodus 20:4",
+   "Deuteronomy 5:8"
+  ],
+  "hinukh": 28
+ },
+ "L6": {
+  "he": "שֶׁלֹּא לַעֲבֹד עֲבוֹדָה זָרָה בִּדְבָרִים שֶׁדַּרְכָּהּ לְהֵעָבֵד בָּהֶן, שֶׁנֶּאֱמָר \"וְלֹא תָעָבְדֵם\" (שמות כ,ד; שמות כג,כד; דברים ה,ח).",
+  "en": "Not to worship an idol in the ways it is worshipped.",
+  "refs": [
+   "Exodus 20:4",
+   "Exodus 23:24",
+   "Deuteronomy 5:8"
+  ],
+  "hinukh": 29
+ },
+ "L7": {
+  "he": "שֶׁלֹּא לְהַעְבִיר לַמֹּלֶךְ, שֶׁנֶּאֱמָר \"וּמִזַּרְעֲךָ לֹא-תִתֵּן, לְהַעֲבִיר לַמֹּלֶךְ\" (ויקרא יח,כא).",
+  "en": "Not to bring sacrifices of children to Moloch.",
+  "refs": [
+   "Leviticus 18:21"
+  ],
+  "hinukh": 208
+ },
+ "L8": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מַעֲשֵׂה אוֹב, שֶׁנֶּאֱמָר \"אַל-תִּפְנוּ אֶל-הָאֹבֹת\" (ויקרא יט,לא).",
+  "en": "Not to practice necromancy.",
+  "refs": [
+   "Leviticus 19:31"
+  ],
+  "hinukh": 255
+ },
+ "L9": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מַעֲשֵׂה יִדְּעוֹנִי, שֶׁנֶּאֱמָר \"וְאֶל-הַיִּדְּעֹנִים\" (ויקרא יט,לא).",
+  "en": "Not to call on familiar spirits.",
+  "refs": [
+   "Leviticus 19:31"
+  ],
+  "hinukh": 256
+ },
+ "L10": {
+  "he": "שֶׁלֹּא לִפְנוֹת אַחַר עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"אַל-תִּפְנוּ, אֶל-הָאֱלִילִם\" (ויקרא יט,ד).",
+  "en": "Not to turn towards the service of the stars and planets.",
+  "refs": [
+   "Leviticus 19:4"
+  ],
+  "hinukh": 213
+ },
+ "L11": {
+  "he": "שֶׁלֹּא לְהָקִים מַצֵּבָה, שֶׁנֶּאֱמָר \"וְלֹא-תָקִים לְךָ, מַצֵּבָה\" (דברים טז,כב).",
+  "en": "Not to erect a pillar.",
+  "refs": [
+   "Deuteronomy 16:22"
+  ],
+  "hinukh": 493
+ },
+ "L12": {
+  "he": "שֶׁלֹּא לִתֵּן אֶבֶן מַשְׂכִּית, שֶׁנֶּאֱמָר \"וְאֶבֶן מַשְׂכִּית לֹא תִתְּנוּ בְּאַרְצְכֶם\" (ויקרא כו,א).",
+  "en": "Not to erect any figured stone.",
+  "refs": [
+   "Leviticus 26:1"
+  ],
+  "hinukh": 349
+ },
+ "L13": {
+  "he": "שֶׁלֹּא לִטַּע אִילָן בַּמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"לֹא-תִטַּע לְךָ אֲשֵׁרָה, כָּל-עֵץ\" (דברים טז,כא).",
+  "en": "Not to plant a tree in the Miqdash.",
+  "refs": [
+   "Deuteronomy 16:21"
+  ],
+  "hinukh": 492
+ },
+ "L14": {
+  "he": "שֶׁלֹּא לִשָּׁבַע בַּעֲבוֹדָה זָרָה לְעוֹבְדֶיהָ, וְלֹא מַשְׁבִּיעִין אוֹתָן בָּהּ, שֶׁנֶּאֱמָר \"וְשֵׁם אֱלֹהִים אֲחֵרִים לֹא תַזְכִּירוּ\" (שמות כג,יג).",
+  "en": "Not to swear by an idol to those who serve it, nor make them swear by it.",
+  "refs": [
+   "Exodus 23:13"
+  ],
+  "hinukh": 86
+ },
+ "L15": {
+  "he": "שֶׁלֹּא לְהַדִּיחַ בְּנֵי יִשְׂרָאֵל אַחַר עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"לֹא יִשָּׁמַע עַל-פִּיךָ\" (שמות כג,יג); זוֹ אַזְהָרָה לַמַּדִּיחַ.",
+  "en": "Not to lead the people of Israel astray to idolatry.",
+  "refs": [
+   "Exodus 23:13"
+  ],
+  "hinukh": 87
+ },
+ "L16": {
+  "he": "שֶׁלֹּא לְהַסִּית אָדָם מִיִּשְׂרָאֵל אַחַר עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר בַּמַּסִּית \"וְלֹא-יוֹסִפוּ לַעֲשׂוֹת, כַּדָּבָר הָרָע\" (דברים יג,יב).",
+  "en": "Not to entice anyone in Israel to idolatry.",
+  "refs": [
+   "Deuteronomy 13:12"
+  ],
+  "hinukh": 462
+ },
+ "L17": {
+  "he": "שֶׁלֹּא לֶאֱהֹב הַמַּסִּית, שֶׁנֶּאֱמָר \"לֹא-תֹאבֶה לוֹ\" (דברים יג,ט).",
+  "en": "Not to show love for the seducer.",
+  "refs": [
+   "Deuteronomy 13:9"
+  ],
+  "hinukh": 457
+ },
+ "L18": {
+  "he": "שֶׁלֹּא לַעֲזֹב הַשִּׂנְאָה לַמַּסִּית, שֶׁנֶּאֱמָר \"וְלֹא תִשְׁמַע אֵלָיו\" (דברים יג,ט).",
+  "en": "Not to abandon the hatred one must bear against the seducer.",
+  "refs": [
+   "Deuteronomy 13:9"
+  ],
+  "hinukh": 458
+ },
+ "L19": {
+  "he": "שֶׁלֹּא לְהַצִּיל הַמַּסִּית אֵלָא עוֹמֵד עַל דָּמוֹ, שֶׁנֶּאֱמָר \"לֹא-תָחוֹס עֵינְךָ עָלָיו\" (דברים יג,ט).",
+  "en": "Not to rescue the seducer or show pity for him.",
+  "refs": [
+   "Deuteronomy 13:9"
+  ],
+  "hinukh": 459
+ },
+ "L20": {
+  "he": "שֶׁלֹּא יְלַמַּד הַמֻּסָּת זְכוּת עַל הַמַּסִּית, שֶׁנֶּאֱמָר \"לֹא-תַחְמֹל\" (דברים יג,ט).",
+  "en": "Not to defend the seducer's action.",
+  "refs": [
+   "Deuteronomy 13:9"
+  ],
+  "hinukh": 460
+ },
+ "L21": {
+  "he": "שֶׁלֹּא יִשְׁתֹּק הַמֻּסָּת מִלְּלַמַּד חוֹבָה עַל הַמַּסִּית, אִם יָדַע לוֹ חוֹבָה, שֶׁנֶּאֱמָר \"וְלֹא-תְכַסֶּה עָלָיו\" (דברים יג,ט).",
+  "en": "Not to conceal testimony against the seducer.",
+  "refs": [
+   "Deuteronomy 13:9"
+  ],
+  "hinukh": 461
+ },
+ "L22": {
+  "he": "שֶׁלֹּא לֵהָנוֹת בְּצִפּוּיֵי נֶעְבָּד, שֶׁנֶּאֱמָר \"לֹא-תַחְמֹד כֶּסֶף וְזָהָב עֲלֵיהֶם\" (דברים ז,כה).",
+  "en": "Not to benefit from the overlay of an idol.",
+  "refs": [
+   "Deuteronomy 7:25"
+  ],
+  "hinukh": 428
+ },
+ "L23": {
+  "he": "שֶׁלֹּא לִבְנוֹת עִיר הַנִּדַּחַת לִכְמוֹת שֶׁהָיְתָה, שֶׁנֶּאֱמָר \"לֹא תִבָּנֶה עוֹד\" (דברים יג,יז).",
+  "en": "Not to rebuild a city led astray into idolatry ('ir hanniddaḥath).",
+  "refs": [
+   "Deuteronomy 13:17"
+  ],
+  "hinukh": 465
+ },
+ "L24": {
+  "he": "שֶׁלֹּא לֵהָנוֹת בִּמְמוֹן עִיר הַנִּדַּחַת, שֶׁנֶּאֱמָר \"וְלֹא-יִדְבַּק בְּיָדְךָ מְאוּמָה, מִן-הַחֵרֶם\" (דברים יג,יח).",
+  "en": "Not to benefit from the property of a city led astray into idolatry.",
+  "refs": [
+   "Deuteronomy 13:18"
+  ],
+  "hinukh": 466
+ },
+ "L25": {
+  "he": "שֶׁלֹּא לֵהָנוֹת בַּעֲבוֹדָה זָרָה, וּבְכָל מְשַׁמְּשֶׁיהָ וּבַתִּקְרֹבֶת שֶׁלָּהּ וּבַיַּיִן שֶׁנִּתְנַסַּךְ לָהּ, שֶׁנֶּאֱמָר \"וְלֹא-תָבִיא תוֹעֵבָה אֶל-בֵּיתֶךָ\" (דברים ז,כו).",
+  "en": "Not to benefit from an idol, anything used for it, its offerings, or wine poured for it.",
+  "refs": [
+   "Deuteronomy 7:26"
+  ],
+  "hinukh": 429
+ },
+ "L26": {
+  "he": "שֶׁלֹּא לְהִתְנַבֵּא בִּשְׁמָהּ, שֶׁנֶּאֱמָר \"וַאֲשֶׁר יְדַבֵּר, בְּשֵׁם אֱלֹהִים אֲחֵרִים--וּמֵת, הַנָּבִיא הַהוּא\" (דברים יח,כ).",
+  "en": "Not to prophesy in the name of an idol.",
+  "refs": [
+   "Deuteronomy 18:20"
+  ],
+  "hinukh": 518
+ },
+ "L27": {
+  "he": "שֶׁלֹּא לְהִתְנַבֵּא בְּשֶׁקֶר, שֶׁנֶּאֱמָר \"אֲשֶׁר יָזִיד לְדַבֵּר דָּבָר בִּשְׁמִי, אֵת אֲשֶׁר לֹא-צִוִּיתִיו לְדַבֵּר\" (דברים יח,כ).",
+  "en": "Not to prophesy falsely.",
+  "refs": [
+   "Deuteronomy 18:20"
+  ],
+  "hinukh": 517
+ },
+ "L28": {
+  "he": "שֶׁלֹּא לִשְׁמֹעַ לַמִּתְנַבֵּא בְּשֵׁם עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"לֹא תִשְׁמַע, אֶל-דִּבְרֵי הַנָּבִיא\" (דברים יג,ד).",
+  "en": "Not to listen to one who prophesies in the name of an idol.",
+  "refs": [
+   "Deuteronomy 13:4"
+  ],
+  "hinukh": 456
+ },
+ "L29": {
+  "he": "שֶׁלֹּא נִמָּנַע מֵהֲרִיגַת נְבִיא הַשֶּׁקֶר וְלֹא נִירָא מִמֶּנּוּ, שֶׁנֶּאֱמָר \"לֹא תָגוּר מִמֶּנּוּ\" (דברים יח,כב).",
+  "en": "Not to prevent the death penalty from being inflicted against a false prophet, and to have no fear for him.",
+  "refs": [
+   "Deuteronomy 18:22"
+  ],
+  "hinukh": 519
+ },
+ "L30": {
+  "he": "שֶׁלֹּא לָלֶכֶת בְּחֻקּוֹת עוֹבְדֵי עֲבוֹדָה זָרָה וְלֹא בְּמִנְהֲגוֹתָם, שֶׁנֶּאֱמָר \"וְלֹא תֵלְכוּ בְּחֻקֹּת הַגּוֹי\" (ויקרא כ,כג).",
+  "en": "Not to follow the customs and practices of idolaters.",
+  "refs": [
+   "Leviticus 20:23"
+  ],
+  "hinukh": 262
+ },
+ "L31": {
+  "he": "שֶׁלֹּא לִקְסֹם, שֶׁנֶּאֱמָר \"לֹא-יִמָּצֵא בְךָ . . . קֹסֵם קְסָמִים\" (דברים יח,י).",
+  "en": "Not to use divination.",
+  "refs": [
+   "Deuteronomy 18:10"
+  ],
+  "hinukh": 510
+ },
+ "L32": {
+  "he": "שֶׁלֹּא לְעוֹנֵן, שֶׁנֶּאֱמָר \"לֹא תְעוֹנֵנוּ\" (ויקרא יט,כו).",
+  "en": "Not to designate certain days or hours as lucky or unlucky.",
+  "refs": [
+   "Leviticus 19:26"
+  ],
+  "hinukh": 250
+ },
+ "L33": {
+  "he": "שֶׁלֹּא לְנַחַשׁ, שֶׁנֶּאֱמָר \"לֹא תְנַחֲשׁוּ\" (ויקרא יט,כו).",
+  "en": "Not to pay attention to soothsaying.",
+  "refs": [
+   "Leviticus 19:26"
+  ],
+  "hinukh": 249
+ },
+ "L34": {
+  "he": "שֶׁלֹּא לְכַשַּׁף, שֶׁנֶּאֱמָר \"לֹא-יִמָּצֵא בְךָ . . . וּמְכַשֵּׁף\" (דברים יח,י).",
+  "en": "Not to practice sorcery.",
+  "refs": [
+   "Deuteronomy 18:10"
+  ],
+  "hinukh": 511
+ },
+ "L35": {
+  "he": "שֶׁלֹּא לַחְבֹּר חֶבֶר, שֶׁנֶּאֱמָר \"וְחֹבֵר, חָבֶר\" (דברים יח,יא).",
+  "en": "Not to practice enchantry.",
+  "refs": [
+   "Deuteronomy 18:11"
+  ],
+  "hinukh": 512
+ },
+ "L36": {
+  "he": "שֶׁלֹּא לִשְׁאֹל בְּאוֹב, שֶׁנֶּאֱמָר \"וְשֹׁאֵל אוֹב\" (דברים יח,יא).",
+  "en": "Not to practice spiritualism.",
+  "refs": [
+   "Deuteronomy 18:11"
+  ],
+  "hinukh": 513
+ },
+ "L37": {
+  "he": "שֶׁלֹּא לִשְׁאֹל בְּיִדְּעוֹנִי, שֶׁנֶּאֱמָר \"וְשֹׁאֵל אוֹב וְיִדְּעֹנִי\" (דברים יח,יא).",
+  "en": "Not to practice augury.",
+  "refs": [
+   "Deuteronomy 18:11"
+  ],
+  "hinukh": 514
+ },
+ "L38": {
+  "he": "שֶׁלֹּא לִשְׁאֹל בַּחֲלוֹם מִן הַמֵּתִים, שֶׁנֶּאֱמָר \"וְדֹרֵשׁ אֶל-הַמֵּתִים\" (דברים יח,יא).",
+  "en": "Not to practice necromancy.",
+  "refs": [
+   "Deuteronomy 18:11"
+  ],
+  "hinukh": 515
+ },
+ "L39": {
+  "he": "שֶׁלֹּא תַעְדֶּה אִשָּׁה עֲדִי אִישׁ, שֶׁנֶּאֱמָר \"לֹא-יִהְיֶה כְלִי-גֶבֶר עַל-אִשָּׁה\" (דברים כב,ה).",
+  "en": "That women shall not attire in male garments.",
+  "refs": [
+   "Deuteronomy 22:5"
+  ],
+  "hinukh": 542
+ },
+ "L40": {
+  "he": "שֶׁלֹּא יַעְדֶּה אִישׁ עֲדִי אִשָּׁה, שֶׁנֶּאֱמָר \"וְלֹא-יִלְבַּשׁ גֶּבֶר שִׂמְלַת אִשָּׁה\" (דברים כב,ה), מִפְּנֵי שֶׁזֶּה הָיָה מִנְהַג עוֹבְדֵי עֲבוֹדָה זָרָה וְכֵן מְפֹרָשׁ בְּסִפְרֵי עֲבוֹדָתָהּ.",
+  "en": "That men shall not attire in female garments.",
+  "refs": [
+   "Deuteronomy 22:5"
+  ],
+  "hinukh": 543
+ },
+ "L41": {
+  "he": "שֶׁלֹּא לִכְתֹּב בַּגּוּף כְּעוֹבְדֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"וּכְתֹבֶת קַעֲקַע, לֹא תִתְּנוּ בָּכֶם\" (ויקרא יט,כח).",
+  "en": "Not to tattoo the skin.",
+  "refs": [
+   "Leviticus 19:28"
+  ],
+  "hinukh": 253
+ },
+ "L42": {
+  "he": "שֶׁלֹּא לִלְבֹּשׁ שַׁעַטְנֵז כְּמוֹ שֶׁלּוֹבְשִׁין כּוּמָרֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"לֹא תִלְבַּשׁ שַׁעַטְנֵז\" (דברים כב,יא).",
+  "en": "Not to wear sha'aṭnez (wool and linen together), as the priests of idolatry do.",
+  "refs": [
+   "Deuteronomy 22:11"
+  ],
+  "hinukh": 551
+ },
+ "L43": {
+  "he": "שֶׁלֹּא לְהַקִּיף פְּאַת רֹאשׁ כְּכוּמָרֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"לֹא תַקִּפוּ, פְּאַת רֹאשְׁכֶם\" (ויקרא יט,כז).",
+  "en": "Not to round off the corners of the head, as the priests of idolatry do.",
+  "refs": [
+   "Leviticus 19:27"
+  ],
+  "hinukh": 251
+ },
+ "L44": {
+  "he": "שֶׁלֹּא לְהַשְׁחִית כָּל הַזָּקָן כְּעוֹבְדֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"וְלֹא תַשְׁחִית, אֵת פְּאַת זְקָנֶךָ\" (ויקרא יט,כז).",
+  "en": "Not to destroy the corners of the beard, as idolaters do.",
+  "refs": [
+   "Leviticus 19:27"
+  ],
+  "hinukh": 252
+ },
+ "L45": {
+  "he": "שֶׁלֹּא לְהִתְגּוֹדֵד כְּעוֹבְדֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"לֹא תִתְגֹּדְדוּ\" (דברים יד,א); וּגְדִידָה וּשְׂרִיטָה אַחַת הִיא.",
+  "en": "Not to lacerate oneself for the dead.",
+  "refs": [
+   "Deuteronomy 14:1"
+  ],
+  "hinukh": 467
+ },
+ "L46": {
+  "he": "שֶׁלֹּא לִשְׁכֹּן בְּאֶרֶץ מִצְרַיִם לְעוֹלָם, שֶׁנֶּאֱמָר \"לֹא תֹסִפוּן לָשׁוּב בַּדֶּרֶךְ הַזֶּה, עוֹד\" (דברים יז,טז).",
+  "en": "Not to settle permanently in Egypt.",
+  "refs": [
+   "Deuteronomy 17:16"
+  ],
+  "hinukh": 500
+ },
+ "L47": {
+  "he": "שֶׁלֹּא לָתוּר אַחַר מַחְשְׁבוֹת הַלֵּב וּרְאִיַּת הָעֵינַיִם, שֶׁנֶּאֱמָר \"וְלֹא-תָתוּרוּ אַחֲרֵי לְבַבְכֶם, וְאַחֲרֵי עֵינֵיכֶם\" (במדבר טו,לט).",
+  "en": "Not to stray after the thoughts of the heart and the sight of the eyes.",
+  "refs": [
+   "Numbers 15:39"
+  ],
+  "hinukh": 387
+ },
+ "L48": {
+  "he": "שֶׁלֹּא לִכְרֹת בְּרִית לְשִׁבְעָה עֲמָמִין, שֶׁנֶּאֱמָר \"לֹא-תִכְרֹת לָהֶם בְּרִית\" (דברים ז,ב).",
+  "en": "Not to enter into any covenant with the seven (Canaanite) nations.",
+  "refs": [
+   "Deuteronomy 7:2"
+  ],
+  "hinukh": 93
+ },
+ "L49": {
+  "he": "שֶׁלֹּא לְהַחֲיוֹת אָדָם מִשִּׁבְעָה עֲמָמִין, שֶׁנֶּאֱמָר \"לֹא תְחַיֶּה, כָּל-נְשָׁמָה\" (דברים כ,טז).",
+  "en": "Not to preserve a soul from among the seven (Canaanite) nations.",
+  "refs": [
+   "Deuteronomy 20:16"
+  ],
+  "hinukh": 528
+ },
+ "L50": {
+  "he": "שֶׁלֹּא לָחֹן עַל עוֹבְדֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"וְלֹא תְחָנֵּם\" (דברים ז,ב).",
+  "en": "Not to show favor to idolaters.",
+  "refs": [
+   "Deuteronomy 7:2"
+  ],
+  "hinukh": 426
+ },
+ "L51": {
+  "he": "שֶׁלֹּא לְהוֹשִׁיב עוֹבְדֵי עֲבוֹדָה זָרָה בְּאַרְצֵנוּ, שֶׁנֶּאֱמָר \"לֹא יֵשְׁבוּ בְּאַרְצְךָ\" (שמות כג,לג).",
+  "en": "Not to let idolaters settle in our land.",
+  "refs": [
+   "Exodus 23:33"
+  ],
+  "hinukh": 94
+ },
+ "L52": {
+  "he": "שֶׁלֹּא לְהִתְחַתַּן בְּעוֹבְדֵי עֲבוֹדָה זָרָה, שֶׁנֶּאֱמָר \"וְלֹא תִתְחַתֵּן, בָּם\" (דברים ז,ג).",
+  "en": "Not to marry idolaters.",
+  "refs": [
+   "Deuteronomy 7:3"
+  ],
+  "hinukh": 427
+ },
+ "L53": {
+  "he": "שֶׁלֹּא יִשָּׂא עַמּוֹנִי וּמוֹאָבִי בַּת יִשְׂרָאֵל לְעוֹלָם, שֶׁנֶּאֱמָר \"לֹא-יָבֹא עַמּוֹנִי וּמוֹאָבִי\" (דברים כג,ד).",
+  "en": "Not to give in marriage any daughter of Israel to an Amonite or Moabite.",
+  "refs": [
+   "Deuteronomy 23:4"
+  ],
+  "hinukh": 561
+ },
+ "L54": {
+  "he": "שֶׁלֹּא לְהַרְחִיק זֶרַע עֵשָׂו מִן הַקָּהָל אֵלָא עַד שְׁלוֹשָׁה דּוֹרוֹת, שֶׁנֶּאֱמָר \"לֹא-תְתַעֵב אֲדֹמִי\" (דברים כג,ח).",
+  "en": "Not to refuse admission in Israel to a descendent of Esau after the third generation.",
+  "refs": [
+   "Deuteronomy 23:8"
+  ],
+  "hinukh": 563
+ },
+ "L55": {
+  "he": "שֶׁלֹּא לְהַרְחִיק מִצְרִי מִלָּבוֹא בַּקָּהָל אֵלָא עַד שְׁלוֹשָׁה דּוֹרוֹת, שֶׁנֶּאֱמָר \"לֹא-תְתַעֵב מִצְרִי\" (דברים כג,ח).",
+  "en": "Not to refuse admission in Israel any Egyptian after the third generation.",
+  "refs": [
+   "Deuteronomy 23:8"
+  ],
+  "hinukh": 564
+ },
+ "L56": {
+  "he": "שֶׁלֹּא לִקְרֹא שָׁלוֹם לְעַמּוֹן וּמוֹאָב בַּתְּחִלָּה בְּשָׁעַת מִלְחָמָה כִּשְׁאָר הַגּוֹיִים, שֶׁנֶּאֱמָר \"לֹא-תִדְרֹשׁ שְׁלֹמָם, וְטֹבָתָם\" (דברים כג,ז).",
+  "en": "Not to make peace proposals to Amonites and Moabites at the commencement of a war against them, as is mandatory to do to other nations.",
+  "refs": [
+   "Deuteronomy 23:7"
+  ],
+  "hinukh": 562
+ },
+ "L57": {
+  "he": "שֶׁלֹּא לְהַשְׁחִית אִילָנֵי מַאֲכָל, וְכֵן כָּל שֶׁיֵּשׁ בּוֹ הַשְׁחָתָה אָסוּר, שֶׁנֶּאֱמָר \"לֹא-תַשְׁחִית אֶת-עֵצָהּ\" (דברים כ,יט).",
+  "en": "Not to destroy fruit-trees wantonly.",
+  "refs": [
+   "Deuteronomy 20:19"
+  ],
+  "hinukh": 529
+ },
+ "L58": {
+  "he": "שֶׁלֹּא יִירְאוּ אַנְשֵׁי הַמִּלְחָמָה וְלֹא יִפְחֲדוּ מִן אוֹיְבֵיהֶם בְּשָׁעַת מִלְחָמָה, שֶׁנֶּאֱמָר \"לֹא תַעֲרֹץ, מִפְּנֵיהֶם\" (דברים ז,כא), \"לֹא, תִּירָאוּם\" (דברים ג,כב).",
+  "en": "That warriors do not fear the enemy.",
+  "refs": [
+   "Deuteronomy 7:21",
+   "Deuteronomy 3:22"
+  ],
+  "hinukh": 525
+ },
+ "L59": {
+  "he": "שֶׁלֹּא יָסוּר מִלְּבָבֵנוּ מַעֲשֵׂה עֲמָלֵק הָרָע שֶׁעָשָׁה לָנוּ, שֶׁנֶּאֱמָר \"לֹא, תִּשְׁכָּח\" (דברים כה,יט).",
+  "en": "Not to forget the evil wrought by Amalek.",
+  "refs": [
+   "Deuteronomy 25:19"
+  ],
+  "hinukh": 605
+ },
+ "L60": {
+  "he": "שֶׁאָנוּ מֻזְהָרִין עַל בִּרְכַת הַשֵּׁם, שֶׁנֶּאֱמָר \"אֱלֹהִים, לֹא תְקַלֵּל\" (שמות כב,כז), וְנֶאֱמָר בָּעֹנֶשׁ \"וְנֹקֵב שֵׁם-ה' מוֹת יוּמָת\" (ויקרא כד,טז). וְזֶה הַכְּלָל: כָּל שֶׁעָנַשׁ עָלָיו הַכָּתוּב כָּרֵת אוֹ מִיתַת בֵּית דִּין, הֲרֵי זוֹ מִצְוַת לֹא תַעֲשֶׂה--חוּץ מִמִּילָה וּפֶסַח, שְׁהֶן בְּכָרֵת וְהֶן מִצְווֹת עֲשֵׂה.",
+  "en": "Not to commit blasphemy against the Holy Name.",
+  "refs": [
+   "Exodus 22:27",
+   "Leviticus 24:16"
+  ],
+  "hinukh": 70
+ },
+ "L61": {
+  "he": "שֶׁלֹּא לַעֲבֹר עַל שְׁבוּעַת בִּטּוּי, שֶׁנֶּאֱמָר \"וְלֹא-תִשָּׁבְעוּ בִשְׁמִי, לַשָּׁקֶר\" (ויקרא יט,יב).",
+  "en": "Not to violate any oath, even when taken rashly.",
+  "refs": [
+   "Leviticus 19:12"
+  ],
+  "hinukh": 227
+ },
+ "L62": {
+  "he": "שֶׁלֹּא לִשָּׁבַע לַשָּׁוְא, שֶׁנֶּאֱמָר \"לֹא תִשָּׂא אֶת-שֵׁם-ה' אֱלֹהֶיךָ, לַשָּׁוְא\" (שמות כ,ו; דברים ה,י).",
+  "en": "Not to swear in vain.",
+  "refs": [
+   "Exodus 20:6",
+   "Deuteronomy 5:10"
+  ],
+  "hinukh": 30
+ },
+ "L63": {
+  "he": "שֶׁלֹּא לְחַלַּל אֶת שֵׁם הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁנֶּאֱמָר \"וְלֹא תְחַלְּלוּ, אֶת-שֵׁם קָדְשִׁי\" (ויקרא כב,לב).",
+  "en": "Not to profane the Name of the Holy One, blessed be He.",
+  "refs": [
+   "Leviticus 22:32"
+  ],
+  "hinukh": 295
+ },
+ "L64": {
+  "he": "שֶׁלֹּא לְנַסּוֹת אֶת דְּבַר ה', שֶׁנֶּאֱמָר \"לֹא תְנַסּוּ, אֶת-ה' אֱלֹהֵיכֶם\" (דברים ו,טז).",
+  "en": "Not to put Hashem's word to the test.",
+  "refs": [
+   "Deuteronomy 6:16"
+  ],
+  "hinukh": 424
+ },
+ "L65": {
+  "he": "שֶׁלֹּא לְאַבַּד בֵּית הַמִּקְדָּשׁ, אוֹ בָּתֵּי כְּנָסִיּוֹת, וּבָתֵּי מִדְרָשׁוֹת; וְכֵן אֵין מוֹחֲקִין אֶת הַשֵּׁמוֹת הַמְּקֻדָּשִׁין, וְאֵין מְאַבְּדִין אֶת כִּתְבֵי הַקֹּדֶשׁ, שֶׁנֶּאֱמָר \"אַבֵּד תְּאַבְּדוּן . . . וַאֲשֵׁרֵיהֶם תִּשְׂרְפוּן\" (דברים יב,ב-ג), \"לֹא-תַעֲשׂוּן כֵּן, לַה' אֱלֹהֵיכֶם\" (דברים יב,ד).",
+  "en": "Not to destroy the Miqdash, synagogues or houses of study, nor to erase the holy names, nor to destroy holy writings.",
+  "refs": [
+   "Deuteronomy 12:2-3",
+   "Deuteronomy 12:4"
+  ],
+  "hinukh": 437
+ },
+ "L66": {
+  "he": "שֶׁלֹּא יָלִין הַצָּלוּב עַל הָעֵץ, שֶׁנֶּאֱמָר \"לֹא-תָלִין נִבְלָתוֹ עַל-הָעֵץ\" (דברים כא,כג).",
+  "en": "Not to leave the body of one who was hanged on the tree overnight.",
+  "refs": [
+   "Deuteronomy 21:23"
+  ],
+  "hinukh": 536
+ },
+ "L67": {
+  "he": "שֶׁלֹּא לְהַשְׁבִּית שְׁמִירָה סָבִיב לַמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"וּשְׁמַרְתֶּם, אֵת מִשְׁמֶרֶת הַקֹּדֶשׁ\" (במדבר יח,ה).",
+  "en": "Not to leave the Miqdash unguarded.",
+  "refs": [
+   "Numbers 18:5"
+  ],
+  "hinukh": 391
+ },
+ "L68": {
+  "he": "שֶׁלֹּא יִכָּנֵס כּוֹהֵן לַהֵיכָל בְּכָל עֵת, שֶׁנֶּאֱמָר \"וְאַל-יָבֹא בְכָל-עֵת אֶל-הַקֹּדֶשׁ\" (ויקרא טז,ב).",
+  "en": "That a kohen not enter the Sanctuary at just any time.",
+  "refs": [
+   "Leviticus 16:2"
+  ],
+  "hinukh": 184
+ },
+ "L69": {
+  "he": "שֶׁלֹּא יִכָּנֵס בַּעַל מוּם מִן הַמִּזְבֵּחַ וְלִפְנִים לַהֵיכָל, שֶׁנֶּאֱמָר \"אַךְ אֶל-הַפָּרֹכֶת לֹא יָבֹא\" (ויקרא כא,כג).",
+  "en": "That a blemished kohen shall not enter further than the altar.",
+  "refs": [
+   "Leviticus 21:23"
+  ],
+  "hinukh": 277
+ },
+ "L70": {
+  "he": "שֶׁלֹּא יַעֲבֹד בַּעַל מוּם, שֶׁנֶּאֱמָר \"אֲשֶׁר יִהְיֶה בוֹ מוּם--לֹא יִקְרַב\" (ויקרא כא,יז).",
+  "en": "That a kohen with a blemish not serve.",
+  "refs": [
+   "Leviticus 21:17"
+  ],
+  "hinukh": 275
+ },
+ "L71": {
+  "he": "שֶׁלֹּא יַעֲבֹד בַּעַל מוּם עוֹבֵר, שֶׁנֶּאֱמָר \"כָּל-אִישׁ אֲשֶׁר-בּוֹ מוּם, לֹא יִקְרָב\" (ויקרא כא,יח).",
+  "en": "That a kohen with a temporary blemish not serve.",
+  "refs": [
+   "Leviticus 21:18"
+  ],
+  "hinukh": 276
+ },
+ "L72": {
+  "he": "שֶׁלֹּא יִתְעַסְּקוּ הַלְּוִיִּים בַּעֲבוֹדַת הַכּוֹהֲנִים וְלֹא כּוֹהֲנִים בַּעֲבוֹדַת הַלְּוִיִּים, שֶׁנֶּאֱמָר \"אַךְ אֶל-כְּלֵי הַקֹּדֶשׁ וְאֶל-הַמִּזְבֵּחַ לֹא יִקְרָבוּ . . . גַם-הֵם גַּם-אַתֶּם\" (במדבר יח,ג).",
+  "en": "That the Lĕwiyyim not do the work of the kohănim, nor the kohănim the work of the Lĕwiyyim.",
+  "refs": [
+   "Numbers 18:3"
+  ],
+  "hinukh": 389
+ },
+ "L73": {
+  "he": "שֶׁלֹּא יִכָּנֵס לַמִּקְדָּשׁ וְלֹא יוֹרֶה בַּתּוֹרָה שְׁתוּי יַיִן, שֶׁנֶּאֱמָר \"יַיִן וְשֵׁכָר אַל-תֵּשְׁתְּ . . . בְּבֹאֲכֶם . . . וּלְהוֹרֹת, אֶת-בְּנֵי יִשְׂרָאֵל\" (ויקרא י,ט-יא).",
+  "en": "That one who has drunk wine not enter the Miqdash or give a ruling in Torah.",
+  "refs": [
+   "Leviticus 10:9-11"
+  ],
+  "hinukh": 152
+ },
+ "L74": {
+  "he": "שֶׁלֹּא יַעֲבֹד הַזָּר בַּמִּקְדָּשׁ, שֶׁנֶּאֱמָר \"וְזָר, לֹא-יִקְרַב אֲלֵיכֶם\" (במדבר יח,ד).",
+  "en": "That a non-kohen (zar) not serve in the Miqdash.",
+  "refs": [
+   "Numbers 18:4"
+  ],
+  "hinukh": 390
+ },
+ "L75": {
+  "he": "שֶׁלֹּא יַעֲבֹד כּוֹהֵן טָמֵא, שֶׁנֶּאֱמָר \"וְיִנָּזְרוּ מִקָּדְשֵׁי בְנֵי-יִשְׂרָאֵל\" (ויקרא כב,ב).",
+  "en": "That a kohen who is ṭameʾ not serve.",
+  "refs": [
+   "Leviticus 22:2"
+  ],
+  "hinukh": 278
+ },
+ "L76": {
+  "he": "שֶׁלֹּא יַעֲבֹד כּוֹהֵן טְבוּל יוֹם עַד שֶׁיַּעְרִיב שִׁמְשׁוֹ, שֶׁנֶּאֱמָר \"וְלֹא יְחַלְּלוּ, שֵׁם אֱלֹהֵיהֶם\" (ויקרא כא,ו).",
+  "en": "That a kohen who immersed that day (ṭĕvul yom) not serve until nightfall.",
+  "refs": [
+   "Leviticus 21:6"
+  ],
+  "hinukh": 265
+ },
+ "L77": {
+  "he": "שֶׁלֹּא יִכָּנֵס טָמֵא לָעֲזָרָה, שֶׁנֶּאֱמָר \"וְלֹא יְטַמְּאוּ אֶת-מַחֲנֵיהֶם\" (במדבר ה,ג); זֶה מַחֲנֵה שְׁכִינָה.",
+  "en": "That one who is ṭameʾ not enter the courtyard of the Miqdash.",
+  "refs": [
+   "Numbers 5:3"
+  ],
+  "hinukh": 363
+ },
+ "L78": {
+  "he": "שֶׁלֹּא יִכָּנֵס טָמֵא לְמַחֲנֵה לְוִיָּה, שֶׁכְּנֶגְדּוֹ לְדוֹרוֹת הַר הַבַּיִת, שֶׁנֶּאֱמָר \"לֹא יָבֹא אֶל-תּוֹךְ הַמַּחֲנֶה\" (דברים כג,יא); זֶה מַחֲנֵה לְוִיָּה.",
+  "en": "That one who is ṭameʾ not enter the camp of the Lĕwiyyim, which corresponds to the Temple Mount.",
+  "refs": [
+   "Deuteronomy 23:11"
+  ],
+  "hinukh": 565
+ },
+ "L79": {
+  "he": "שֶׁלֹּא לִבְנוֹת אַבְנֵי מִזְבֵּחַ גָּזִית, שֶׁנֶּאֱמָר \"לֹא-תִבְנֶה אֶתְהֶן גָּזִית\" (שמות כ,כא).",
+  "en": "Not to erect an altar of hewn stone.",
+  "refs": [
+   "Exodus 20:21"
+  ],
+  "hinukh": 40
+ },
+ "L80": {
+  "he": "שֶׁלֹּא לִפְסֹעַ עַל הַמִּזְבֵּחַ, שֶׁנֶּאֱמָר \"וְלֹא-תַעֲלֶה בְמַעֲלֹת, עַל-מִזְבְּחִי\" (שמות כ,כב).",
+  "en": "Not to ascend by steps upon the altar.",
+  "refs": [
+   "Exodus 20:22"
+  ],
+  "hinukh": 41
+ },
+ "L81": {
+  "he": "שֶׁלֹּא לְכַבּוֹת אֵשׁ הַמִּזְבֵּחַ, שֶׁנֶּאֱמָר \"אֵשׁ, תָּמִיד תּוּקַד עַל-הַמִּזְבֵּחַ--לֹא תִכְבֶּה\" (ויקרא ו,ו).",
+  "en": "Not to extinguish the perpetual fire on the alter.",
+  "refs": [
+   "Leviticus 6:6"
+  ],
+  "hinukh": 133
+ },
+ "L82": {
+  "he": "שֶׁלֹּא לְהַקְטִיר וּלְהַקְרִיב בְּמִזְבַּח הַזָּהָב, שֶׁנֶּאֱמָר \"לֹא-תַעֲלוּ עָלָיו קְטֹרֶת זָרָה\" (שמות ל,ט).",
+  "en": "Not to burn nor offer incense upon the Golden Altar.",
+  "refs": [
+   "Exodus 30:9"
+  ],
+  "hinukh": 104
+ },
+ "L83": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת בְּמַתְכֹּנֶת שֶׁמֶן הַמִּשְׁחָה, שֶׁנֶּאֱמָר \"וּבְמַתְכֻּנְתּוֹ, לֹא תַעֲשׂוּ\" (שמות ל,לב).",
+  "en": "Not to make oil by the formula of the anointing oil.",
+  "refs": [
+   "Exodus 30:32"
+  ],
+  "hinukh": 109
+ },
+ "L84": {
+  "he": "שֶׁלֹּא לָסוּךְ בְּשֶׁמֶן הַמִּשְׁחָה זָר, שֶׁנֶּאֱמָר \"עַל-בְּשַׂר אָדָם, לֹא יִיסָךְ\" (שמות ל,לב).",
+  "en": "Not to anoint a non-kohen with the anointing oil.",
+  "refs": [
+   "Exodus 30:32"
+  ],
+  "hinukh": 108
+ },
+ "L85": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת בְּמַתְכֹּנֶת הַקְּטֹרֶת, שֶׁנֶּאֱמָר \"וּבְמַתְכֻּנְתָּהּ, לֹא תַעֲשׂוּ לָכֶם\" (ראה שמות ל,לז).",
+  "en": "Not to compound any like the holy incense for oneself.",
+  "refs": [
+   "Exodus 30:37"
+  ],
+  "hinukh": 110
+ },
+ "L86": {
+  "he": "שֶׁלֹּא לְהוֹצִיא בַּדֵּי הָאָרוֹן, שֶׁנֶּאֱמָר \"לֹא יָסֻרוּ, מִמֶּנּוּ\" (שמות כה,טו).",
+  "en": "Not to remove the staves from the Ark.",
+  "refs": [
+   "Exodus 25:15"
+  ],
+  "hinukh": 96
+ },
+ "L87": {
+  "he": "שֶׁלֹּא יִזַּח הַחֹשֶׁן מֵעַל הָאֵפוֹד, שֶׁנֶּאֱמָר \"וְלֹא-יִזַּח הַחֹשֶׁן, מֵעַל הָאֵפוֹד\" (שמות כח,כח; שמות לט,כא).",
+  "en": "Not to loosen the breast-plate from the Ephod.",
+  "refs": [
+   "Exodus 28:28",
+   "Exodus 39:21"
+  ],
+  "hinukh": 100
+ },
+ "L88": {
+  "he": "שֶׁלֹּא יִקָּרַע הַמְּעִיל, שֶׁנֶּאֱמָר \"כְּפִי תַחְרָא יִהְיֶה-לּוֹ--לֹא יִקָּרֵעַ\" (שמות כח,לב).",
+  "en": "Not to rend the robe from the Ephod.",
+  "refs": [
+   "Exodus 28:32"
+  ],
+  "hinukh": 101
+ },
+ "L89": {
+  "he": "שֶׁלֹּא לְהַעֲלוֹת קֳדָשִׁים בַּחוּץ, שֶׁנֶּאֱמָר \"הִשָּׁמֶר לְךָ, פֶּן-תַּעֲלֶה עֹלֹתֶיךָ\" (דברים יב,יג).",
+  "en": "Not to offer consecrated animals outside the Miqdash.",
+  "refs": [
+   "Deuteronomy 12:13"
+  ],
+  "hinukh": 439
+ },
+ "L90": {
+  "he": "שֶׁלֹּא לִשְׁחֹט קֳדָשִׁים בַּחוּץ, שֶׁנֶּאֱמָר \"אֲשֶׁר יִשְׁחַט שׁוֹר אוֹ-כֶשֶׂב . . . וְאֶל-פֶּתַח אֹהֶל מוֹעֵד, לֹא הֱבִיאוֹ . . . וְנִכְרַת\" (ויקרא יז,ג-ד).",
+  "en": "Not to slaughter consecrated animals outside the Miqdash.",
+  "refs": [
+   "Leviticus 17:3-4"
+  ],
+  "hinukh": 186
+ },
+ "L91": {
+  "he": "שֶׁלֹּא לְהַקְדִּישׁ בַּעֲלֵי מוּמִין לַמִּזְבֵּחַ, שֶׁנֶּאֱמָר \"כֹּל אֲשֶׁר-בּוֹ מוּם, לֹא תַקְרִיבוּ\" (ויקרא כב,כ); זֶה הוּא אִסּוּר הֶקְדֵּשׁוֹ.",
+  "en": "Not to sanctify blemished animals for sacrifices.",
+  "refs": [
+   "Leviticus 22:20"
+  ],
+  "hinukh": 285
+ },
+ "L92": {
+  "he": "שֶׁלֹּא לִשְׁחֹט בַּעֲלֵי מוּמִין לְשֵׁם קָרְבָּן, שֶׁנֶּאֱמָר \"לֹא-תַקְרִיבוּ אֵלֶּה, לַה'\" (ויקרא כב,כב).",
+  "en": "Not to slaughter any blemished animals as a sacrifice.",
+  "refs": [
+   "Leviticus 22:22"
+  ],
+  "hinukh": 289
+ },
+ "L93": {
+  "he": "שֶׁלֹּא לִזְרֹק דָּם בַּעֲלֵי מוּמִין לְגַבֵּי הַמִּזְבֵּחַ, שֶׁנֶּאֱמָר בְּבַעֲלֵי מוּמִין \"לֹא תַקְרִיבוּ לַה'\" (ויקרא כב,כד); וְזֶה הוּא אִסּוּר זְרִיקַת דָּמוֹ.",
+  "en": "Not to sprinkle the blood of blemished animals upon the altar.",
+  "refs": [
+   "Leviticus 22:24"
+  ],
+  "hinukh": 288
+ },
+ "L94": {
+  "he": "שֶׁלֹּא לְהַקְטִיר אֵמוּרֵי בַּעֲלֵי מוּמִין, שֶׁנֶּאֱמָר \"וְאִשֶּׁה, לֹא-תִתְּנוּ מֵהֶם עַל-הַמִּזְבֵּחַ\" (ויקרא כב,כב).",
+  "en": "Not to burn on the altar the parts of a blemished animal.",
+  "refs": [
+   "Leviticus 22:22"
+  ],
+  "hinukh": 290
+ },
+ "L95": {
+  "he": "שֶׁלֹּא לְהַקְרִיב בַּעַל מוּם עוֹבֵר, שֶׁנֶּאֱמָר \"לֹא-תִזְבַּח לַה' אֱלֹהֶיךָ שׁוֹר וָשֶׂה, אֲשֶׁר יִהְיֶה בוֹ מוּם\" (דברים יז,א); זֶה מוּם עוֹבֵר.",
+  "en": "Not to bring a sacrifice of an animal which has a temporary blemish.",
+  "refs": [
+   "Deuteronomy 17:1"
+  ],
+  "hinukh": 494
+ },
+ "L96": {
+  "he": "שֶׁלֹּא לְהַקְרִיב בַּעַל מוּם מִיַּד הַגּוֹיִים, שֶׁנֶּאֱמָר \"וּמִיַּד בֶּן-נֵכָר, לֹא תַקְרִיבוּ\" (ויקרא כב,כה).",
+  "en": "Not to offer a blemished animal tendered by a foreigner as a sacrifice.",
+  "refs": [
+   "Leviticus 22:25"
+  ],
+  "hinukh": 292
+ },
+ "L97": {
+  "he": "שֶׁלֹּא לִתֵּן מוּם בַּקֳּדָשִׁים, שֶׁנֶּאֱמָר \"כָּל-מוּם לֹא יִהְיֶה-בּוֹ\" (ויקרא כב,כא); כְּלוֹמַר, אַל תִּתֶּן בּוֹ מוּם.",
+  "en": "Not to cause any blemish to sanctified animals.",
+  "refs": [
+   "Leviticus 22:21"
+  ],
+  "hinukh": 287
+ },
+ "L98": {
+  "he": "שֶׁלֹּא לְהַקְרִיב שְׂאוֹר אוֹ דְּבַשׁ, שֶׁנֶּאֱמָר \"כִּי כָל-שְׂאֹר וְכָל-דְּבַשׁ, לֹא-תַקְטִירוּ\" (ויקרא ב,יא).",
+  "en": "Not to offer leaven or honey on the altar.",
+  "refs": [
+   "Leviticus 2:11"
+  ],
+  "hinukh": 117
+ },
+ "L99": {
+  "he": "שֶׁלֹּא לְהַקְרִיב תָּפֵל, שֶׁנֶּאֱמָר \"וְלֹא תַשְׁבִּית מֶלַח בְּרִית אֱלֹהֶיךָ\" (ויקרא ב,יג).",
+  "en": "Not to offer anything unsalted.",
+  "refs": [
+   "Leviticus 2:13"
+  ],
+  "hinukh": 118
+ },
+ "L100": {
+  "he": "שֶׁלֹּא לְהַקְרִיב אֶתְנָן וּמְחִיר, שֶׁנֶּאֱמָר \"לֹא-תָבִיא אֶתְנַן זוֹנָה וּמְחִיר כֶּלֶב\" (דברים כג,יט).",
+  "en": "Not to bring sacrifices of the hire of a harlot, or the price of a dog.",
+  "refs": [
+   "Deuteronomy 23:19"
+  ],
+  "hinukh": 571
+ },
+ "L101": {
+  "he": "שֶׁלֹּא לִשְׁחֹט אוֹתוֹ וְאֶת בְּנוֹ, שֶׁנֶּאֱמָר \"אֹתוֹ וְאֶת-בְּנוֹ, לֹא תִשְׁחֲטוּ בְּיוֹם אֶחָד\" (ויקרא כב,כח).",
+  "en": "Not to slaughter an animal and its young on the same day.",
+  "refs": [
+   "Leviticus 22:28"
+  ],
+  "hinukh": 294
+ },
+ "L102": {
+  "he": "שֶׁלֹּא לִתֵּן זַיִת בְּמִנְחַת חוֹטֶא, שֶׁנֶּאֱמָר \"לֹא-יָשִׂים עָלֶיהָ שֶׁמֶן\" (ויקרא ה,יא).",
+  "en": "Not to put oil in the minḥa of one who has done wrong.",
+  "refs": [
+   "Leviticus 5:11"
+  ],
+  "hinukh": 125
+ },
+ "L103": {
+  "he": "שֶׁלֹּא לִתֵּן עָלֶיהָ לְבוֹנָה, שֶׁנֶּאֱמָר \"וְלֹא-יִתֵּן עָלֶיהָ לְבֹנָה\" (ויקרא ה,יא).",
+  "en": "Not to put frankincense on it.",
+  "refs": [
+   "Leviticus 5:11"
+  ],
+  "hinukh": 126
+ },
+ "L104": {
+  "he": "שֶׁלֹּא לִתֵּן זַיִת בְּמִנְחַת סוֹטָה, שֶׁנֶּאֱמָר \"לֹא-יִצֹק עָלָיו שֶׁמֶן\" (במדבר ה,טו).",
+  "en": "Not to put oil in the soṭa's minḥa.",
+  "refs": [
+   "Numbers 5:15"
+  ],
+  "hinukh": 366
+ },
+ "L105": {
+  "he": "שֶׁלֹּא לִתֵּן עָלָיו לְבוֹנָה, שֶׁנֶּאֱמָר \"וְלֹא-יִתֵּן עָלָיו לְבֹנָה\" (במדבר ה,טו).",
+  "en": "Not to put frankincense on it.",
+  "refs": [
+   "Numbers 5:15"
+  ],
+  "hinukh": 367
+ },
+ "L106": {
+  "he": "שֶׁלֹּא לְהָמִיר, שֶׁנֶּאֱמָר \"לֹא יַחֲלִיפֶנּוּ, וְלֹא-יָמִיר אֹתוֹ טוֹב בְּרָע\" (ויקרא כז,י).",
+  "en": "Not to exchange consecrated animals.",
+  "refs": [
+   "Leviticus 27:10"
+  ],
+  "hinukh": 351
+ },
+ "L107": {
+  "he": "שֶׁלֹּא לְשַׁנּוֹת הַקֳּדָשִׁים מִקָּרְבָּן לְקָרְבָּן, שֶׁנֶּאֱמָר בַּבְּכוֹר \"לֹא-יַקְדִּישׁ אִישׁ, אֹתוֹ\" (ויקרא כז,כו); כְּלוֹמַר, לֹא יַקְדִישֶׁנּוּ לְקָרְבָּן אַחֵר.",
+  "en": "Not to take an animal intended for one kind of sacrifice and consecrate it again for another kind of sacrifice.",
+  "refs": [
+   "Leviticus 27:26"
+  ],
+  "hinukh": 356
+ },
+ "L108": {
+  "he": "שֶׁלֹּא לִפְדּוֹת בְּכוֹר בְּהֵמָה טְהוֹרָה, שֶׁנֶּאֱמָר \"אַךְ בְּכוֹר-שׁוֹר . . . לֹא תִפְדֶּה\" (במדבר יח,יז).",
+  "en": "Not to redeem the firstborn of a kosher animal.",
+  "refs": [
+   "Numbers 18:17"
+  ],
+  "hinukh": 393
+ },
+ "L109": {
+  "he": "שֶׁלֹּא לִמְכֹּר מַעְשַׂר בְּהֵמָה, שֶׁנֶּאֱמָר \"לֹא יִגָּאֵל\" (ויקרא כז,לג).",
+  "en": "Not to sell the ma'ăser of cattle.",
+  "refs": [
+   "Leviticus 27:33"
+  ],
+  "hinukh": 361
+ },
+ "L110": {
+  "he": "שֶׁלֹּא לִמְכֹּר שְׂדֵה הַחֵרֶם, שֶׁנֶּאֱמָר \"כָּל-חֵרֶם . . . לֹא יִמָּכֵר\" (ויקרא כז,כח).",
+  "en": "Not to sell a dedicated field.",
+  "refs": [
+   "Leviticus 27:28"
+  ],
+  "hinukh": 358
+ },
+ "L111": {
+  "he": "שֶׁלֹּא לִפְדּוֹת שְׂדֵה הַחֵרֶם, שֶׁנֶּאֱמָר \"לֹא יִגָּאֵל\" (ויקרא כז,כח).",
+  "en": "Not to redeem a field devoted as ḥerem.",
+  "refs": [
+   "Leviticus 27:28"
+  ],
+  "hinukh": 359
+ },
+ "L112": {
+  "he": "שֶׁלֹּא יַבְדִּיל בְּחַטַּאת הָעוֹף, שֶׁנֶּאֱמָר \"וּמָלַק אֶת-רֹאשׁוֹ מִמּוּל עָרְפּוֹ, וְלֹא יַבְדִּיל\" (ויקרא ה,ח).",
+  "en": "Not to sever the head of a bird offered as a ḥaṭṭaʾth.",
+  "refs": [
+   "Leviticus 5:8"
+  ],
+  "hinukh": 124
+ },
+ "L113": {
+  "he": "שֶׁלֹּא לַעֲבֹד בַּקֳּדָשִׁים, שֶׁנֶּאֱמָר \"לֹא תַעֲבֹד בִּבְכֹר שׁוֹרֶךָ\" (דברים טו,יט).",
+  "en": "Not to work with consecrated animals.",
+  "refs": [
+   "Deuteronomy 15:19"
+  ],
+  "hinukh": 483
+ },
+ "L114": {
+  "he": "שֶׁלֹּא לִגְזֹז אֶת הַקֳּדָשִׁים, שֶׁנֶּאֱמָר \"לֹא תָגֹז בְּכוֹר צֹאנֶךָ\" (דברים טו,יט).",
+  "en": "Not to shear consecrated animals.",
+  "refs": [
+   "Deuteronomy 15:19"
+  ],
+  "hinukh": 484
+ },
+ "L115": {
+  "he": "שֶׁלֹּא יִשְׁחֹט הַפֶּסַח וְהֶחָמֵץ קַיָּם, שֶׁנֶּאֱמָר \"לֹא-תִשְׁחַט עַל-חָמֵץ, דַּם-זִבְחִי\" (שמות לד,כה).",
+  "en": "Not to slaughter the Pesaḥ offering while ḥameṣ is still around.",
+  "refs": [
+   "Exodus 34:25"
+  ],
+  "hinukh": 89
+ },
+ "L116": {
+  "he": "שֶׁלֹּא לְהַנִּיחַ אֵמוּרֵי הַפֶּסַח עַד שֶׁיִּפָּסְלוּ בַּלִּינָה, שֶׁנֶּאֱמָר \"וְלֹא-יָלִין חֵלֶב-חַגִּי, עַד-בֹּקֶר\" (שמות כג,יח).",
+  "en": "Not to leave the fats of the Pesaḥ offering overnight.",
+  "refs": [
+   "Exodus 23:18"
+  ],
+  "hinukh": 90
+ },
+ "L117": {
+  "he": "שֶׁלֹּא לְהוֹתִיר מִבְּשַׂר הַפֶּסַח, שֶׁנֶּאֱמָר \"לֹא-תוֹתִירוּ מִמֶּנּוּ, עַד-בֹּקֶר\" (שמות יב,י).",
+  "en": "Not to leave over any meat of the Pesaḥ offering.",
+  "refs": [
+   "Exodus 12:10"
+  ],
+  "hinukh": 8
+ },
+ "L118": {
+  "he": "שֶׁלֹּא לְהוֹתִיר מֵחֲגִיגַת אַרְבָּעָה עָשָׂר לְיוֹם הַשְּׁלִישִׁי, שֶׁנֶּאֱמָר \"וְלֹא-יָלִין מִן-הַבָּשָׂר . . .\" (דברים טז,ד); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁבִּבְשַׂר חֲגִיגַת אַרְבָּעָה עָשָׂר הַכָּתוּב מְדַבֵּר, וְזֶה שֶׁנֶּאֱמָר \"לַבֹּקֶר\" (שם) לְבָקְרוֹ שֶׁלְּיוֹם שֵׁנִי שֶׁלַּפֶּסַח, שְׁהוּא שְׁלִישִׁי לַשְּׁחִיטָה.",
+  "en": "Not to leave over meat of the ḥăghigha of the fourteenth until the third day.",
+  "refs": [
+   "Deuteronomy 16:4"
+  ],
+  "hinukh": 486
+ },
+ "L119": {
+  "he": "שֶׁלֹּא לְהוֹתִיר מִבְּשַׂר פֶּסַח שֵׁנִי עַד בֹּקֶר, שֶׁנֶּאֱמָר \"לֹא-יַשְׁאִירוּ מִמֶּנּוּ עַד-בֹּקֶר\" (במדבר ט,יב).",
+  "en": "Not to leave over meat of the Pesaḥ Sheni offering until morning.",
+  "refs": [
+   "Numbers 9:12"
+  ],
+  "hinukh": 382
+ },
+ "L120": {
+  "he": "שֶׁלֹּא לְהוֹתִיר מִבְּשַׂר הַתּוֹדָה עַד בֹּקֶר, שֶׁנֶּאֱמָר \"וְלֹא-תוֹתִירוּ מִמֶּנּוּ עַד-בֹּקֶר\" (ראה ויקרא כב,ל); וְהוּא הַדִּין לִשְׁאָר הַקֳּדָשִׁים, שְׁאֵין מַנִּיחִין אוֹתָן לְאַחַר זְמָן אֲכִילָתָן.",
+  "en": "Not to leave over meat of the todha (thanksgiving offering) until morning.",
+  "refs": [
+   "Leviticus 22:30"
+  ],
+  "hinukh": 142
+ },
+ "L121": {
+  "he": "שֶׁלֹּא לִשְׁבֹּר עֶצֶם בַּפֶּסַח, שֶׁנֶּאֱמָר \"וְעֶצֶם, לֹא תִשְׁבְּרוּ-בוֹ\" (שמות יב,מו).",
+  "en": "Not to break a bone of the Pesaḥ offering.",
+  "refs": [
+   "Exodus 12:46"
+  ],
+  "hinukh": 16
+ },
+ "L122": {
+  "he": "שֶׁלֹּא לִשְׁבֹּר עֶצֶם בְּפֶסַח שֵׁנִי, שֶׁנֶּאֱמָר \"וְעֶצֶם לֹא יִשְׁבְּרוּ-בוֹ\" (במדבר ט,יב).",
+  "en": "Not to break a bone of the Pesaḥ Sheni offering.",
+  "refs": [
+   "Numbers 9:12"
+  ],
+  "hinukh": 383
+ },
+ "L123": {
+  "he": "שֶׁלֹּא לְהוֹצִיא מִבְּשַׂר הַפֶּסַח מִן הַחֲבוּרָה, שֶׁנֶּאֱמָר \"לֹא-תוֹצִיא מִן-הַבַּיִת\" (שמות יב,מו).",
+  "en": "Not to take meat of the Pesaḥ offering out of the group eating it.",
+  "refs": [
+   "Exodus 12:46"
+  ],
+  "hinukh": 15
+ },
+ "L124": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת שְׁיַרֵי מְנָחוֹת חָמֵץ, שֶׁנֶּאֱמָר \"לֹא תֵאָפֶה חָמֵץ\" (ויקרא ו,י).",
+  "en": "Not to let the leftovers of the minḥa offerings become ḥameṣ.",
+  "refs": [
+   "Leviticus 6:10"
+  ],
+  "hinukh": 135
+ },
+ "L125": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּשַׂר הַפֶּסַח נָא וּמְבֻשָּׁל, שֶׁנֶּאֱמָר \"אַל-תֹּאכְלוּ מִמֶּנּוּ נָא, וּבָשֵׁל מְבֻשָּׁל\" (שמות יב,ט).",
+  "en": "Not to eat the Pesaḥ offering raw or boiled.",
+  "refs": [
+   "Exodus 12:9"
+  ],
+  "hinukh": 7
+ },
+ "L126": {
+  "he": "שֶׁלֹּא לְהַאֲכִיל בְּשַׂר הַפֶּסַח לְגֵר תּוֹשָׁב, שֶׁנֶּאֱמָר \"תּוֹשָׁב וְשָׂכִיר, לֹא-יֹאכַל בּוֹ\" (שמות יב,מה).",
+  "en": "Not to feed the Pesaḥ offering to a resident alien (ger toshav).",
+  "refs": [
+   "Exodus 12:45"
+  ],
+  "hinukh": 14
+ },
+ "L127": {
+  "he": "שֶׁלֹּא יֹאכַל הֶעָרֵל בְּשַׂר הַפֶּסַח, שֶׁנֶּאֱמָר \"כָּל-עָרֵל, לֹא-יֹאכַל בּוֹ\" (שמות יב,מח).",
+  "en": "That an uncircumcised man not eat the Pesaḥ offering.",
+  "refs": [
+   "Exodus 12:48"
+  ],
+  "hinukh": 17
+ },
+ "L128": {
+  "he": "שֶׁלֹּא לְהַאֲכִיל בְּשַׂר הַפֶּסַח לְיִשְׂרָאֵל שֶׁנִּשְׁתַּמַּד, שֶׁנֶּאֱמָר \"כָּל-בֶּן-נֵכָר, לֹא-יֹאכַל בּוֹ\" (שמות יב,מג); כְּלוֹמַר, יִשְׂרָאֵל שֶׁנִּלְוָה לִבְנֵי נֵכָר וְעָבַד עֲבוֹדָה זָרָה כְּמוֹתָם לֹא יֹאכַל בּוֹ.",
+  "en": "Not to feed the Pesaḥ offering to a Jew who has abandoned his faith.",
+  "refs": [
+   "Exodus 12:43"
+  ],
+  "hinukh": 13
+ },
+ "L129": {
+  "he": "שֶׁלֹּא יֹאכַל אָדָם שֶׁנִּטְמָא קֳדָשִׁים, שֶׁנֶּאֱמָר \"וְהַנֶּפֶשׁ אֲשֶׁר-תֹּאכַל בָּשָׂר, מִזֶּבַח הַשְּׁלָמִים אֲשֶׁר לַה', וְטֻמְאָתוֹ, עָלָיו--וְנִכְרְתָה\" (ויקרא ז,כ).",
+  "en": "That one who has become ṭameʾ not eat consecrated food.",
+  "refs": [
+   "Leviticus 7:20"
+  ],
+  "hinukh": 167
+ },
+ "L130": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מִן הַקֳּדָשִׁים שֶׁנִּטְמְאוּ, שֶׁנֶּאֱמָר \"וְהַבָּשָׂר אֲשֶׁר-יִגַּע בְּכָל-טָמֵא, לֹא יֵאָכֵל\" (ויקרא ז,יט).",
+  "en": "Not to eat consecrated food that has become ṭameʾ.",
+  "refs": [
+   "Leviticus 7:19"
+  ],
+  "hinukh": 145
+ },
+ "L131": {
+  "he": "שֶׁלֹּא לֶאֱכֹל נוֹתָר, שֶׁנֶּאֱמָר \"וְאֹכְלָיו עֲוֺנוֹ יִשָּׂא . . . וְנִכְרְתָה הַנֶּפֶשׁ הַהִיא, מֵעַמֶּיהָ\" (ויקרא יט,ח).",
+  "en": "Not to eat nothar (meat of an offering left past its time).",
+  "refs": [
+   "Leviticus 19:8"
+  ],
+  "hinukh": 215
+ },
+ "L132": {
+  "he": "שֶׁלֹּא לֶאֱכֹל פִּגּוּל, שֶׁנֶּאֱמָר \"הַמַּקְרִיב אֹתוֹ לֹא יֵחָשֵׁב לוֹ, פִּגּוּל יִהְיֶה; וְהַנֶּפֶשׁ הָאֹכֶלֶת מִמֶּנּוּ, עֲוֺנָהּ תִּשָּׂא\" (ויקרא ז,יח); וְהוּא בְּכָרֵת.",
+  "en": "Not to eat piggul (an offering made with improper intent).",
+  "refs": [
+   "Leviticus 7:18"
+  ],
+  "hinukh": 144
+ },
+ "L133": {
+  "he": "שֶׁלֹּא יֹאכַל זָר תְּרוּמוֹת, שֶׁנֶּאֱמָר \"וְכָל-זָר, לֹא-יֹאכַל קֹדֶשׁ\" (ויקרא כב,י).",
+  "en": "That a non-kohen not eat tĕruma.",
+  "refs": [
+   "Leviticus 22:10"
+  ],
+  "hinukh": 280
+ },
+ "L134": {
+  "he": "שֶׁלֹּא יֹאכַל אַפִלּוּ תּוֹשַׁב כּוֹהֵן וּשְׂכִירוֹ תְּרוּמָה, שֶׁנֶּאֱמָר \"תּוֹשַׁב כֹּהֵן וְשָׂכִיר, לֹא-יֹאכַל קֹדֶשׁ\" (ויקרא כב,י).",
+  "en": "That even a kohen's resident or hired worker not eat tĕruma.",
+  "refs": [
+   "Leviticus 22:10"
+  ],
+  "hinukh": 281
+ },
+ "L135": {
+  "he": "שֶׁלֹּא יֹאכַל עָרֵל תְּרוּמָה, וְהוּא הַדִּין לִשְׁאָר קֳדָשִׁים. וְדָבָר זֶה לִמְּדוֹ הַכָּתוּב מִן הַפֶּסַח בִּגְזֵרָה שׁוֹוָה, וְאֵינוּ בַּפֵּרוּשׁ מִן הַתּוֹרָה; וּמִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁאִסּוּר עָרֵל בַּקֳּדָשִׁים מִגּוּפֵי תּוֹרָה, וְאֵינוּ מִדִּבְרֵי סוֹפְרִים.",
+  "en": "That an uncircumcised man not eat tĕruma (nor other consecrated food).",
+  "refs": [
+   "Exodus 12:44-45",
+   "Leviticus 22:10"
+  ],
+  "hinukh": 282
+ },
+ "L136": {
+  "he": "שֶׁלֹּא יֹאכַל כּוֹהֵן טָמֵא תְּרוּמָה, שֶׁנֶּאֱמָר \"אִישׁ מִזַּרְעֲךָ . . . בַּקֳּדָשִׁים לֹא יֹאכַל\" (ראה ויקרא כא,יז; ויקרא כב,ד).",
+  "en": "That a kohen who is ṭameʾ not eat tĕruma.",
+  "refs": [
+   "Leviticus 21:17",
+   "Leviticus 22:4"
+  ],
+  "hinukh": 279
+ },
+ "L137": {
+  "he": "שֶׁלֹּא תֹאכַל חֲלָלָה קֹדֶשׁ, לֹא תְּרוּמוֹת וְלֹא חָזֶה וְשׁוֹק, שֶׁנֶּאֱמָר \"וּבַת-כֹּהֵן--כִּי תִהְיֶה, לְאִישׁ זָר: הִיא, בִּתְרוּמַת הַקֳּדָשִׁים לֹא תֹאכֵל\" (ויקרא כב,יב).",
+  "en": "That a ḥălala not eat consecrated food, neither tĕruma nor the breast and thigh of offerings.",
+  "refs": [
+   "Leviticus 22:12"
+  ],
+  "hinukh": 283
+ },
+ "L138": {
+  "he": "שֶׁלֹּא תֵאָכֵל מִנְחַת כּוֹהֵן, שֶׁנֶּאֱמָר \"וְכָל-מִנְחַת כֹּהֵן כָּלִיל תִּהְיֶה, לֹא תֵאָכֵל\" (ויקרא ו,טז).",
+  "en": "Not to eat a kohen's minḥa.",
+  "refs": [
+   "Leviticus 6:16"
+  ],
+  "hinukh": 137
+ },
+ "L139": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּשַׂר חַטָּאוֹת הַנַּעֲשׂוֹת בִּפְנִים, שֶׁנֶּאֱמָר \"וְכָל-חַטָּאת אֲשֶׁר יוּבָא מִדָּמָהּ . . . לֹא תֵאָכֵל\" (ויקרא ו,כג).",
+  "en": "Not to eat the meat of a ḥaṭṭaʾth whose blood is brought inside the Sanctuary.",
+  "refs": [
+   "Leviticus 6:23"
+  ],
+  "hinukh": 139
+ },
+ "L140": {
+  "he": "שֶׁלֹּא לֶאֱכֹל פְּסוּלֵי הַמֻּקְדָּשִׁין שֶׁהֻטָּל בָּהֶם מוּם בְּכַוָּנָה, שֶׁנֶּאֱמָר \"לֹא תֹאכַל, כָּל-תּוֹעֵבָה\" (דברים יד,ג); לָמַדְנוּ מִפִּי הַשְּׁמוּעָה שֶׁבִּפְסוּלֵי הַמֻּקְדָּשִׁין שֶׁהֻטָּל בָּהֶם מוּם הַכָּתוּב מְדַבֵּר.",
+  "en": "Not to eat holy things which have been deliberately defiled.",
+  "refs": [
+   "Deuteronomy 14:3"
+  ],
+  "hinukh": 469
+ },
+ "L141": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מַעֲשֵׂר שֵׁנִי שֶׁלְּדָגָן חוּץ לִירוּשָׁלַיִם, שֶׁנֶּאֱמָר \"לֹא-תוּכַל לֶאֱכֹל בִּשְׁעָרֶיךָ, מַעְשַׂר דְּגָנְךָ\" (דברים יב,יז).",
+  "en": "Not to eat ma'ăser sheni of grain outside Jerusalem.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 442
+ },
+ "L142": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מַעֲשֵׂר שֵׁנִי שֶׁלְּתִירוֹשׁ חוּץ לִירוּשָׁלַיִם, שֶׁנֶּאֱמָר \"תִּירֹשְׁךָ\" (דברים יב,יז).",
+  "en": "Not to eat ma'ăser sheni of wine outside Jerusalem.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 443
+ },
+ "L143": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מַעֲשֵׂר שֵׁנִי שֶׁלְּיִצְהָר חוּץ לִירוּשָׁלַיִם, שֶׁנֶּאֱמָר \"וְיִצְהָרֶךָ\" (דברים יב,יז).",
+  "en": "Not to eat ma'ăser sheni of oil outside Jerusalem.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 444
+ },
+ "L144": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּכוֹר תָּמִים חוּץ לִירוּשָׁלַיִם, שֶׁנֶּאֱמָר \"לֹא-תוּכַל . . . וּבְכֹרֹת\" (דברים יב,יז).",
+  "en": "Not to eat an unblemished firstborn animal outside Jerusalem.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 445
+ },
+ "L145": {
+  "he": "שֶׁלֹּא יֹאכְלוּ הַכּוֹהֲנִים חַטָּאת וְאָשָׁם חוּץ לָעֲזָרָה, שֶׁנֶּאֱמָר \"לֹא-תוּכַל . . . בְּקָרְךָ, וְצֹאנֶךָ\" (דברים יב,יז); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁלֹּא בָא הַכָּתוּב אֵלָא לֶאֱסֹר בְּשַׂר חַטָּאוֹת וַאֲשָׁמוֹת חוּץ לָעֲזָרָה, לְפִי שֶׁכָּל דָּבָר שֶׁיֵּאָכֵל חוּץ לִמְקוֹם אֲכִילָתוֹ \"לֹא-תוּכַל לֶאֱכֹל בִּשְׁעָרֶיךָ\" (שם) אֶקְרָא בּוֹ.",
+  "en": "That the kohănim not eat the ḥaṭṭaʾth or ʾasham outside the courtyard of the Miqdash.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 446
+ },
+ "L146": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּשַׂר הָעוֹלָה, שֶׁנֶּאֱמָר \"לֹא-תוּכַל . . . וּנְדָרֶיךָ אֲשֶׁר תִּדֹּר\" (ראה דברים יב,יז); כְּלוֹמַר, לֹא תוּכַל לֶאֱכֹל נְדָרֶיךָ אֲשֶׁר תִּדֹּר. וְזוֹ הִיא אַזְהָרָה שֶׁלְּכָל מוֹעֵל, שֶׁלֹּא יֵהָנֶה מִן הַקֳּדָשִׁים הָאֲסוּרִים לֵהָנוֹת מֵהֶם; וְאִם נִהְנָה, מָעַל.",
+  "en": "Not to eat the meat of the 'ola.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 447
+ },
+ "L147": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּשַׂר קֳדָשִׁים קַלִּים קֹדֶם זְרִיקַת דָּמִים, שֶׁנֶּאֱמָר \"לֹא-תוּכַל . . . וְנִדְבֹתֶיךָ\" (דברים יב,יז); כְּלוֹמַר, לֹא תוּכַל לֶאֱכֹל נִדְבוֹתֶיךָ עַד שֶׁיִּזָּרֵק דָּמָם.",
+  "en": "Not to eat the meat of lesser-holiness offerings (qadhashim qallim) before their blood is sprinkled.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 448
+ },
+ "L148": {
+  "he": "שֶׁלֹּא יֹאכַל זָר בְּשַׂר קָדְשֵׁי קֳדָשִׁים, שֶׁנֶּאֱמָר \"וְזָר לֹא-יֹאכַל, כִּי-קֹדֶשׁ הֵם\" (שמות כט,לג).",
+  "en": "That a non-kohen not eat the meat of the most holy offerings.",
+  "refs": [
+   "Exodus 29:33"
+  ]
+ },
+ "L149": {
+  "he": "שֶׁלֹּא יֹאכַל כּוֹהֵן בִּכּוּרִים קֹדֶם הַנָּחָה בָּעֲזָרָה, שֶׁנֶּאֱמָר \"לֹא-תוּכַל . . . וּתְרוּמַת יָדֶךָ\" (דברים יב,יז); אֵלּוּ הַבִּכּוּרִים.",
+  "en": "That a kohen not eat bikkurim before they are set down in the courtyard of the Miqdash.",
+  "refs": [
+   "Deuteronomy 12:17"
+  ],
+  "hinukh": 449
+ },
+ "L150": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מַעֲשֵׂר שֵׁנִי בְּטֻמְאָה וְאַפִלּוּ בִּירוּשָׁלַיִם עַד שֶׁיִּפָּדֶה, שֶׁנֶּאֱמָר \"לֹא-בִעַרְתִּי מִמֶּנּוּ בְּטָמֵא\" (דברים כו,יד).",
+  "en": "Not to eat ma'ăser sheni while ṭameʾ, even in Jerusalem, until it is redeemed.",
+  "refs": [
+   "Deuteronomy 26:14"
+  ],
+  "hinukh": 609
+ },
+ "L151": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מַעֲשֵׂר שֵׁנִי בַּאֲנִינוּת, שֶׁנֶּאֱמָר \"לֹא-אָכַלְתִּי בְאֹנִי מִמֶּנּוּ\" (דברים כו,יד).",
+  "en": "Not to eat ma'ăser sheni while in acute mourning (ʾăninuth).",
+  "refs": [
+   "Deuteronomy 26:14"
+  ],
+  "hinukh": 608
+ },
+ "L152": {
+  "he": "שֶׁלֹּא לְהוֹצִיא דְּמֵי מַעֲשֵׂר שֵׁנִי בִּשְׁאָר דְּבָרִים שְׁאֵין בָּהֶם אֲכִילָה וּשְׁתִיָּה, שֶׁנֶּאֱמָר \"וְלֹא-נָתַתִּי מִמֶּנּוּ, לְמֵת\" (דברים כו,יד); וְכָל שְׁהוּא חוּץ לְצָרְכֵּי הַגּוּף הַחַי, \"נָתַתִּי מִמֶּנּוּ, לְמֵת\" אֶקְרָא בּוֹ.",
+  "en": "Not to spend the redemption money of ma'ăser sheni on anything but food and drink.",
+  "refs": [
+   "Deuteronomy 26:14"
+  ],
+  "hinukh": 610
+ },
+ "L153": {
+  "he": "שֶׁלֹּא לֶאֱכֹל טֶבֶל; וְהַטֶּבֶל הוּא הַדָּבָר שֶׁגִּדּוּלָיו מִן הָאָרֶץ הַחַיָּב בִּתְרוּמוֹת וּמַעַשְׂרוֹת, שֶׁלֹּא הוֹצִיאוּ מִמֶּנּוּ תְּרוּמַת ה': שֶׁנֶּאֱמָר \"וְלֹא יְחַלְּלוּ, אֶת-קָדְשֵׁי בְּנֵי יִשְׂרָאֵל--אֵת אֲשֶׁר-יָרִימוּ, לַה'\" (ויקרא כב,טו); כְּלוֹמַר, דְּבָרִים שְׁהֶן עֲתִידִין לְהָרִים אוֹתָם לַה', לֹא יַעֲשׂוּ אוֹתָם חֹל וְיֹאכְלוּ אוֹתָם בְּטִבְלָם.",
+  "en": "Not to eat ṭevel, produce from which tĕruma and the tithes have not been set aside.",
+  "refs": [
+   "Leviticus 22:15"
+  ],
+  "hinukh": 284
+ },
+ "L154": {
+  "he": "שֶׁלֹּא לְהַקְדִּים תְּרוּמָה לַבִּכּוּרִים, וְלֹא מַעֲשֵׂר רִאשׁוֹן לַתְּרוּמָה, וְלֹא מַעֲשֵׂר שֵׁנִי לָרִאשׁוֹן, אֵלָא מוֹצִיאִין עַל הַסֵּדֶר: בִּכּוּרִים תְּחִלָּה, וְאַחַר כָּךְ תְּרוּמָה גְּדוֹלָה, וְאַחַר כָּךְ מַעֲשֵׂר רִאשׁוֹן, וְאַחַר כָּךְ מַעֲשֵׂר שֵׁנִי; שֶׁנֶּאֱמָר \"מְלֵאָתְךָ וְדִמְעֲךָ, לֹא תְאַחֵר\" (שמות כב,כח), כְּלוֹמַר לֹא תְאַחַר דָּבָר הָרָאוּי לְהַקְדִּימוֹ.",
+  "en": "Not to change the order of setting aside: bikkurim, then tĕruma, then ma'ăser riʾshon, then ma'ăser sheni.",
+  "refs": [
+   "Exodus 22:28"
+  ],
+  "hinukh": 72
+ },
+ "L155": {
+  "he": "שֶׁלֹּא לְאַחַר הַנְּדָרִים וְהַנְּדָבוֹת שֶׁנָּדַר וְשֶׁנָּדַב, שֶׁנֶּאֱמָר \"לֹא תְאַחֵר לְשַׁלְּמוֹ\" (דברים כג,כב).",
+  "en": "Not to delay what one has vowed or pledged.",
+  "refs": [
+   "Deuteronomy 23:22"
+  ],
+  "hinukh": 574
+ },
+ "L156": {
+  "he": "שֶׁלֹּא לַעֲלוֹת לֶחָג בְּלֹא קָרְבָּן, שֶׁנֶּאֱמָר \"וְלֹא-יֵרָאוּ פָנַי, רֵיקָם\" (שמות כג,טו).",
+  "en": "Not to come up for a pilgrimage festival without an offering.",
+  "refs": [
+   "Exodus 23:15"
+  ],
+  "hinukh": 490
+ },
+ "L157": {
+  "he": "שֶׁלֹּא לַעֲבֹר עַל דְּבָרִים שֶׁאָסַר אָדָם עַל נַפְשׁוֹ, שֶׁנֶּאֱמָר \"לֹא יַחֵל, דְּבָרוֹ\" (במדבר ל,ג).",
+  "en": "Not to violate vows.",
+  "refs": [
+   "Numbers 30:3"
+  ],
+  "hinukh": 407
+ },
+ "L158": {
+  "he": "שֶׁלֹּא יִקַּח כּוֹהֵן זוֹנָה, שֶׁנֶּאֱמָר \"אִשָּׁה זֹנָה . . . לֹא יִקָּחוּ\" (ויקרא כא,ז).",
+  "en": "A kohen shall not take in marriage a harlot.",
+  "refs": [
+   "Leviticus 21:7"
+  ],
+  "hinukh": 266
+ },
+ "L159": {
+  "he": "שֶׁלֹּא יִקַּח כּוֹהֵן חֲלָלָה, שֶׁנֶּאֱמָר \"וַחֲלָלָה לֹא יִקָּחוּ\" (ויקרא כא,ז).",
+  "en": "A kohen shall not take in marriage a profane woman.",
+  "refs": [
+   "Leviticus 21:7"
+  ],
+  "hinukh": 267
+ },
+ "L160": {
+  "he": "שֶׁלֹּא יִקַּח כּוֹהֵן גְּרוּשָׁה, שֶׁנֶּאֱמָר \"וְאִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ לֹא יִקָּחוּ\" (ויקרא כא,ז).",
+  "en": "A kohen shall not take in marriage a divorcee.",
+  "refs": [
+   "Leviticus 21:7"
+  ],
+  "hinukh": 268
+ },
+ "L161": {
+  "he": "שֶׁלֹּא יִקַּח כּוֹהֵן גָּדוֹל אַלְמָנָה, שֶׁנֶּאֱמָר \"אַלְמָנָה וּגְרוּשָׁה וַחֲלָלָה זֹנָה, אֶת-אֵלֶּה לֹא יִקָּח\" (ויקרא כא,יד).",
+  "en": "That the kohen gadhol not marry a widow.",
+  "refs": [
+   "Leviticus 21:14"
+  ],
+  "hinukh": 273
+ },
+ "L162": {
+  "he": "שֶׁלֹּא יִבְעֹל כּוֹהֵן גָּדוֹל אַלְמָנָה, וְאַפִלּוּ בְּלֹא קִדּוּשִׁין, מִפְּנֵי שֶׁמְּחַלְּלָהּ, שֶׁנֶּאֱמָר \"וְלֹא-יְחַלֵּל זַרְעוֹ, בְּעַמָּיו\" (ויקרא כא,טו); הֲרֵי הוּא מֻזְהָר שֶׁלֹּא לְחַלַּל כְּשֵׁרָה.",
+  "en": "That the kohen gadhol not have relations with a widow, even outside marriage.",
+  "refs": [
+   "Leviticus 21:15"
+  ],
+  "hinukh": 274
+ },
+ "L163": {
+  "he": "שֶׁלֹּא יִכָּנֵס כּוֹהֵן לַמִּקְדָּשׁ פְּרוּעַ רֹאשׁ, שֶׁנֶּאֱמָר \"רָאשֵׁיכֶם אַל-תִּפְרָעוּ\" (ויקרא י,ו).",
+  "en": "That a kohen not enter the Miqdash with his hair grown long.",
+  "refs": [
+   "Leviticus 10:6"
+  ],
+  "hinukh": 149
+ },
+ "L164": {
+  "he": "שֶׁלֹּא יִכָּנֵס כּוֹהֵן לַמִּקְדָּשׁ קְרוּעַ בְּגָדִים, שֶׁנֶּאֱמָר \"וּבִגְדֵיכֶם לֹא-תִפְרֹמוּ\" (ויקרא י,ו).",
+  "en": "That a kohen not enter the Miqdash with torn clothes.",
+  "refs": [
+   "Leviticus 10:6"
+  ],
+  "hinukh": 150
+ },
+ "L165": {
+  "he": "שֶׁלֹּא יֵצֵא כּוֹהֵן מִן הָעֲזָרָה בְּשָׁעַת הָעֲבוֹדָה, שֶׁנֶּאֱמָר \"וּמִפֶּתַח אֹהֶל מוֹעֵד לֹא תֵצְאוּ\" (ויקרא י,ז).",
+  "en": "That the kohănim not leave the courtyard of the Miqdash during the service.",
+  "refs": [
+   "Leviticus 10:7"
+  ],
+  "hinukh": 151
+ },
+ "L166": {
+  "he": "שֶׁלֹּא יִטַּמֵּא כּוֹהֵן הִדְיוֹט לִשְׁאָר מֵתִים, שֶׁנֶּאֱמָר \"לְנֶפֶשׁ לֹא-יִטַּמָּא בְּעַמָּיו\" (ויקרא כא,א).",
+  "en": "That a kohen not become ṭameʾ for the dead, except for his close relatives.",
+  "refs": [
+   "Leviticus 21:1"
+  ],
+  "hinukh": 263
+ },
+ "L167": {
+  "he": "שֶׁלֹּא יִטַּמֵּא כּוֹהֵן גָּדוֹל וְאַפִלּוּ לִקְרוֹבָיו, שֶׁנֶּאֱמָר \"לְאָבִיו וּלְאִמּוֹ, לֹא יִטַּמָּא\" (ויקרא כא,יא).",
+  "en": "That the kohen gadhol not become ṭameʾ for any dead, even his relatives.",
+  "refs": [
+   "Leviticus 21:11"
+  ],
+  "hinukh": 270
+ },
+ "L168": {
+  "he": "שֶׁלֹּא יִכָּנֵס כּוֹהֵן גָּדוֹל עִם מֵת, שֶׁנֶּאֱמָר \"וְעַל כָּל-נַפְשֹׁת מֵת, לֹא יָבֹא\" (ויקרא כא,יא); כָּךְ לָמְדוּ מִפִּי הַשְּׁמוּעָה, שְׁהוּא חַיָּב בְּבַל יָבוֹא וְחַיָּב בְּבַל יִטַּמֵּא.",
+  "en": "That the kohen gadhol not be under one roof with the dead.",
+  "refs": [
+   "Leviticus 21:11"
+  ],
+  "hinukh": 271
+ },
+ "L169": {
+  "he": "שֶׁלֹּא יִקַּח כָּל שֵׁבֶט לֵוִי חֵלֶק בָּאָרֶץ, שֶׁנֶּאֱמָר \"וְנַחֲלָה לֹא-יִהְיֶה-לּוֹ\" (דברים יח,ב).",
+  "en": "No member of the tribe of Levi shall share in the holy land.",
+  "refs": [
+   "Deuteronomy 18:2"
+  ],
+  "hinukh": 504
+ },
+ "L170": {
+  "he": "שֶׁלֹּא יִקַּח כָּל שֵׁבֶט לֵוִי חֵלֶק בַּבִּזָּה בְּשָׁעַת כִּבּוּשׁ הָאָרֶץ, שֶׁנֶּאֱמָר \"לֹא-יִהְיֶה לַכֹּהֲנִים הַלְוִיִּם\" (דברים יח,א).",
+  "en": "No member of the tribe of Levi shall participate in the spoils at the conquest of the holy land.",
+  "refs": [
+   "Deuteronomy 18:1"
+  ],
+  "hinukh": 505
+ },
+ "L171": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת קָרְחָה עַל מֵת, שֶׁנֶּאֱמָר \"לֹא-תָשִׂימוּ קָרְחָה בֵּין עֵינֵיכֶם--לָמֵת\" (דברים יד,א).",
+  "en": "Not to make oneself bald for the dead.",
+  "refs": [
+   "Deuteronomy 14:1"
+  ],
+  "hinukh": 468
+ },
+ "L172": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּהֵמָה טְמֵאָה, שֶׁנֶּאֱמָר \"אַךְ אֶת-זֶה, לֹא תֹאכְלוּ, מִמַּעֲלֵי הַגֵּרָה\" (ויקרא יא,ד; דברים יד,ז).",
+  "en": "Not to eat a non-kosher animal.",
+  "refs": [
+   "Leviticus 11:4",
+   "Deuteronomy 14:7"
+  ],
+  "hinukh": 154
+ },
+ "L173": {
+  "he": "שֶׁלֹּא לֶאֱכֹל דָּג טָמֵא, שֶׁנֶּאֱמָר \"וְשֶׁקֶץ, יִהְיוּ לָכֶם; מִבְּשָׂרָם לֹא תֹאכֵלוּ\" (ויקרא יא,יא).",
+  "en": "Not to eat a non-kosher fish.",
+  "refs": [
+   "Leviticus 11:11"
+  ],
+  "hinukh": 156
+ },
+ "L174": {
+  "he": "שֶׁלֹּא לֶאֱכֹל עוֹף טָמֵא, שֶׁנֶּאֱמָר \"וְאֶת-אֵלֶּה תְּשַׁקְּצוּ מִן-הָעוֹף, לֹא יֵאָכְלוּ\" (ויקרא יא,יג).",
+  "en": "Not to eat a non-kosher bird.",
+  "refs": [
+   "Leviticus 11:13"
+  ],
+  "hinukh": 157
+ },
+ "L175": {
+  "he": "שֶׁלֹּא לֶאֱכֹל שֶׁרֶץ הָעוֹף, שֶׁנֶּאֱמָר \"כֹּל שֶׁרֶץ הָעוֹף, טָמֵא הוּא לָכֶם: לֹא, יֵאָכֵלוּ\" (דברים יד,יט).",
+  "en": "Not to eat of creeping things that fly.",
+  "refs": [
+   "Deuteronomy 14:19"
+  ],
+  "hinukh": 471
+ },
+ "L176": {
+  "he": "שֶׁלֹּא לֶאֱכֹל שֶׁרֶץ הָאָרֶץ, שֶׁנֶּאֱמָר \"וְכָל-הַשֶּׁרֶץ, הַשֹּׁרֵץ עַל-הָאָרֶץ--שֶׁקֶץ הוּא, לֹא יֵאָכֵל\" (ויקרא יא,מא).",
+  "en": "Not to eat of creeping things that creep upon the earth.",
+  "refs": [
+   "Leviticus 11:41"
+  ],
+  "hinukh": 162
+ },
+ "L177": {
+  "he": "שֶׁלֹּא לֶאֱכֹל רֶמֶשׂ הָאָרֶץ, שֶׁנֶּאֱמָר \"וְלֹא תְטַמְּאוּ אֶת-נַפְשֹׁתֵיכֶם, בְּכָל-הַשֶּׁרֶץ הָרֹמֵשׂ עַל-הָאָרֶץ\" (ויקרא יא,מד).",
+  "en": "Not to eat reptiles.",
+  "refs": [
+   "Leviticus 11:44"
+  ],
+  "hinukh": 165
+ },
+ "L178": {
+  "he": "שֶׁלֹּא לֶאֱכֹל תּוֹלַעַת הַפֵּרוֹת כְּשֶׁתֵּצֵא לָאַוֵּיר, שֶׁנֶּאֱמָר \"לְכָל-הַשֶּׁרֶץ, הַשֹּׁרֵץ עַל-הָאָרֶץ--לֹא תֹאכְלוּם\" (ויקרא יא,מב).",
+  "en": "Not to eat worms.",
+  "refs": [
+   "Leviticus 11:42"
+  ],
+  "hinukh": 163
+ },
+ "L179": {
+  "he": "שֶׁלֹּא לֶאֱכֹל שֶׁרֶץ הַמַּיִם, שֶׁנֶּאֱמָר \"אַל-תְּשַׁקְּצוּ, אֶת-נַפְשֹׁתֵיכֶם, בְּכָל-הַשֶּׁרֶץ, הַשֹּׁרֵץ\" (ויקרא יא,מג).",
+  "en": "Not to eat creeping things of the waters.",
+  "refs": [
+   "Leviticus 11:43"
+  ],
+  "hinukh": 164
+ },
+ "L180": {
+  "he": "שֶׁלֹּא לֶאֱכֹל מֵתָה, שֶׁנֶּאֱמָר \"לֹא תֹאכְלוּ כָל-נְבֵלָה\" (דברים יד,כא).",
+  "en": "Not to eat of a beast that died of itself.",
+  "refs": [
+   "Deuteronomy 14:21"
+  ],
+  "hinukh": 472
+ },
+ "L181": {
+  "he": "שֶׁלֹּא לֶאֱכֹל טְרֵפָה, שֶׁנֶּאֱמָר \"וּבָשָׂר בַּשָּׂדֶה טְרֵפָה לֹא תֹאכֵלוּ\" (שמות כב,ל).",
+  "en": "Not to eat of a beast that was torn, or which is Trephah.",
+  "refs": [
+   "Exodus 22:30"
+  ],
+  "hinukh": 73
+ },
+ "L182": {
+  "he": "שֶׁלֹּא לֶאֱכֹל אֵבֶר מִן הַחַי, שֶׁנֶּאֱמָר \"לֹא-תֹאכַל הַנֶּפֶשׁ, עִם-הַבָּשָׂר\" (דברים יב,כג).",
+  "en": "Not to eat a limb of a living beast.",
+  "refs": [
+   "Deuteronomy 12:23"
+  ],
+  "hinukh": 452
+ },
+ "L183": {
+  "he": "שֶׁלֹּא לֶאֱכֹל גִּיד הַנָּשֶׁה, שֶׁנֶּאֱמָר \"עַל-כֵּן לֹא-יֹאכְלוּ בְנֵי-יִשְׂרָאֵל אֶת-גִּיד הַנָּשֶׁה\" (בראשית לב,לג).",
+  "en": "Not to eat the sinew which shrank.",
+  "refs": [
+   "Genesis 32:33"
+  ],
+  "hinukh": 3
+ },
+ "L184": {
+  "he": "שֶׁלֹּא לֶאֱכֹל דָּם, שֶׁנֶּאֱמָר \"וְכָל-דָּם, לֹא תֹאכֵלוּ\" (ויקרא ג,יז; ויקרא ז,כו).",
+  "en": "Not to eat blood.",
+  "refs": [
+   "Leviticus 3:17",
+   "Leviticus 7:26"
+  ],
+  "hinukh": 148
+ },
+ "L185": {
+  "he": "שֶׁלֹּא לֶאֱכֹל חֵלֶב, שֶׁנֶּאֱמָר \"כָּל-חֵלֶב שׁוֹר וְכֶשֶׂב, וָעֵז--לֹא תֹאכֵלוּ\" (ויקרא ז,כג).",
+  "en": "Not to eat tallow fat.",
+  "refs": [
+   "Leviticus 7:23"
+  ],
+  "hinukh": 147
+ },
+ "L186": {
+  "he": "שֶׁלֹּא לְבַשַּׁל בָּשָׂר בְּחָלָב, שֶׁנֶּאֱמָר \"לֹא-תְבַשֵּׁל גְּדִי, בַּחֲלֵב אִמּוֹ\" (שמות כג,יט; שמות לד,כו; דברים יד,כא).",
+  "en": "Not to boil flesh and milk together.",
+  "refs": [
+   "Exodus 23:19",
+   "Exodus 34:26",
+   "Deuteronomy 14:21"
+  ],
+  "hinukh": 92
+ },
+ "L187": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בָּשָׂר בְּחָלָב, שֶׁנֶּאֱמָר \"לֹא-תְבַשֵּׁל גְּדִי, בַּחֲלֵב אִמּוֹ\" פַּעַם שְׁנִיָּה (שמות לד,כו); כָּךְ לָמְדוּ מִפִּי הַשְּׁמוּעָה, שֶׁאֶחָד לְאִסּוּר בִּשּׁוּל וְאֶחָד לְאִסּוּר אֲכִילָה.",
+  "en": "Not to eat flesh and milk together.",
+  "refs": [
+   "Exodus 34:26"
+  ],
+  "hinukh": 113
+ },
+ "L188": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בָּשָׂר שׁוֹר הַנִּסְקָל, שֶׁנֶּאֱמָר \"וְלֹא יֵאָכֵל אֶת-בְּשָׂרוֹ\" (שמות כא,כח).",
+  "en": "Not to eat flesh of an ox that was condemned to be stoned.",
+  "refs": [
+   "Exodus 21:28"
+  ],
+  "hinukh": 52
+ },
+ "L189": {
+  "he": "שֶׁלֹּא לֶאֱכֹל פַּת תְּבוּאָה חֲדָשָׁה קֹדֶם הַפֶּסַח, שֶׁנֶּאֱמָר \"וְלֶחֶם . . . לֹא תֹאכְלוּ\" (ויקרא כג,יד).",
+  "en": "Not to eat bread from the new grain before the 'Omer is brought on Pesaḥ.",
+  "refs": [
+   "Leviticus 23:14"
+  ],
+  "hinukh": 303
+ },
+ "L190": {
+  "he": "שֶׁלֹּא לֶאֱכֹל קָלִי מִן הֶחָדָשׁ, שֶׁנֶּאֱמָר \"וְקָלִי . . . לֹא תֹאכְלוּ\" (ויקרא כג,יד).",
+  "en": "Not to eat roasted new grain before the 'Omer.",
+  "refs": [
+   "Leviticus 23:14"
+  ],
+  "hinukh": 304
+ },
+ "L191": {
+  "he": "שֶׁלֹּא לֶאֱכֹל כַּרְמֶל מִתְּבוּאָה חֲדָשָׁה, שֶׁנֶּאֱמָר \"וְכַרְמֶל לֹא תֹאכְלוּ\" (ויקרא כג,יד).",
+  "en": "Not to eat fresh ears of new grain before the 'Omer.",
+  "refs": [
+   "Leviticus 23:14"
+  ],
+  "hinukh": 305
+ },
+ "L192": {
+  "he": "שֶׁלֹּא לֶאֱכֹל עָרְלָה, שֶׁנֶּאֱמָר \"שָׁלֹשׁ שָׁנִים, יִהְיֶה לָכֶם עֲרֵלִים--לֹא יֵאָכֵל\" (ויקרא יט,כג).",
+  "en": "Not to eat the fruit of a young tree until fully three years have elapsed from the day of planting it.",
+  "refs": [
+   "Leviticus 19:23"
+  ],
+  "hinukh": 246
+ },
+ "L193": {
+  "he": "שֶׁלֹּא לֶאֱכֹל כִּלְאֵי הַכֶּרֶם, שֶׁנֶּאֱמָר \"פֶּן-תִּקְדַּשׁ, הַמְלֵאָה הַזֶּרַע אֲשֶׁר תִּזְרָע, וּתְבוּאַת, הַכָּרֶם\" (דברים כב,ט); זֶה הוּא אִסּוּר אֲכִילָה.",
+  "en": "Not to eat of mixed seeds of the vineyard.",
+  "refs": [
+   "Deuteronomy 22:9"
+  ],
+  "hinukh": 549
+ },
+ "L194": {
+  "he": "שֶׁלֹּא לִשְׁתּוֹת יֵין נֶסֶךְ, שֶׁנֶּאֱמָר \"אֲשֶׁר חֵלֶב זְבָחֵימוֹ יֹאכֵלוּ, יִשְׁתּוּ יֵין נְסִיכָם\" (דברים לב,לח).",
+  "en": "Not to drink wine poured for an idol.",
+  "refs": [
+   "Deuteronomy 32:38"
+  ],
+  "hinukh": 111
+ },
+ "L195": {
+  "he": "שֶׁלֹּא לֶאֱכֹל וְלִשְׁתּוֹת דֶּרֶךְ זוֹלֵל וְסוֹבֵא, שֶׁנֶּאֱמָר \"בְּנֵנוּ זֶה . . . זוֹלֵל, וְסֹבֵא\" (דברים כא,כ).",
+  "en": "Not to be a glutton or drunkard.",
+  "refs": [
+   "Deuteronomy 21:20"
+  ],
+  "hinukh": 248
+ },
+ "L196": {
+  "he": "שֶׁלֹּא לֶאֱכֹל בְּיוֹם הַצּוֹם, שֶׁנֶּאֱמָר \"כִּי כָל-הַנֶּפֶשׁ אֲשֶׁר לֹא-תְעֻנֶּה\" (ויקרא כג,כט).",
+  "en": "Not to eat on Yom HaKippurim.",
+  "refs": [
+   "Leviticus 23:29"
+  ],
+  "hinukh": 316
+ },
+ "L197": {
+  "he": "שֶׁלֹּא לֶאֱכֹל חָמֵץ בַּפֶּסַח, שֶׁנֶּאֱמָר \"לֹא יֵאָכֵל, חָמֵץ\" (שמות יג,ג).",
+  "en": "Not to eat ḥameṣ on Pesaḥ.",
+  "refs": [
+   "Exodus 13:3"
+  ],
+  "hinukh": 19
+ },
+ "L198": {
+  "he": "שֶׁלֹּא לֶאֱכֹל תַּעֲרֹבֶת חָמֵץ, שֶׁנֶּאֱמָר \"כָּל-מַחְמֶצֶת, לֹא תֹאכֵלוּ\" (שמות יב,כ).",
+  "en": "Not to eat food mixed with ḥameṣ.",
+  "refs": [
+   "Exodus 12:20"
+  ],
+  "hinukh": 12
+ },
+ "L199": {
+  "he": "שֶׁלֹּא לֶאֱכֹל חָמֵץ אַחַר חֲצוֹת יוֹם אַרְבָּעָה עָשָׂר, שֶׁנֶּאֱמָר \"לֹא-תֹאכַל עָלָיו חָמֵץ\" (דברים טז,ג).",
+  "en": "Not to eat ḥameṣ after midday on the fourteenth of Nisan.",
+  "refs": [
+   "Deuteronomy 16:3"
+  ],
+  "hinukh": 485
+ },
+ "L200": {
+  "he": "שֶׁלֹּא יֵרָאֶה חָמֵץ, שֶׁנֶּאֱמָר \"לֹא-יֵרָאֶה לְךָ חָמֵץ\" (שמות יג,ז).",
+  "en": "That ḥameṣ not be seen in one's possession on Pesaḥ.",
+  "refs": [
+   "Exodus 13:7"
+  ],
+  "hinukh": 20
+ },
+ "L201": {
+  "he": "שֶׁלֹּא יִמָּצֵא חָמֵץ, שֶׁנֶּאֱמָר \"שְׂאֹר, לֹא יִמָּצֵא בְּבָתֵּיכֶם\" (שמות יב,יט).",
+  "en": "That ḥameṣ not be found in one's possession on Pesaḥ.",
+  "refs": [
+   "Exodus 12:19"
+  ],
+  "hinukh": 11
+ },
+ "L202": {
+  "he": "שֶׁלֹּא יִשְׁתֶּה הַנָּזִיר יַיִן, וְלֹא דָּבָר שֶׁנִּתְעָרַב בּוֹ יַיִן וְטַעְמוֹ כְּטַעַם יַיִן, שֶׁנֶּאֱמָר \"וְכָל-מִשְׁרַת עֲנָבִים\" (במדבר ו,ג); וְאַפִלּוּ הִחְמִיץ הַיַּיִן אוֹ דָּבָר שֶׁנִּתְעָרַב בּוֹ הַיַּיִן, הֲרֵי זֶה אָסוּר עָלָיו, שֶׁנֶּאֱמָר \"חֹמֶץ יַיִן וְחֹמֶץ שֵׁכָר לֹא יִשְׁתֶּה\" (שם).",
+  "en": "That the nazir not drink wine or anything mixed with wine that tastes of it.",
+  "refs": [
+   "Numbers 6:3"
+  ],
+  "hinukh": 368
+ },
+ "L203": {
+  "he": "שֶׁלֹּא יֹאכַל עֲנָבִים לַחִים, שֶׁנֶּאֱמָר \"וַעֲנָבִים לַחִים . . . לֹא יֹאכֵל\" (במדבר ו,ג).",
+  "en": "That the nazir not eat fresh grapes.",
+  "refs": [
+   "Numbers 6:3"
+  ],
+  "hinukh": 369
+ },
+ "L204": {
+  "he": "שֶׁלֹּא יֹאכַל עֲנָבִים יְבֵשִׁים, שֶׁנֶּאֱמָר \"וִיבֵשִׁים לֹא יֹאכֵל\" (במדבר ו,ג).",
+  "en": "That the nazir not eat raisins.",
+  "refs": [
+   "Numbers 6:3"
+  ],
+  "hinukh": 370
+ },
+ "L205": {
+  "he": "שֶׁלֹּא יֹאכַל חַרְצַנִּים, שֶׁנֶּאֱמָר \"מֵחַרְצַנִּים . . . לֹא יֹאכֵל\" (במדבר ו,ד).",
+  "en": "That the nazir not eat grape seeds.",
+  "refs": [
+   "Numbers 6:4"
+  ],
+  "hinukh": 371
+ },
+ "L206": {
+  "he": "שֶׁלֹּא יֹאכַל זוֹגִים, שֶׁנֶּאֱמָר \"וְעַד-זָג--לֹא יֹאכֵל\" (במדבר ו,ד).",
+  "en": "That the nazir not eat grape skins.",
+  "refs": [
+   "Numbers 6:4"
+  ],
+  "hinukh": 372
+ },
+ "L207": {
+  "he": "שֶׁלֹּא יִטַּמֵּא הַנָּזִיר לְמֵת, שֶׁנֶּאֱמָר \"לְאָבִיו וּלְאִמּוֹ . . . לֹא-יִטַּמָּא לָהֶם, בְּמֹתָם\" (במדבר ו,ז).",
+  "en": "That the nazir not become ṭameʾ for the dead.",
+  "refs": [
+   "Numbers 6:7"
+  ],
+  "hinukh": 376
+ },
+ "L208": {
+  "he": "שֶׁלֹּא יִכָּנֵס בְּאֹהֶל הַמֵּת, שֶׁנֶּאֱמָר \"עַל-נֶפֶשׁ מֵת, לֹא יָבֹא\" (במדבר ו,ו).",
+  "en": "That the nazir not enter a tent where there is a dead body.",
+  "refs": [
+   "Numbers 6:6"
+  ],
+  "hinukh": 375
+ },
+ "L209": {
+  "he": "שֶׁלֹּא יְגַלַּח הַנָּזִיר, שֶׁנֶּאֱמָר \"תַּעַר לֹא-יַעֲבֹר עַל-רֹאשׁוֹ\" (במדבר ו,ה).",
+  "en": "That the nazir not shave.",
+  "refs": [
+   "Numbers 6:5"
+  ],
+  "hinukh": 373
+ },
+ "L210": {
+  "he": "שֶׁלֹּא לִקְצֹר כָּל הַשָּׂדֶה, שֶׁנֶּאֱמָר \"לֹא-תְכַלֶּה פְּאַת שָׂדְךָ בְּקֻצְרֶךָ\" (ויקרא כג,כב).",
+  "en": "Not to reap the whole field.",
+  "refs": [
+   "Leviticus 23:22"
+  ],
+  "hinukh": 217
+ },
+ "L211": {
+  "he": "שֶׁלֹּא לִלְקֹט הַשִּׁבֳּלִים הַנּוֹפְלוֹת בְּשָׁעַת קְצִירָה, שֶׁנֶּאֱמָר \"וְלֶקֶט קְצִירְךָ, לֹא תְלַקֵּט\" (ויקרא יט,ט; ויקרא כג,כב).",
+  "en": "Not to gather the fallen ears of grain in harvest.",
+  "refs": [
+   "Leviticus 19:9",
+   "Leviticus 23:22"
+  ],
+  "hinukh": 219
+ },
+ "L212": {
+  "he": "שֶׁלֹּא לִבְצֹר עוֹלְלוֹת הַכֶּרֶם, שֶׁנֶּאֱמָר \"וְכַרְמְךָ לֹא תְעוֹלֵל\" (ויקרא יט,י).",
+  "en": "Not to cut off all the clusters of the vineyard.",
+  "refs": [
+   "Leviticus 19:10"
+  ],
+  "hinukh": 221
+ },
+ "L213": {
+  "he": "שֶׁלֹּא לִלְקֹט פֶּרֶט הַכֶּרֶם, שֶׁנֶּאֱמָר \"וּפֶרֶט כַּרְמְךָ לֹא תְלַקֵּט\" (ויקרא יט,י).",
+  "en": "Not to gather every grape of the vineyard.",
+  "refs": [
+   "Leviticus 19:10"
+  ],
+  "hinukh": 223
+ },
+ "L214": {
+  "he": "שֶׁלֹּא לִקַּח עֹמֶר הַשִּׁכְחָה, שֶׁנֶּאֱמָר \"לֹא תָשׁוּב לְקַחְתּוֹ\" (דברים כד,יט); וְכֵן לְכָל הָאִילָנוֹת יֵשׁ שִׁכְחָה, שֶׁנֶּאֱמָר \"לֹא תְפַאֵר אַחֲרֶיךָ\" (דברים כד,כ).",
+  "en": "Not to return to take a forgotten handful.",
+  "refs": [
+   "Deuteronomy 24:19",
+   "Deuteronomy 24:20"
+  ],
+  "hinukh": 593
+ },
+ "L215": {
+  "he": "שֶׁלֹּא לִזְרֹעַ כִּלְאֵי זְרָעִים, שֶׁנֶּאֱמָר \"שָׂדְךָ לֹא-תִזְרַע כִּלְאָיִם\" (ויקרא יט,יט).",
+  "en": "Not to sow different kinds of seed together in one field.",
+  "refs": [
+   "Leviticus 19:19"
+  ],
+  "hinukh": 245
+ },
+ "L216": {
+  "he": "שֶׁלֹּא לִזְרֹעַ תְּבוּאָה אוֹ יָרָק בַּכֶּרֶם, שֶׁנֶּאֱמָר \"לֹא-תִזְרַע כַּרְמְךָ, כִּלְאָיִם\" (דברים כב,ט).",
+  "en": "Not to sow grain or herbs in a vineyard.",
+  "refs": [
+   "Deuteronomy 22:9"
+  ],
+  "hinukh": 548
+ },
+ "L217": {
+  "he": "שֶׁלֹּא לְהַרְבִּיעַ בְּהֵמָה מִין עִם שְׁאֵינוּ מִינוֹ, שֶׁנֶּאֱמָר \"בְּהֶמְתְּךָ לֹא-תַרְבִּיעַ כִּלְאַיִם\" (ויקרא יט,יט).",
+  "en": "Not to gender cattle with those of diverse species.",
+  "refs": [
+   "Leviticus 19:19"
+  ],
+  "hinukh": 244
+ },
+ "L218": {
+  "he": "שֶׁלֹּא יַעֲשֶׂה מְלָאכָה בִּשְׁנֵי מִינֵי בְּהֵמָה כְּאֶחָד, שֶׁנֶּאֱמָר \"לֹא-תַחֲרֹשׁ בְּשׁוֹר-וּבַחֲמֹר, יַחְדָּו\" (דברים כב,י).",
+  "en": "Not to use for work two different kinds of cattle together.",
+  "refs": [
+   "Deuteronomy 22:10"
+  ],
+  "hinukh": 550
+ },
+ "L219": {
+  "he": "שֶׁלֹּא לַחֲסֹם בְּהֵמָה בְּשָׁעַת מְלָאכָה בְּדָבָר שֶׁאוֹכֶלֶת מִמֶּנּוּ וְנִהְנֵית, שֶׁנֶּאֱמָר \"לֹא-תַחְסֹם שׁוֹר, בְּדִישׁוֹ\" (דברים כה,ד).",
+  "en": "Not to prevent an animal working in the field from eating.",
+  "refs": [
+   "Deuteronomy 25:4"
+  ],
+  "hinukh": 596
+ },
+ "L220": {
+  "he": "שֶׁלֹּא לַעֲבֹד אֲדָמָה בַּשְּׁבִיעִית, שֶׁנֶּאֱמָר \"שָׂדְךָ לֹא תִזְרָע\" (ויקרא כה,ד).",
+  "en": "Not to work the land in the Shĕmiṭṭa year.",
+  "refs": [
+   "Leviticus 25:4"
+  ],
+  "hinukh": 326
+ },
+ "L221": {
+  "he": "שֶׁלֹּא לַעֲבֹד אִילָן בַּשְּׁבִיעִית, שֶׁנֶּאֱמָר \"וְכַרְמְךָ לֹא תִזְמֹר\" (ויקרא כה,ד).",
+  "en": "Not to tend trees in the Shĕmiṭṭa year.",
+  "refs": [
+   "Leviticus 25:4"
+  ],
+  "hinukh": 327
+ },
+ "L222": {
+  "he": "שֶׁלֹּא לִקְצֹר סְפִיחֵי שְׁבִיעִית כְּדֶרֶךְ שֶׁקּוֹצְרִין בִּשְׁאָר הַשָּׁנִים, שֶׁנֶּאֱמָר \"אֵת סְפִיחַ קְצִירְךָ לֹא תִקְצוֹר\" (ויקרא כה,ה).",
+  "en": "Not to harvest what grows on its own in the Shĕmiṭṭa year as in other years.",
+  "refs": [
+   "Leviticus 25:5"
+  ],
+  "hinukh": 328
+ },
+ "L223": {
+  "he": "שֶׁלֹּא לֶאֱסֹף פֵּרוֹת הָאִילָן בַּשְּׁבִיעִית כְּדֶרֶךְ שֶׁאוֹסְפִין בְּכָל שָׁנָה וְשָׁנָה, שֶׁנֶּאֱמָר \"וְאֶת-עִנְּבֵי נְזִירֶךָ לֹא תִבְצֹר\" (ויקרא כה,ה).",
+  "en": "Not to gather fruit in the Shĕmiṭṭa year as in other years.",
+  "refs": [
+   "Leviticus 25:5"
+  ],
+  "hinukh": 329
+ },
+ "L224": {
+  "he": "שֶׁלֹּא לַעֲבֹד בִּשְׁנַת יוֹבֵל בֵּין אֲדָמָה בֵּין אִילָן, שֶׁנֶּאֱמָר בָּהּ \"לֹא תִזְרָעוּ\" (ויקרא כה,יא).",
+  "en": "Not to work the land or tend trees in the Yovel year.",
+  "refs": [
+   "Leviticus 25:11"
+  ],
+  "hinukh": 333
+ },
+ "L225": {
+  "he": "שֶׁלֹּא לִקְצֹר סְפִיחֵי יוֹבֵל כִּשְׁאָר הַשָּׁנִים, שֶׁנֶּאֱמָר בּוֹ \"לֹא תִקְצְרוּ אֶת-סְפִיחֶיהָ\" (ויקרא כה,יא).",
+  "en": "Not to harvest what grows on its own in the Yovel year as in other years.",
+  "refs": [
+   "Leviticus 25:11"
+  ],
+  "hinukh": 334
+ },
+ "L226": {
+  "he": "שֶׁלֹּא לֶאֱסֹף פֵּרוֹת יוֹבֵל כַּאֲסִיפַת שְׁאָר הַשָּׁנִים, שֶׁנֶּאֱמָר בּוֹ \"וְלֹא תִבְצְרוּ אֶת-נְזִרֶיהָ\" (ויקרא כה,יא).",
+  "en": "Not to gather fruit in the Yovel year as in other years.",
+  "refs": [
+   "Leviticus 25:11"
+  ],
+  "hinukh": 335
+ },
+ "L227": {
+  "he": "שֶׁלֹּא לִמְכֹּר שָׂדֶה בְּאֶרֶץ יִשְׂרָאֵל לִצְמִיתוּת, שֶׁנֶּאֱמָר \"וְהָאָרֶץ, לֹא תִמָּכֵר לִצְמִתֻת\" (ויקרא כה,כג).",
+  "en": "Not to sell a field in Eretz Yisrael in perpetuity.",
+  "refs": [
+   "Leviticus 25:23"
+  ],
+  "hinukh": 339
+ },
+ "L228": {
+  "he": "שֶׁלֹּא לְשַׁנּוֹת מִגְרְשֵׁי הַלְּוִיִּים וּשְׂדוֹתֵיהֶם, שֶׁנֶּאֱמָר \"וּשְׂדֵה מִגְרַשׁ עָרֵיהֶם, לֹא יִמָּכֵר\" (ויקרא כה,לד); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁזּוֹ אַזְהָרָה שֶׁלֹּא יִשְׁתַּנֶּה.",
+  "en": "Not to change the open land and fields of the Lĕwiyyim.",
+  "refs": [
+   "Leviticus 25:34"
+  ],
+  "hinukh": 342
+ },
+ "L229": {
+  "he": "שֶׁלֹּא לַעֲזֹב הַלְּוִיִּים, שֶׁנֶּאֱמָר \"הִשָּׁמֶר לְךָ, פֶּן-תַּעֲזֹב אֶת-הַלֵּוִי\" (דברים יב,יט), אֵלָא נוֹתְנִין לָהֶם מַתְּנוֹתֵיהֶם וּמְשַׂמְּחִין אוֹתָן בָּהֶן בְּכָל רֶגֶל וְרֶגֶל.",
+  "en": "Not to abandon the Lĕwiyyim.",
+  "refs": [
+   "Deuteronomy 12:19"
+  ],
+  "hinukh": 450
+ },
+ "L230": {
+  "he": "שֶׁלֹּא יִתְבַּע הַלְוָאָה שֶׁעָבְרָה עָלֶיהָ שְׁבִיעִית, שֶׁנֶּאֱמָר \"לֹא-יִגֹּשׂ אֶת-רֵעֵהוּ וְאֶת-אָחִיו\" (דברים טו,ב).",
+  "en": "Not to demand repayment of a loan after the Shĕmiṭṭa year has passed.",
+  "refs": [
+   "Deuteronomy 15:2"
+  ],
+  "hinukh": 475
+ },
+ "L231": {
+  "he": "שֶׁלֹּא יִמָּנַע מִלְּהַלְווֹת לֶעָנִי מִפְּנֵי הַשְּׁמִטָּה, שֶׁנֶּאֱמָר \"הִשָּׁמֶר לְךָ פֶּן-יִהְיֶה דָבָר . . .\" (דברים טו,ט). זֶה הַכְּלָל--כָּל מָקוֹם שֶׁנֶּאֱמָר הִשָּׁמֶר אוֹ פֶּן אוֹ אַל, אֵינוּ אֵלָא מִצְוַת לֹא תַעֲשֶׂה.",
+  "en": "Not to refuse to lend to the poor because of the Shĕmiṭṭa year.",
+  "refs": [
+   "Deuteronomy 15:9"
+  ],
+  "hinukh": 480
+ },
+ "L232": {
+  "he": "שֶׁלֹּא לְהִמָּנַע מִלְּהַחֲיוֹת לֶעָנִי וּמִלִּתֵּן לוֹ מַה שְׁהוּא צָרִיךְ, שֶׁנֶּאֱמָר \"לֹא תְאַמֵּץ אֶת-לְבָבְךָ . . .\" (דברים טו,ז); נִמְצָא הַנּוֹתֵן צְדָקָה עוֹשֶׂה מִצְוַת עֲשֵׂה, וְהַמַּעֲלִים עֵינָיו מִן הַצְּדָקָה יָתֵר עַל שֶׁבִּטַּל עֲשֵׂה עָבַר עַל לֹא תַעֲשֶׂה.",
+  "en": "Not to refuse to lend to the poor or give him the things which he requires for his maintenance.",
+  "refs": [
+   "Deuteronomy 15:7"
+  ],
+  "hinukh": 478
+ },
+ "L233": {
+  "he": "שֶׁלֹּא לְשַׁלַּח עֶבֶד עִבְרִי רֵיקָם כְּשֶׁיֵּצֵא חָפְשִׁי, שֶׁנֶּאֱמָר \"לֹא תְשַׁלְּחֶנּוּ, רֵיקָם\" (דברים טו,יג).",
+  "en": "Not to send a Hebrew servant away empty-handed when he goes free.",
+  "refs": [
+   "Deuteronomy 15:13"
+  ],
+  "hinukh": 481
+ },
+ "L234": {
+  "he": "שֶׁלֹּא יִתְבַּע הֶעָנִי בְּחוֹבוֹ כְּשֶׁיֵּדַע שְׁהוּא עָנִי, וְלֹא יֵצַר לוֹ, שֶׁנֶּאֱמָר \"לֹא-תִהְיֶה לוֹ, כְּנֹשֶׁה\" (שמות כב,כד).",
+  "en": "Not to exact the return of a loan from a poor man when it is known that he is poor.",
+  "refs": [
+   "Exodus 22:24"
+  ],
+  "hinukh": 67
+ },
+ "L235": {
+  "he": "שֶׁלֹּא לְהַלְווֹת בְּרִבִּית לְיִשְׂרָאֵל, שֶׁנֶּאֱמָר \"אֶת-כַּסְפְּךָ--לֹא-תִתֵּן לוֹ, בְּנֶשֶׁךְ; וּבְמַרְבִּית\" (ויקרא כה,לז).",
+  "en": "Not to lend at interest to a fellow Jew.",
+  "refs": [
+   "Leviticus 25:37"
+  ],
+  "hinukh": 343
+ },
+ "L236": {
+  "he": "שֶׁלֹּא לִלְווֹת בְּרִבִּית, שֶׁנֶּאֱמָר \"לֹא-תַשִּׁיךְ לְאָחִיךָ\" (דברים כג,כ); כָּךְ לָמְדוּ מִפִּי הַשְּׁמוּעָה, שֶׁזּוֹ אַזְהָרָה לַלּוֹוֶה שֶׁלֹּא יִנָּשֵׁךְ לַמַּלְוֶה.",
+  "en": "Not to borrow at interest.",
+  "refs": [
+   "Deuteronomy 23:20"
+  ],
+  "hinukh": 572
+ },
+ "L237": {
+  "he": "שֶׁלֹּא לְהָשִׁית יָד בֵּין לוֹוֶה וּמַלְוֶה בְּרִבִּית, וְלֹא לִהְיוֹת עַרָּב, וְלֹא עֵד, וְלֹא לִכְתֹּב שְׁטָר בֵּינֵיהֶם, שֶׁנֶּאֱמָר \"לֹא-תְשִׂימוּן עָלָיו, נֶשֶׁךְ\" (שמות כב,כד).",
+  "en": "Not to participate in, or become an agent, surety, witness, or write an instrument for a loan on interest.",
+  "refs": [
+   "Exodus 22:24"
+  ],
+  "hinukh": 68
+ },
+ "L238": {
+  "he": "שֶׁלֹּא לְאַחַר פְּעֻלַּת שָׂכִיר, שֶׁנֶּאֱמָר \"לֹא-תָלִין פְּעֻלַּת שָׂכִיר\" (ויקרא יט,יג).",
+  "en": "Not to delay the payment of wages to a workingman.",
+  "refs": [
+   "Leviticus 19:13"
+  ],
+  "hinukh": 230
+ },
+ "L239": {
+  "he": "שֶׁלֹּא יְמַשְׁכַּן בַּעַל חוֹב בִּזְרוֹעַ, שֶׁנֶּאֱמָר \"לֹא-תָבֹא אֶל-בֵּיתוֹ, לַעֲבֹט עֲבֹטוֹ\" (דברים כד,י).",
+  "en": "Not to exact a pledge from a debtor by force.",
+  "refs": [
+   "Deuteronomy 24:10"
+  ],
+  "hinukh": 585
+ },
+ "L240": {
+  "he": "שֶׁלֹּא לִמְנֹעַ הָעֲבוֹט מִבְּעָלָיו הֶעָנִי בְּעֵת שְׁהוּא צָרִיךְ לוֹ, שֶׁנֶּאֱמָר \"לֹא תִשְׁכַּב, בַּעֲבֹטוֹ\" (דברים כד,יב); כְּלוֹמַר, לֹא תִשְׁכַּב וַעֲבוֹטוֹ עִמָּךְ, אֵלָא תְּשִׁיבֶנּוּ לוֹ בַּלַּיְלָה, הוֹאִיל וְהוּא צָרִיךְ לוֹ בַּלַּיְלָה.",
+  "en": "Not to retain a pledge from a poor debtor when he requires it.",
+  "refs": [
+   "Deuteronomy 24:12"
+  ],
+  "hinukh": 586
+ },
+ "L241": {
+  "he": "שֶׁלֹּא לְמַשְׁכַּן הָאַלְמָנָה, שֶׁנֶּאֱמָר \"וְלֹא תַחֲבֹל, בֶּגֶד אַלְמָנָה\" (דברים כד,יז).",
+  "en": "Not to receive a pledge from a widow.",
+  "refs": [
+   "Deuteronomy 24:17"
+  ],
+  "hinukh": 591
+ },
+ "L242": {
+  "he": "שֶׁלֹּא לַחְבֹּל כֵּלִים שֶׁעוֹשִׂין בָּהֶן אֹכֶל נֶפֶשׁ, שֶׁנֶּאֱמָר \"לֹא-יַחֲבֹל רֵחַיִם, וָרָכֶב\" (דברים כד,ו).",
+  "en": "Not to receive tools wherewith one makes his living as a pledge.",
+  "refs": [
+   "Deuteronomy 24:6"
+  ],
+  "hinukh": 583
+ },
+ "L243": {
+  "he": "שֶׁלֹּא לִגְנֹב נֶפֶשׁ מִיִּשְׂרָאֵל, שֶׁנֶּאֱמָר \"לֹא תִגְנֹב\" (שמות כ,יב; דברים ה,טז); זֶה גּוֹנֵב נֶפֶשׁ.",
+  "en": "Not to kidnap a person in Israel.",
+  "refs": [
+   "Exodus 20:12",
+   "Deuteronomy 5:16"
+  ],
+  "hinukh": 36
+ },
+ "L244": {
+  "he": "שֶׁלֹּא לִגְנֹב מָמוֹן, שֶׁנֶּאֱמָר \"לֹא, תִּגְנֹבוּ\" (ויקרא יט,יא); זוֹ הִיא גְּנֵבַת מָמוֹן.",
+  "en": "Not to steal any property.",
+  "refs": [
+   "Leviticus 19:11"
+  ],
+  "hinukh": 224
+ },
+ "L245": {
+  "he": "שֶׁלֹּא לִגְזֹל, שֶׁנֶּאֱמָר \"לֹא תִגְזֹל\" (ויקרא יט,יג).",
+  "en": "Not to rob by violence.",
+  "refs": [
+   "Leviticus 19:13"
+  ],
+  "hinukh": 229
+ },
+ "L246": {
+  "he": "שֶׁלֹּא לְהַסִּיג גְּבוּלוֹת, שֶׁנֶּאֱמָר \"לֹא תַסִּיג גְּבוּל רֵעֲךָ\" (דברים יט,יד).",
+  "en": "Not to remove a neighbor's landmark.",
+  "refs": [
+   "Deuteronomy 19:14"
+  ],
+  "hinukh": 522
+ },
+ "L247": {
+  "he": "שֶׁלֹּא לַעֲשֹׁק, שֶׁנֶּאֱמָר \"לֹא-תַעֲשֹׁק אֶת-רֵעֲךָ\" (ויקרא יט,יג).",
+  "en": "Not to defraud.",
+  "refs": [
+   "Leviticus 19:13"
+  ],
+  "hinukh": 228
+ },
+ "L248": {
+  "he": "שֶׁלֹּא לְכַחַשׁ בִּמְמוֹן חֲבֵרוֹ, שֶׁנֶּאֱמָר \"לֹא-תְכַחֲשׁוּ\" (ויקרא יט,יא).",
+  "en": "Not to defraud a neighbor of his property.",
+  "refs": [
+   "Leviticus 19:11"
+  ],
+  "hinukh": 225
+ },
+ "L249": {
+  "he": "שֶׁלֹּא לִשָּׁבַע עַל כְּפִירַת מְמוֹן חֲבֵרוֹ, שֶׁנֶּאֱמָר \"לֹא-תְשַׁקְּרוּ\" (ויקרא יט,יא); כְּלוֹמַר, לֹא תִשָּׁבַע עַל שֶׁקֶר בְּמָמוֹן שֶׁיֵּשׁ לַחֲבֵרָךְ בְּיָדָךְ.",
+  "en": "Not to swear falsely with regard to a neighbor's property.",
+  "refs": [
+   "Leviticus 19:11"
+  ],
+  "hinukh": 226
+ },
+ "L250": {
+  "he": "שֶׁלֹּא יוֹנֶה בְּמֶקָּח וּמִמְכָּר, שֶׁנֶּאֱמָר \"אַל-תּוֹנוּ, אִישׁ אֶת-אָחִיו\" (ויקרא כה,יד).",
+  "en": "Not to misrepresent in bargaining.",
+  "refs": [
+   "Leviticus 25:14"
+  ],
+  "hinukh": 337
+ },
+ "L251": {
+  "he": "שֶׁלֹּא יוֹנֶה בִּדְבָרִים, שֶׁנֶּאֱמָר \"וְלֹא תוֹנוּ אִישׁ אֶת-עֲמִיתוֹ, וְיָרֵאתָ מֵאֱלֹהֶיךָ\" (ויקרא כה,יז); זוֹ אוֹנָאַת דְּבָרִים.",
+  "en": "Not to practice deceit by words.",
+  "refs": [
+   "Leviticus 25:17"
+  ],
+  "hinukh": 338
+ },
+ "L252": {
+  "he": "שֶׁלֹּא לְהוֹנוֹת אֶת הַגֵּר בִּדְבָרִים, שֶׁנֶּאֱמָר \"וְגֵר לֹא-תוֹנֶה\" (שמות כב,כ).",
+  "en": "Not to practice deceit upon a foreigner.",
+  "refs": [
+   "Exodus 22:20"
+  ],
+  "hinukh": 63
+ },
+ "L253": {
+  "he": "שֶׁלֹּא לְהוֹנוֹת אֶת הַגֵּר בְּמֶקָּח וּמִמְכָּר, שֶׁנֶּאֱמָר \"וְלֹא תִלְחָצֶנּוּ\" (שמות כב,כ).",
+  "en": "Not to deceive a foreigner in bargaining.",
+  "refs": [
+   "Exodus 22:20"
+  ],
+  "hinukh": 64
+ },
+ "L254": {
+  "he": "שֶׁלֹּא לְהַחְזִיר עֶבֶד שֶׁבָּרַח לְאֶרֶץ יִשְׂרָאֵל לַאֲדוֹנָיו שֶׁבְּחוּצָה לָאָרֶץ, שֶׁנֶּאֱמָר \"לֹא-תַסְגִּיר עֶבֶד, אֶל-אֲדֹנָיו\" (דברים כג,טז).",
+  "en": "Not to deliver a fugitive slave to his master.",
+  "refs": [
+   "Deuteronomy 23:16"
+  ],
+  "hinukh": 568
+ },
+ "L255": {
+  "he": "שֶׁלֹּא לְהוֹנוֹת עֶבֶד זֶה, שֶׁנֶּאֱמָר \"עִמְּךָ יֵשֵׁב בְּקִרְבְּךָ . . . בַּטּוֹב לוֹ; לֹא, תּוֹנֶנּוּ\" (דברים כג,יז).",
+  "en": "Not to vex a fugitive slave by deceiving him.",
+  "refs": [
+   "Deuteronomy 23:17"
+  ],
+  "hinukh": 569
+ },
+ "L256": {
+  "he": "שֶׁלֹּא לְעַנּוֹת יָתוֹם וְאַלְמָנָה, שֶׁנֶּאֱמָר \"כָּל-אַלְמָנָה וְיָתוֹם, לֹא תְעַנּוּן\" (שמות כב,כא).",
+  "en": "Not to afflict the widow or orphan.",
+  "refs": [
+   "Exodus 22:21"
+  ],
+  "hinukh": 65
+ },
+ "L257": {
+  "he": "שֶׁלֹּא לַעֲבֹד בְּעֶבֶד עִבְרִי עֲבוֹדַת עֶבֶד, שֶׁנֶּאֱמָר \"לֹא-תַעֲבֹד בּוֹ, עֲבֹדַת עָבֶד\" (ויקרא כה,לט).",
+  "en": "Not to make a Hebrew servant do the work of a slave.",
+  "refs": [
+   "Leviticus 25:39"
+  ],
+  "hinukh": 344
+ },
+ "L258": {
+  "he": "שֶׁלֹּא לִמְכֹּר אוֹתוֹ מִמְכֶּרֶת עֲבָדִים, שֶׁנֶּאֱמָר \"לֹא יִמָּכְרוּ, מִמְכֶּרֶת עָבֶד\" (ויקרא כה,מב).",
+  "en": "Not to sell a Hebrew servant as slaves are sold.",
+  "refs": [
+   "Leviticus 25:42"
+  ],
+  "hinukh": 345
+ },
+ "L259": {
+  "he": "שֶׁלֹּא לַעֲבֹד בְּעֶבֶד עִבְרִי בְּפֶרֶךְ, שֶׁנֶּאֱמָר \"לֹא-תִרְדֶּה בוֹ, בְּפָרֶךְ\" (ויקרא כה,מג; ויקרא כה,מו).",
+  "en": "Not to work a Hebrew servant harshly.",
+  "refs": [
+   "Leviticus 25:43",
+   "Leviticus 25:46"
+  ],
+  "hinukh": 346
+ },
+ "L260": {
+  "he": "שֶׁלֹּא לְהַנִּיחַ הַגּוֹי לַעֲבֹד בְּעֶבֶד עִבְרִי הַנִּמְכָּר לוֹ בְּפֶרֶךְ, שֶׁנֶּאֱמָר \"לֹא-יִרְדֶּנּוּ בְּפֶרֶךְ, לְעֵינֶיךָ\" (ויקרא כה,נג).",
+  "en": "Not to let a gentile work a Hebrew servant sold to him harshly.",
+  "refs": [
+   "Leviticus 25:53"
+  ],
+  "hinukh": 348
+ },
+ "L261": {
+  "he": "שֶׁלֹּא לִמְכֹּר אָמָה עִבְרִיָּה לְאַחֵר, שֶׁנֶּאֱמָר \"לֹא-יִמְשֹׁל לְמָכְרָהּ, בְּבִגְדוֹ-בָהּ\" (שמות כא,ח).",
+  "en": "Not to sell a Hebrew maidservant to another.",
+  "refs": [
+   "Exodus 21:8"
+  ],
+  "hinukh": 45
+ },
+ "L262": {
+  "he": "שֶׁלֹּא לִמְנֹעַ מֵאָמָה עִבְרִיָּה הַיְּעוּדָה שְׁאֵר כְּסוּת וְעוֹנָה, שֶׁנֶּאֱמָר \"שְׁאֵרָהּ כְּסוּתָהּ וְעֹנָתָהּ, לֹא יִגְרָע\" (שמות כא,י); וְהוּא הַדִּין לִשְׁאָר הַנָּשִׁים.",
+  "en": "Not to withhold food, clothing or conjugal rights from a Hebrew maidservant designated as a wife.",
+  "refs": [
+   "Exodus 21:10"
+  ],
+  "hinukh": 46
+ },
+ "L263": {
+  "he": "שֶׁלֹּא לִמְכֹּר אֵשֶׁת יְפַת תֹּאַר, שֶׁנֶּאֱמָר \"וּמָכֹר לֹא-תִמְכְּרֶנָּה, בַּכָּסֶף\" (דברים כא,יד).",
+  "en": "Not to sell a beautiful captive as a slave.",
+  "refs": [
+   "Deuteronomy 21:14"
+  ],
+  "hinukh": 533
+ },
+ "L264": {
+  "he": "שֶׁלֹּא לִכְבֹּשׁ אֵשֶׁת יְפַת תֹּאַר שִׁפְחָה, שֶׁנֶּאֱמָר \"לֹא-תִתְעַמֵּר בָּהּ\" (דברים כא,יד).",
+  "en": "Not to humble a beautiful woman captive by making her a hand-servant.",
+  "refs": [
+   "Deuteronomy 21:14"
+  ],
+  "hinukh": 534
+ },
+ "L265": {
+  "he": "שֶׁלֹּא לַחְמֹד, שֶׁנֶּאֱמָר \"לֹא-תַחְמֹד אֵשֶׁת רֵעֶךָ\" (שמות כ,יג; דברים ה,יז).",
+  "en": "Not to covet another man's wife.",
+  "refs": [
+   "Exodus 20:13",
+   "Deuteronomy 5:17"
+  ],
+  "hinukh": 38
+ },
+ "L266": {
+  "he": "שֶׁלֹּא לְהִתְאַוּוֹת, שֶׁנֶּאֱמָר \"לֹא תִתְאַוֶּה בֵּית רֵעֶךָ\" (דברים ה,יז).",
+  "en": "Not to covet another man's property.",
+  "refs": [
+   "Deuteronomy 5:17"
+  ],
+  "hinukh": 416
+ },
+ "L267": {
+  "he": "שֶׁלֹּא יֹאכַל הַשָּׂכִיר שֶׁלֹּא בְּשָׁעַת מְלָאכָה מִן הַמְּחֻבָּר שְׁהוּא עוֹשֶׂה בּוֹ, שֶׁנֶּאֱמָר \"וְחֶרְמֵשׁ לֹא תָנִיף\" (דברים כג,כו).",
+  "en": "A hireling shall not cut down standing grain for himself to eat.",
+  "refs": [
+   "Deuteronomy 23:26"
+  ],
+  "hinukh": 578
+ },
+ "L268": {
+  "he": "שֶׁלֹּא יִקַּח הַשָּׂכִיר יָתֵר עַל אֲכִילָתוֹ, שֶׁנֶּאֱמָר \"וְאָכַלְתָּ עֲנָבִים כְּנַפְשְׁךָ שָׂבְעֶךָ; וְאֶל-כֶּלְיְךָ, לֹא תִתֵּן\" (דברים כג,כה).",
+  "en": "A hireling shall not take more fruit than he can eat.",
+  "refs": [
+   "Deuteronomy 23:25"
+  ],
+  "hinukh": 577
+ },
+ "L269": {
+  "he": "שֶׁלֹּא יִתְעַלַּם מִן הָאֲבֵדָה, שֶׁנֶּאֱמָר \"לֹא תוּכַל, לְהִתְעַלֵּם\" (דברים כב,ג).",
+  "en": "Not to hide oneself from restoring a lost article to the owner.",
+  "refs": [
+   "Deuteronomy 22:3"
+  ],
+  "hinukh": 539
+ },
+ "L270": {
+  "he": "שֶׁלֹּא לְהַנִּיחַ הַבְּהֵמָה רוֹבֶצֶת תַּחַת מַשָּׂאָהּ בַּדֶּרֶךְ, שֶׁנֶּאֱמָר \"לֹא-תִרְאֶה חֲמוֹר שֹׂנַאֲךָ\" (ראה שמות כג,ה; דברים כב,ד).",
+  "en": "Not to refrain from helping an animal fallen under its burden.",
+  "refs": [
+   "Exodus 23:5",
+   "Deuteronomy 22:4"
+  ],
+  "hinukh": 540
+ },
+ "L271": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת עָוֶל בַּמִּדָּה, שֶׁנֶּאֱמָר \"לֹא-תַעֲשׂוּ עָוֶל, בַּמִּשְׁפָּט, בַּמִּדָּה\" (ויקרא יט,לה); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁהַכָּתוּב מַזְהִיר, לֹא תַעֲשׂוּ עָוֶל בְּמִשְׁפָּט הַמִּדָּה.",
+  "en": "Not to perpetrate fraud by having false weights.",
+  "refs": [
+   "Leviticus 19:35"
+  ],
+  "hinukh": 258
+ },
+ "L272": {
+  "he": "שֶׁלֹּא לִהְיוֹת אֶצְלֵנוּ אֵיפָה וְאֵיפָה אֶבֶן וְאֶבֶן, שֶׁנֶּאֱמָר \"לֹא-יִהְיֶה לְךָ בְּבֵיתְךָ, אֵיפָה וְאֵיפָה\" (דברים כה,יד).",
+  "en": "Not to perpetrate fraud by having false measures.",
+  "refs": [
+   "Deuteronomy 25:14"
+  ],
+  "hinukh": 602
+ },
+ "L273": {
+  "he": "שֶׁלֹּא לְעַוַּל הַמִּשְׁפָּט, שֶׁנֶּאֱמָר \"לֹא-תַעֲשׂוּ עָוֶל, בַּמִּשְׁפָּט\" (ויקרא יט,טו).",
+  "en": "Not to practice unrighteousness in judgment.",
+  "refs": [
+   "Leviticus 19:15"
+  ],
+  "hinukh": 233
+ },
+ "L274": {
+  "he": "שֶׁלֹּא לִקַּח שֹׁחַד, שֶׁנֶּאֱמָר \"וְשֹׁחַד, לֹא תִקָּח\" (שמות כג,ח).",
+  "en": "Not to accept bribes.",
+  "refs": [
+   "Exodus 23:8"
+  ],
+  "hinukh": 83
+ },
+ "L275": {
+  "he": "שֶׁלֹּא לְכַבַּד גָּדוֹל בַּדִּין, שֶׁנֶּאֱמָר \"וְלֹא תֶהְדַּר פְּנֵי גָדוֹל\" (ויקרא יט,טו).",
+  "en": "Not to be partial in rendering judgment.",
+  "refs": [
+   "Leviticus 19:15"
+  ],
+  "hinukh": 234
+ },
+ "L276": {
+  "he": "שֶׁלֹּא יִירָא הַדַּיָּן בַּדִּין מֵאָדָם רָע, שֶׁנֶּאֱמָר \"לֹא תָגוּרוּ מִפְּנֵי-אִישׁ\" (דברים א,יז).",
+  "en": "Not to be afraid in rendering judgment.",
+  "refs": [
+   "Deuteronomy 1:17"
+  ],
+  "hinukh": 415
+ },
+ "L277": {
+  "he": "שֶׁלֹּא לְרַחַם עַל עָנִי בַּדִּין, שֶׁנֶּאֱמָר \"וְדָל, לֹא תֶהְדַּר בְּרִיבוֹ\" (שמות כג,ג).",
+  "en": "Not to pity the poor in judgment.",
+  "refs": [
+   "Exodus 23:3"
+  ],
+  "hinukh": 79
+ },
+ "L278": {
+  "he": "שֶׁלֹּא לְהַטּוֹת מִשְׁפַּט אָדָם חוֹטֶא, שֶׁנֶּאֱמָר \"לֹא תַטֶּה מִשְׁפַּט אֶבְיֹנְךָ\" (שמות כג,ו); לָמְדוּ מִפִּי הַשְּׁמוּעָה, שֶׁזֶּה אֶבְיוֹן בַּמִּצְווֹת.",
+  "en": "Not to pervert justice for someone because he has done wrong.",
+  "refs": [
+   "Exodus 23:6"
+  ],
+  "hinukh": 81
+ },
+ "L279": {
+  "he": "שֶׁלֹּא לְרַחַם עַל הַמַּזִּיק בְּדִינֵי קְנָסוֹת, שֶׁנֶּאֱמָר \"לֹא תָחוֹס, עֵינֶךָ\" (דברים יט,כא).",
+  "en": "Not to spare the offender in matters of fine.",
+  "refs": [
+   "Deuteronomy 19:21"
+  ],
+  "hinukh": 521
+ },
+ "L280": {
+  "he": "שֶׁלֹּא לְהַטּוֹת מִשְׁפַּט גֵּרִים וִיתוֹמִים, שֶׁנֶּאֱמָר \"לֹא תַטֶּה, מִשְׁפַּט גֵּר יָתוֹם\" (דברים כד,יז).",
+  "en": "Not to pervert the judgment of aliens or orphans.",
+  "refs": [
+   "Deuteronomy 24:17"
+  ],
+  "hinukh": 590
+ },
+ "L281": {
+  "he": "שֶׁלֹּא לִשְׁמֹעַ מֵאֶחָד מִבַּעֲלֵי דִּינִין וְאֵין חֲבֵרוֹ עִמּוֹ, שֶׁנֶּאֱמָר \"לֹא תִשָּׂא, שֵׁמַע שָׁוְא\" (שמות כג,א).",
+  "en": "Not to hear one litigant except in the presence of the other.",
+  "refs": [
+   "Exodus 23:1"
+  ],
+  "hinukh": 74
+ },
+ "L282": {
+  "he": "שֶׁלֹּא לִנְטוֹת אַחֲרֵי רַבִּים בְּדִינֵי נְפָשׁוֹת, אִם הָיוּ הַמְּחַיְּבִין יָתֵר עַל הַמְּזַכִּין אֶחָד, שֶׁנֶּאֱמָר \"לֹא-תִהְיֶה אַחֲרֵי-רַבִּים, לְרָעֹת\" (שמות כג,ב).",
+  "en": "Not to decide by a majority of one in capital case.",
+  "refs": [
+   "Exodus 23:2"
+  ],
+  "hinukh": 76
+ },
+ "L283": {
+  "he": "שֶׁלֹּא יְלַמַּד חוֹבָה מִי שֶׁלִּמַּד זְכוּת תְּחִלָּה בְּדִינֵי נְפָשׁוֹת, שֶׁנֶּאֱמָר \"לֹא-תַעֲנֶה עַל-רִב, לִנְטֹת\" (שמות כג,ב).",
+  "en": "Not to plead against a man in a capital case, after having pleaded for him.",
+  "refs": [
+   "Exodus 23:2"
+  ],
+  "hinukh": 77
+ },
+ "L284": {
+  "he": "שֶׁלֹּא לְמַנּוֹת בַּדַּיָּנִין אָדָם שְׁאֵינוּ חָכָם בְּדִינֵי תּוֹרָה, אַף עַל פִּי שְׁהוּא חָכָם בְּחָכְמוֹת אֲחֵרוֹת, שֶׁנֶּאֱמָר \"לֹא-תַכִּירוּ פָנִים בַּמִּשְׁפָּט\" (דברים א,יז).",
+  "en": "Not to appoint as a judge someone not learned in Torah law, even if he is learned otherwise.",
+  "refs": [
+   "Deuteronomy 1:17"
+  ],
+  "hinukh": 414
+ },
+ "L285": {
+  "he": "שֶׁלֹּא לְהָעִיד בְּשֶׁקֶר, שֶׁנֶּאֱמָר \"לֹא-תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר\" (שמות כ,יב).",
+  "en": "Not to bear false witness.",
+  "refs": [
+   "Exodus 20:12"
+  ],
+  "hinukh": 37
+ },
+ "L286": {
+  "he": "שֶׁלֹּא יָעִיד בַּעַל עֲבֵרָה, שֶׁנֶּאֱמָר \"אַל-תָּשֶׁת יָדְךָ עִם-רָשָׁע, לִהְיֹת עֵד חָמָס\" (שמות כג,א).",
+  "en": "Not to accept the testimony of a wicked person.",
+  "refs": [
+   "Exodus 23:1"
+  ],
+  "hinukh": 75
+ },
+ "L287": {
+  "he": "שֶׁלֹּא יָעִיד קָרוֹב, שֶׁנֶּאֱמָר \"לֹא-יוּמְתוּ אָבוֹת עַל-בָּנִים\" (דברים כד,טז); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁלֹּא יוּמְתוּ אָבוֹת בְּעֵדוּת בָּנִים, וְהוּא הַדִּין לִשְׁאָר הַקְּרוֹבִים.",
+  "en": "Not to accept the testimony of a relative.",
+  "refs": [
+   "Deuteronomy 24:16"
+  ],
+  "hinukh": 589
+ },
+ "L288": {
+  "he": "שֶׁלֹּא לִכְרֹת הַדִּין עַל פִּי עֵד אֶחָד, שֶׁנֶּאֱמָר \"לֹא-יָקוּם עֵד אֶחָד בְּאִישׁ\" (דברים יט,טו).",
+  "en": "Not to pronounce judgment upon the testimony of only one witness.",
+  "refs": [
+   "Deuteronomy 19:15"
+  ],
+  "hinukh": 523
+ },
+ "L289": {
+  "he": "שֶׁלֹּא לַהְרֹג נָקִי, שֶׁנֶּאֱמָר \"לֹא תִרְצָח\" (שמות כ,יב; דברים ה,טז).",
+  "en": "Not to kill the innocent.",
+  "refs": [
+   "Exodus 20:12",
+   "Deuteronomy 5:16"
+  ],
+  "hinukh": 34
+ },
+ "L290": {
+  "he": "שֶׁלֹּא לַחְתֹּךְ הַדִּין בְּאֹמֶד הַדַּעַת, עַד שֶׁיִּרְאוּ שְׁנֵי עֵדִים גּוּפוֹ שֶׁלַּדָּבָר, שֶׁנֶּאֱמָר \"וְנָקִי וְצַדִּיק אַל-תַּהֲרֹג\" (שמות כג,ז).",
+  "en": "Not to render decision on mere presumption, for two witnesses must see the actual happening.",
+  "refs": [
+   "Exodus 23:7"
+  ],
+  "hinukh": 82
+ },
+ "L291": {
+  "he": "שֶׁלֹּא יוֹרֶה הָעֵד בַּדִּין שֶׁהֵעִיד בּוֹ בְּדִינֵי נְפָשׁוֹת, שֶׁנֶּאֱמָר \"וְעֵד אֶחָד, לֹא-יַעֲנֶה בְנֶפֶשׁ\" (במדבר לה,ל).",
+  "en": "That a witness in a capital case shall not become a judge in the case.",
+  "refs": [
+   "Numbers 35:30"
+  ],
+  "hinukh": 411
+ },
+ "L292": {
+  "he": "שֶׁלֹּא לַהְרֹג מְחֻיָּב הֲרִיגָה קֹדֶם שֶׁיַּעֲמֹד בַּדִּין, שֶׁנֶּאֱמָר \"וְלֹא יָמוּת הָרֹצֵחַ, עַד-עָמְדוֹ לִפְנֵי הָעֵדָה\" (במדבר לה,יב).",
+  "en": "Not to execute any one charged with crime before he be convicted.",
+  "refs": [
+   "Numbers 35:12"
+  ],
+  "hinukh": 409
+ },
+ "L293": {
+  "he": "שֶׁלֹּא לָחוּס עַל הָרוֹדֵף, אֵלָא הוֹרְגִין אוֹתוֹ קֹדֶם שֶׁיַּגִּיעַ לַנִּרְדָּף וְיַהַרְגֶנּוּ אוֹ יְגַלֶּה עֶרְוָתוֹ, שֶׁנֶּאֱמָר \"וְקַצֹּתָה, אֶת-כַּפָּהּ: לֹא תָחוֹס, עֵינֶךָ\" (דברים כה,יב).",
+  "en": "Not to pity or spare the persecutor.",
+  "refs": [
+   "Deuteronomy 25:12"
+  ],
+  "hinukh": 601
+ },
+ "L294": {
+  "he": "שֶׁלֹּא לַעֲנֹשׁ הָאָנוּס, שֶׁנֶּאֱמָר \"וְלַנַּעֲרָ לֹא-תַעֲשֶׂה דָבָר\" (דברים כב,כו).",
+  "en": "Not to punish the victim in a case of rape.",
+  "refs": [
+   "Deuteronomy 22:26"
+  ],
+  "hinukh": 556
+ },
+ "L295": {
+  "he": "שֶׁלֹּא לִקַּח כֹּפֶר מִן הָרוֹצֵחַ, שֶׁנֶּאֱמָר \"וְלֹא-תִקְחוּ כֹפֶר לְנֶפֶשׁ רֹצֵחַ\" (במדבר לה,לא).",
+  "en": "Not to accept ransom for a murderer.",
+  "refs": [
+   "Numbers 35:31"
+  ],
+  "hinukh": 412
+ },
+ "L296": {
+  "he": "שֶׁלֹּא לִקַּח כֹּפֶר בְּגָלוּת רוֹצֵחַ בִּשְׁגָגָה, שֶׁנֶּאֱמָר \"וְלֹא-תִקְחוּ כֹפֶר, לָנוּס אֶל-עִיר מִקְלָטוֹ\" (במדבר לה,לב).",
+  "en": "Not to accept ransom for an excusable manslayer.",
+  "refs": [
+   "Numbers 35:32"
+  ],
+  "hinukh": 413
+ },
+ "L297": {
+  "he": "שֶׁלֹּא לַעֲמֹד עַל הַדָּם, שֶׁנֶּאֱמָר \"לֹא תַעֲמֹד עַל-דַּם רֵעֶךָ\" (ויקרא יט,טז).",
+  "en": "Not to tolerate blood-shed.",
+  "refs": [
+   "Leviticus 19:16"
+  ],
+  "hinukh": 237
+ },
+ "L298": {
+  "he": "שֶׁלֹּא לְהַנִּיחַ מִכְשׁוֹל, שֶׁנֶּאֱמָר \"וְלֹא-תָשִׂים דָּמִים בְּבֵיתֶךָ\" (דברים כב,ח).",
+  "en": "Not to leave a stumbling-block in the way.",
+  "refs": [
+   "Deuteronomy 22:8"
+  ],
+  "hinukh": 547
+ },
+ "L299": {
+  "he": "שֶׁלֹּא לְהַכְשִׁיל תָּם בַּדֶּרֶךְ, שֶׁנֶּאֱמָר \"וְלִפְנֵי עִוֵּר, לֹא תִתֵּן מִכְשֹׁל\" (ויקרא יט,יד).",
+  "en": "Not to cause the simple-minded to stumble on the road.",
+  "refs": [
+   "Leviticus 19:14"
+  ],
+  "hinukh": 232
+ },
+ "L300": {
+  "he": "שֶׁלֹּא לְהוֹסִיף בְּמַלְקוּת הַמְּחֻיָּב מַלְקוּת, שֶׁנֶּאֱמָר \"לֹא יֹסִיף: פֶּן-יֹסִיף\" (דברים כה,ג).",
+  "en": "Not to exceed the number of lashes assigned to the guilty.",
+  "refs": [
+   "Deuteronomy 25:3"
+  ],
+  "hinukh": 595
+ },
+ "L301": {
+  "he": "שֶׁלֹּא לְרַגַּל, שֶׁנֶּאֱמָר \"לֹא-תֵלֵךְ רָכִיל בְּעַמֶּיךָ\" (ויקרא יט,טז).",
+  "en": "Not to calumniate.",
+  "refs": [
+   "Leviticus 19:16"
+  ],
+  "hinukh": 236
+ },
+ "L302": {
+  "he": "שֶׁלֹּא לִשְׂנֹא בַּלֵּב, שֶׁנֶּאֱמָר \"לֹא-תִשְׂנָא אֶת-אָחִיךָ, בִּלְבָבֶךָ\" (ויקרא יט,יז).",
+  "en": "Not to lodge hatred in one's heart.",
+  "refs": [
+   "Leviticus 19:17"
+  ],
+  "hinukh": 238
+ },
+ "L303": {
+  "he": "שֶׁלֹּא לְהַלְבִּין פְּנֵי אָדָם מִיִּשְׂרָאֵל, שֶׁנֶּאֱמָר \"הוֹכֵחַ תּוֹכִיחַ אֶת-עֲמִיתֶךָ, וְלֹא-תִשָּׂא עָלָיו חֵטְא\" (ויקרא יט,יז).",
+  "en": "Not to put to shame any person in Israel.",
+  "refs": [
+   "Leviticus 19:17"
+  ],
+  "hinukh": 240
+ },
+ "L304": {
+  "he": "שֶׁלֹּא לִנְקֹם, שֶׁנֶּאֱמָר \"לֹא-תִקֹּם\" (ויקרא יט,יח).",
+  "en": "Not to seek revenge.",
+  "refs": [
+   "Leviticus 19:18"
+  ],
+  "hinukh": 241
+ },
+ "L305": {
+  "he": "שֶׁלֹּא לִנְטֹר, שֶׁנֶּאֱמָר \"וְלֹא-תִטֹּר\" (ויקרא יט,יח).",
+  "en": "Not to bear a grudge.",
+  "refs": [
+   "Leviticus 19:18"
+  ],
+  "hinukh": 242
+ },
+ "L306": {
+  "he": "שֶׁלֹּא לִקַּח אֵם עַל הַבָּנִים, שֶׁנֶּאֱמָר \"לֹא-תִקַּח הָאֵם, עַל-הַבָּנִים\" (דברים כב,ו).",
+  "en": "Not to take the mother bird together with the young.",
+  "refs": [
+   "Deuteronomy 22:6"
+  ],
+  "hinukh": 544
+ },
+ "L307": {
+  "he": "שֶׁלֹּא לְגַלַּח שְׂעַר הַנֶּתֶק, שֶׁנֶּאֱמָר \"וְאֶת-הַנֶּתֶק, לֹא יְגַלֵּחַ\" (ויקרא יג,לג).",
+  "en": "Not to shave the hair of the scall.",
+  "refs": [
+   "Leviticus 13:33"
+  ],
+  "hinukh": 170
+ },
+ "L308": {
+  "he": "שֶׁלֹּא לִתְלֹשׁ סִימָנֵי צָרַעַת, שֶׁנֶּאֱמָר \"הִשָּׁמֶר בְּנֶגַע-הַצָּרַעַת\" (דברים כד,ח).",
+  "en": "Not to pluck out the signs of ṣara'ath.",
+  "refs": [
+   "Deuteronomy 24:8"
+  ],
+  "hinukh": 584
+ },
+ "L309": {
+  "he": "שֶׁלֹּא לַעֲבֹד וְלִזְרֹעַ בְּנַחַל אֵיתָן, שֶׁנֶּאֱמָר \"אֲשֶׁר לֹא-יֵעָבֵד בּוֹ, וְלֹא יִזָּרֵעַ\" (דברים כא,ד).",
+  "en": "Not to plow or sow in a valley in which a slain body has been found.",
+  "refs": [
+   "Deuteronomy 21:4"
+  ],
+  "hinukh": 531
+ },
+ "L310": {
+  "he": "שֶׁלֹּא יִתְחַיַּב חָתָן בְּדָבָר מִצָּרְכֵּי רַבִּים כָּל שְׁנָתוֹ, כְּגוֹן צָבָא וּשְׁמִירַת הַחוֹמָה וְכַיּוֹצֶא בָּהֶן, שֶׁנֶּאֱמָר \"לֹא יֵצֵא בַּצָּבָא, וְלֹא-יַעֲבֹר עָלָיו לְכָל-דָּבָר\" (דברים כד,ה).",
+  "en": "Not to force a bridegroom to perform military service.",
+  "refs": [
+   "Deuteronomy 24:5"
+  ],
+  "hinukh": 581,
+  "shm": 311
+ },
+ "L311": {
+  "he": "שֶׁלֹּא לְהַחֲיוֹת מְכַשֵּׁף, שֶׁנֶּאֱמָר \"מְכַשֵּׁפָה, לֹא תְחַיֶּה\" (שמות כב,יז).",
+  "en": "Not to let a sorcerer live.",
+  "refs": [
+   "Exodus 22:17"
+  ],
+  "hinukh": 62,
+  "shm": 310
+ },
+ "L312": {
+  "he": "שֶׁלֹּא לְהַמְרוֹת עַל פִּי בֵּית דִּין, שֶׁנֶּאֱמָר \"לֹא תָסוּר, מִכָּל הַדָּבָר\" (ראה דברים יז,יא).",
+  "en": "Not to defy the rulings of the beth din.",
+  "refs": [
+   "Deuteronomy 17:11"
+  ],
+  "hinukh": 496
+ },
+ "L313": {
+  "he": "שֶׁלֹּא לְהוֹסִיף עַל מִצְווֹת הַתּוֹרָה, בֵּין תּוֹרָה שֶׁבִּכְתָב בֵּין בְּפֵרוּשָׁהּ שֶׁקִּבְּלוּ עַל פֶּה, שֶׁנֶּאֱמָר \"אֵת כָּל-הַדָּבָר, אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם--אֹתוֹ תִשְׁמְרוּ, לַעֲשׂוֹת: לֹא-תֹסֵף עָלָיו\" (דברים יג,א).",
+  "en": "Not to add to the commandments of the Torah.",
+  "refs": [
+   "Deuteronomy 13:1"
+  ],
+  "hinukh": 454
+ },
+ "L314": {
+  "he": "שֶׁלֹּא לִגְרֹעַ מִכָּל מִצְווֹת הַתּוֹרָה, שֶׁנֶּאֱמָר \"וְלֹא תִגְרַע מִמֶּנּוּ\" (דברים יג,א).",
+  "en": "Not to detract from the commandments of the Torah.",
+  "refs": [
+   "Deuteronomy 13:1"
+  ],
+  "hinukh": 455
+ },
+ "L315": {
+  "he": "שֶׁלֹּא לְקַלַּל הַדַּיָּן, שֶׁנֶּאֱמָר \"אֱלֹהִים, לֹא תְקַלֵּל\" (שמות כב,כז).",
+  "en": "Not to curse the judges.",
+  "refs": [
+   "Exodus 22:27"
+  ],
+  "hinukh": 69
+ },
+ "L316": {
+  "he": "שֶׁלֹּא לְקַלַּל הַנָּשִׂיא, וְהוּא הַמֶּלֶךְ אוֹ רֹאשׁ יְשִׁיבַת אֶרֶץ יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"וְנָשִׂיא בְעַמְּךָ, לֹא תָאֹר\" (שמות כב,כז).",
+  "en": "Not to curse a prince or ruler.",
+  "refs": [
+   "Exodus 22:27"
+  ],
+  "hinukh": 71
+ },
+ "L317": {
+  "he": "שֶׁלֹּא לְקַלַּל אֶחָד מִשְּׁאָר יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"לֹא-תְקַלֵּל חֵרֵשׁ\" (ויקרא יט,יד).",
+  "en": "Not to curse any fellow Jew.",
+  "refs": [
+   "Leviticus 19:14"
+  ],
+  "hinukh": 231
+ },
+ "L318": {
+  "he": "שֶׁלֹּא לְקַלַּל אָב וָאֵם, שֶׁנֶּאֱמָר \"וּמְקַלֵּל אָבִיו וְאִמּוֹ, מוֹת יוּמָת\" (שמות כא,יז).",
+  "en": "Not to curse a father or mother.",
+  "refs": [
+   "Exodus 21:17"
+  ],
+  "hinukh": 260
+ },
+ "L319": {
+  "he": "שֶׁלֹּא לְהַכּוֹת אָב וָאֵם, שֶׁנֶּאֱמָר \"וּמַכֵּה אָבִיו וְאִמּוֹ, מוֹת יוּמָת\" (שמות כא,טו).",
+  "en": "Not to smite a father or mother.",
+  "refs": [
+   "Exodus 21:15"
+  ],
+  "hinukh": 48
+ },
+ "L320": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בַּשַּׁבָּת, שֶׁנֶּאֱמָר \"לֹא-תַעֲשֶׂה כָל-מְלָאכָה\" (שמות כ,ט; דברים ה,יג).",
+  "en": "Not to do mĕlaʾkha on Shabbath.",
+  "refs": [
+   "Exodus 20:9",
+   "Deuteronomy 5:13"
+  ],
+  "hinukh": 32
+ },
+ "L321": {
+  "he": "שֶׁלֹּא לְהַלַּךְ חוּץ לִתְחוּם מְדִינָה כְּהוֹלְכֵי דְּרָכִים בַּשַּׁבָּת, שֶׁנֶּאֱמָר \"אַל-יֵצֵא אִישׁ מִמְּקֹמוֹ\" (שמות טז,כט).",
+  "en": "Not to walk beyond the town limits (tĕḥum) on Shabbath like a traveler.",
+  "refs": [
+   "Exodus 16:29"
+  ],
+  "hinukh": 24
+ },
+ "L322": {
+  "he": "שֶׁלֹּא לַעֲנֹשׁ בַּשַּׁבָּת, שֶׁנֶּאֱמָר \"לֹא-תְבַעֲרוּ אֵשׁ, בְּכֹל מֹשְׁבֹתֵיכֶם\" (שמות לה,ג).",
+  "en": "Not to carry out punishments on Shabbath.",
+  "refs": [
+   "Exodus 35:3"
+  ],
+  "hinukh": 114
+ },
+ "L323": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בָּרִאשׁוֹן שֶׁלַּפֶּסַח, שֶׁנֶּאֱמָר \"כָּל-מְלָאכָה, לֹא-יֵעָשֶׂה בָהֶם\" (שמות יב,טז).",
+  "en": "Not to do mĕlaʾkha on the first day of Pesaḥ.",
+  "refs": [
+   "Exodus 12:16"
+  ],
+  "hinukh": 298
+ },
+ "L324": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בַּשְּׁבִיעִי שֶׁלַּפֶּסַח, שֶׁנֶּאֱמָר \"כָּל-מְלָאכָה, לֹא-יֵעָשֶׂה בָהֶם\" (שמות יב,טז).",
+  "en": "Not to do mĕlaʾkha on the seventh day of Pesaḥ.",
+  "refs": [
+   "Exodus 12:16"
+  ],
+  "hinukh": 301
+ },
+ "L325": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בְּחַג הַשָּׁבוּעוֹת, שֶׁנֶּאֱמָר בּוֹ \"כָּל-מְלֶאכֶת עֲבֹדָה, לֹא תַעֲשׂוּ\" (ויקרא כג,כא; במדבר כח,כו).",
+  "en": "Not to do mĕlaʾkha on Shavu'oth.",
+  "refs": [
+   "Leviticus 23:21",
+   "Numbers 28:26"
+  ],
+  "hinukh": 309
+ },
+ "L326": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בְּאֶחָד לַחֹדֶשׁ הַשְּׁבִיעִי, שֶׁנֶּאֱמָר בּוֹ \"כָּל-מְלֶאכֶת עֲבֹדָה, לֹא תַעֲשׂוּ\" (ויקרא כג,כה; במדבר כט,א).",
+  "en": "Not to do mĕlaʾkha on Rosh HashShana.",
+  "refs": [
+   "Leviticus 23:25",
+   "Numbers 29:1"
+  ],
+  "hinukh": 311
+ },
+ "L327": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בְּיוֹם הַכִּפּוּרִים, שֶׁנֶּאֱמָר בּוֹ \"כָּל-מְלָאכָה לֹא תַעֲשׂוּ\" (ויקרא טז,כט; ויקרא כג,כח; ויקרא כג,לא; במדבר כט,ז).",
+  "en": "Not to do mĕlaʾkha on Yom HaKippurim.",
+  "refs": [
+   "Leviticus 16:29",
+   "Leviticus 23:28",
+   "Leviticus 23:31",
+   "Numbers 29:7"
+  ],
+  "hinukh": 315,
+  "shm": 329
+ },
+ "L328": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בָּרִאשׁוֹן שֶׁלֶּחָג, שֶׁנֶּאֱמָר בּוֹ \"כָּל-מְלֶאכֶת עֲבֹדָה, לֹא תַעֲשׂוּ\" (ויקרא כג,לה; במדבר כט,יב).",
+  "en": "Not to do mĕlaʾkha on the first day of Sukkoth.",
+  "refs": [
+   "Leviticus 23:35",
+   "Numbers 29:12"
+  ],
+  "hinukh": 319,
+  "shm": 327
+ },
+ "L329": {
+  "he": "שֶׁלֹּא לַעֲשׂוֹת מְלָאכָה בְּיוֹם שְׁמִינִי שֶׁלֶּחָג, שֶׁנֶּאֱמָר בּוֹ \"כָּל-מְלֶאכֶת עֲבֹדָה, לֹא תַעֲשׂוּ\" (ויקרא כג,לו; במדבר כט,לה).",
+  "en": "Not to do mĕlaʾkha on Shĕmini 'Ăṣereth.",
+  "refs": [
+   "Leviticus 23:36",
+   "Numbers 29:35"
+  ],
+  "hinukh": 323,
+  "shm": 328
+ },
+ "L330": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵם, שֶׁנֶּאֱמָר \"אִמְּךָ הִיא, לֹא תְגַלֶּה עֶרְוָתָהּ\" (ויקרא יח,ז).",
+  "en": "Not to commit incest with a mother.",
+  "refs": [
+   "Leviticus 18:7"
+  ],
+  "hinukh": 190
+ },
+ "L331": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵשֶׁת אָב, שֶׁנֶּאֱמָר \"עֶרְוַת אֵשֶׁת-אָבִיךָ, לֹא תְגַלֵּה\" (ויקרא יח,ח).",
+  "en": "Not to commit incest or be married to a sister.",
+  "refs": [
+   "Leviticus 18:8"
+  ],
+  "hinukh": 191
+ },
+ "L332": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אָחוֹת, שֶׁנֶּאֱמָר \"עֶרְוַת אֲחוֹתְךָ . . . לֹא תְגַלֶּה\" (ויקרא יח,ט).",
+  "en": "Not to commit incest with or be married to a father's wife.",
+  "refs": [
+   "Leviticus 18:9"
+  ],
+  "hinukh": 192
+ },
+ "L333": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אָחוֹת מִן הָאָב וּמִן הָאֵם, שֶׁנֶּאֱמָר \"עֶרְוַת בַּת-אֵשֶׁת אָבִיךָ . . . אֲחוֹתְךָ הִיא--לֹא תְגַלֶּה, עֶרְוָתָהּ\" (ויקרא יח,יא).",
+  "en": "Not to commit incest with or be married to a half sister.",
+  "refs": [
+   "Leviticus 18:11"
+  ],
+  "hinukh": 196
+ },
+ "L334": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת בַּת הַבֵּן, שֶׁנֶּאֱמָר \"עֶרְוַת בַּת-בִּנְךָ\" (ויקרא יח,י).",
+  "en": "Not to commit incest with or be married to a grand-daughter through a son.",
+  "refs": [
+   "Leviticus 18:10"
+  ],
+  "hinukh": 193
+ },
+ "L335": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת בַּת הַבַּת, שֶׁנֶּאֱמָר \"אוֹ בַת-בִּתְּךָ, לֹא תְגַלֶּה עֶרְוָתָן\" (ויקרא יח,י).",
+  "en": "Not to commit incest with or be married to a grand-daughter through a daughter.",
+  "refs": [
+   "Leviticus 18:10"
+  ],
+  "hinukh": 194
+ },
+ "L336": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת הַבַּת; וְלָמָּה לֹא נִתְפָּרְשָׁה בַּתּוֹרָה, מִפְּנֵי שֶׁאָסַר בַּת הַבַּת שָׁתַק מִן הַבַּת, וּמִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁאִסּוּר הַבַּת מִגּוּפֵי תּוֹרָה, כִּשְׁאָר עֲרָיוֹת.",
+  "en": "Not to commit incest with or be married to a daughter.",
+  "refs": [],
+  "hinukh": 195
+ },
+ "L337": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אִשָּׁה וּבִתָּהּ, שֶׁנֶּאֱמָר \"עֶרְוַת אִשָּׁה וּבִתָּהּ, לֹא תְגַלֵּה\" (ויקרא יח,יז).",
+  "en": "Not to commit incest with or be married to a wife's daughter.",
+  "refs": [
+   "Leviticus 18:17"
+  ],
+  "hinukh": 203
+ },
+ "L338": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אִשָּׁה וּבַת בְּנָהּ, שֶׁנֶּאֱמָר \"אֶת-בַּת-בְּנָהּ\" (ויקרא יח,יז).",
+  "en": "Not to commit incest with or be married to a wife's grand-daughter through her son.",
+  "refs": [
+   "Leviticus 18:17"
+  ],
+  "hinukh": 204
+ },
+ "L339": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אִשָּׁה וּבַת בִּתָּהּ, שֶׁנֶּאֱמָר \"וְאֶת-בַּת-בִּתָּהּ, לֹא תִקַּח\" (ויקרא יח,יז).",
+  "en": "Not to commit incest with or be married to a wife's grand-daughter through her daughter.",
+  "refs": [
+   "Leviticus 18:17"
+  ],
+  "hinukh": 205
+ },
+ "L340": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֲחוֹת הָאָב, שֶׁנֶּאֱמָר \"עֶרְוַת אֲחוֹת-אָבִיךָ, לֹא תְגַלֵּה\" (ויקרא יח,יב).",
+  "en": "Not to commit incest with or be married to a mother's sister.",
+  "refs": [
+   "Leviticus 18:12"
+  ],
+  "hinukh": 197
+ },
+ "L341": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֲחוֹת הָאֵם, שֶׁנֶּאֱמָר \"עֶרְוַת אֲחוֹת-אִמְּךָ, לֹא תְגַלֵּה\" (ויקרא יח,יג).",
+  "en": "Not to commit incest with or be married to a father's sister.",
+  "refs": [
+   "Leviticus 18:13"
+  ],
+  "hinukh": 198
+ },
+ "L342": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵשֶׁת אֲחִי הָאָב, שֶׁנֶּאֱמָר \"אֶל-אִשְׁתּוֹ לֹא תִקְרָב, דֹּדָתְךָ הִיא\" (ויקרא יח,יד).",
+  "en": "Not to commit incest with or be married to a wife of a father's brother.",
+  "refs": [
+   "Leviticus 18:14"
+  ],
+  "hinukh": 200
+ },
+ "L343": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵשֶׁת הַבֵּן, שֶׁנֶּאֱמָר \"עֶרְוַת כַּלָּתְךָ, לֹא תְגַלֵּה\" (ויקרא יח,טו).",
+  "en": "Not to commit incest with or be married to a daughter-in-law.",
+  "refs": [
+   "Leviticus 18:15"
+  ],
+  "hinukh": 201
+ },
+ "L344": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵשֶׁת אָח, שֶׁנֶּאֱמָר \"עֶרְוַת אֵשֶׁת-אָחִיךָ, לֹא תְגַלֵּה\" (ויקרא יח,טז).",
+  "en": "Not to commit incest with or be married to a brother's wife.",
+  "refs": [
+   "Leviticus 18:16"
+  ],
+  "hinukh": 202
+ },
+ "L345": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֲחוֹת אִשָּׁה, שֶׁנֶּאֱמָר \"וְאִשָּׁה אֶל-אֲחֹתָהּ, לֹא תִקָּח\" (ויקרא יח,יח).",
+  "en": "Not to commit incest with or be married to a wife's sister.",
+  "refs": [
+   "Leviticus 18:18"
+  ],
+  "hinukh": 206
+ },
+ "L346": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת נִדָּה, שֶׁנֶּאֱמָר \"וְאֶל-אִשָּׁה, בְּנִדַּת טֻמְאָתָהּ--לֹא תִקְרַב\" (ויקרא יח,יט).",
+  "en": "Not to have intercourse with a menstrous woman.",
+  "refs": [
+   "Leviticus 18:19"
+  ],
+  "hinukh": 207
+ },
+ "L347": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֵשֶׁת אִישׁ, שֶׁנֶּאֱמָר \"וְאֶל-אֵשֶׁת, עֲמִיתְךָ--לֹא-תִתֵּן שְׁכָבְתְּךָ\" (ויקרא יח,כ).",
+  "en": "Not to have intercourse with another man's wife.",
+  "refs": [
+   "Leviticus 18:20"
+  ],
+  "hinukh": 35
+ },
+ "L348": {
+  "he": "שֶׁלֹּא לִשְׁכַּב עִם בְּהֵמָה, שֶׁנֶּאֱמָר \"וּבְכָל-בְּהֵמָה לֹא-תִתֵּן שְׁכָבְתְּךָ\" (ויקרא יח,כג).",
+  "en": "Not to have intercourse with a female animal.",
+  "refs": [
+   "Leviticus 18:23"
+  ],
+  "hinukh": 210
+ },
+ "L349": {
+  "he": "שֶׁלֹּא תָבִיא אִשָּׁה בְּהֵמָה עָלֶיהָ, שֶׁנֶּאֱמָר \"וְאִשָּׁה, לֹא-תַעֲמֹד לִפְנֵי בְהֵמָה לְרִבְעָהּ\" (ויקרא יח,כג).",
+  "en": "Not to have intercourse with a male animal.",
+  "refs": [
+   "Leviticus 18:23"
+  ],
+  "hinukh": 211
+ },
+ "L350": {
+  "he": "שֶׁלֹּא לִשְׁכַּב עִם זָכָר, שֶׁנֶּאֱמָר \"וְאֶת-זָכָר--לֹא תִשְׁכַּב\" (ויקרא יח,כב).",
+  "en": "Not to commit sodomy upon a male.",
+  "refs": [
+   "Leviticus 18:22"
+  ],
+  "hinukh": 209
+ },
+ "L351": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת הָאָב עַצְמוֹ, שֶׁנֶּאֱמָר \"עֶרְוַת אָבִיךָ . . . לֹא תְגַלֵּה\" (ויקרא יח,ז).",
+  "en": "Not to commit sodomy upon a father.",
+  "refs": [
+   "Leviticus 18:7"
+  ],
+  "hinukh": 189
+ },
+ "L352": {
+  "he": "שֶׁלֹּא לְגַלּוֹת עֶרְוַת אֲחִי הָאָב עַצְמוֹ, שֶׁנֶּאֱמָר \"עֶרְוַת אֲחִי-אָבִיךָ, לֹא תְגַלֵּה\" (ויקרא יח,יד).",
+  "en": "Not to commit sodomy upon a father's brother.",
+  "refs": [
+   "Leviticus 18:14"
+  ],
+  "hinukh": 199
+ },
+ "L353": {
+  "he": "שֶׁלֹּא לִקָּרֵב לָעֲרָיוֹת בִּדְבָרִים הַמְּבִיאִים לִידֵי גִּלּוּי עֶרְוָה, כְּגוֹן חִבּוּק וְנִשּׁוּק וּרְמִיזָה וּקְפִיצָה, שֶׁנֶּאֱמָר \"אֶל-כָּל-שְׁאֵר בְּשָׂרוֹ, לֹא תִקְרְבוּ לְגַלּוֹת עֶרְוָה\" (ויקרא יח,ו); מִפִּי הַשְּׁמוּעָה לָמְדוּ שֶׁזּוֹ אַזְהָרָה לִקְרִיבָה הַמְּבִיאָה לִידֵי גִּלּוּי עֶרְוָה.",
+  "en": "Not to arouse sexual passion in any relative which may lead to incest.",
+  "refs": [
+   "Leviticus 18:6"
+  ],
+  "hinukh": 188
+ },
+ "L354": {
+  "he": "שֶׁלֹּא יִשָּׂא מַמְזֵר בַּת יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"לֹא-יָבֹא מַמְזֵר, בִּקְהַל ה'\" (דברים כג,ג).",
+  "en": "Not to permit the marriage of a bastard with a daughter in Israel.",
+  "refs": [
+   "Deuteronomy 23:3"
+  ],
+  "hinukh": 560
+ },
+ "L355": {
+  "he": "שֶׁלֹּא תִהְיֶה קְדֵשָׁה, וְהִיא הַנִּבְעֶלֶת בְּלֹא כְּתֻבָּה וְקִדּוּשִׁין, שֶׁנֶּאֱמָר \"לֹא-תִהְיֶה קְדֵשָׁה\" (דברים כג,יח).",
+  "en": "Not to permit harlotry.",
+  "refs": [
+   "Deuteronomy 23:18"
+  ],
+  "hinukh": 570
+ },
+ "L356": {
+  "he": "שֶׁלֹּא יַחְזִיר הַמְּגָרֵשׁ גְּרוּשָׁתוֹ אַחַר שֶׁנִּשֵּׂאת לְאַחֵר, שֶׁנֶּאֱמָר \"לֹא-יוּכַל בַּעְלָהּ הָרִאשׁוֹן . . .\" (דברים כד,ד).",
+  "en": "Not to permit a divorcee, who had married another man, to remarry her first husband.",
+  "refs": [
+   "Deuteronomy 24:4"
+  ],
+  "hinukh": 580
+ },
+ "L357": {
+  "he": "שֶׁלֹּא תִנָּשֵׂא הַיְּבָמָה לְאַחֵר חוּץ מִיְּבָמָהּ, שֶׁנֶּאֱמָר \"לֹא-תִהְיֶה אֵשֶׁת-הַמֵּת\" (דברים כה,ה).",
+  "en": "Not to permit a widow whose husband died childless to marry anyone but the brother of the deceased husband.",
+  "refs": [
+   "Deuteronomy 25:5"
+  ],
+  "hinukh": 597
+ },
+ "L358": {
+  "he": "שֶׁלֹּא יְגָרַשׁ הָאוֹנֵס אֲנוּסָתוֹ, שֶׁנֶּאֱמָר \"לֹא-יוּכַל שַׁלְּחָהּ, כָּל-יָמָיו\" (דברים כב,כט).",
+  "en": "Not to divorce a victim of rape from the offending husband.",
+  "refs": [
+   "Deuteronomy 22:29"
+  ],
+  "hinukh": 558
+ },
+ "L359": {
+  "he": "שֶׁלֹּא יְגָרַשׁ מוֹצִיא שֵׁם רָע אֶת אִשְׁתּוֹ, שֶׁנֶּאֱמָר בּוֹ \"לֹא-יוּכַל לְשַׁלְּחָהּ כָּל-יָמָיו\" (דברים כב,יט).",
+  "en": "Not to divorce a woman from a husband who brought an evil name upon her.",
+  "refs": [
+   "Deuteronomy 22:19"
+  ],
+  "hinukh": 554
+ },
+ "L360": {
+  "he": "שֶׁלֹּא יִקָּח סָרִיס בַּת יִשְׂרָאֵל, שֶׁנֶּאֱמָר \"לֹא-יָבֹא פְצוּעַ-דַּכָּא\" (דברים כג,ב).",
+  "en": "That a eunuch shall not marry a daughter of Israel.",
+  "refs": [
+   "Deuteronomy 23:2"
+  ],
+  "hinukh": 559
+ },
+ "L361": {
+  "he": "שֶׁלֹּא לְסָרַס זָכָר מִכָּל הַמִּינִים, לֹא אָדָם וְלֹא בְּהֵמָה חָיָה וָעוֹף, שֶׁנֶּאֱמָר \"וּבְאַרְצְכֶם, לֹא תַעֲשׂוּ\" (ויקרא כב,כד).",
+  "en": "Not to castrate any male whatsoever.",
+  "refs": [
+   "Leviticus 22:24"
+  ],
+  "hinukh": 291
+ },
+ "L362": {
+  "he": "שֶׁלֹּא לְמַנּוֹת עַל יִשְׂרָאֵל אִישׁ מִקְּהַל גֵּרִים, שֶׁנֶּאֱמָר \"לֹא תוּכַל לָתֵת עָלֶיךָ אִישׁ נָכְרִי\" (דברים יז,טו).",
+  "en": "Not to appoint anyone from the community of converts as king over Israel.",
+  "refs": [
+   "Deuteronomy 17:15"
+  ],
+  "hinukh": 498
+ },
+ "L363": {
+  "he": "שֶׁלֹּא יַרְבֶּה הַמֶּלֶךְ סוּסִים, שֶׁנֶּאֱמָר \"לֹא-יַרְבֶּה-לּוֹ סוּסִים\" (דברים יז,טז).",
+  "en": "That a ruler of Israel shall not have an excessive number of horses.",
+  "refs": [
+   "Deuteronomy 17:16"
+  ],
+  "hinukh": 499
+ },
+ "L364": {
+  "he": "שֶׁלֹּא יַרְבֶּה הַמֶּלֶךְ נָשִׁים, שֶׁנֶּאֱמָר \"וְלֹא יַרְבֶּה-לּוֹ נָשִׁים\" (דברים יז,יז).",
+  "en": "That a ruler of Israel shall not have an excessive number of wives.",
+  "refs": [
+   "Deuteronomy 17:17"
+  ],
+  "hinukh": 501
+ },
+ "L365": {
+  "he": "שֶׁלֹּא יַרְבֶּה לוֹ כֶּסֶף וְזָהָב, שֶׁנֶּאֱמָר \"וְכֶסֶף וְזָהָב, לֹא יַרְבֶּה-לּוֹ מְאֹד\" (דברים יז,יז).",
+  "en": "That a ruler of Israel shall not have an unduly large quantity of silver or gold.",
+  "refs": [
+   "Deuteronomy 17:17"
+  ],
+  "hinukh": 502
+ }
+}

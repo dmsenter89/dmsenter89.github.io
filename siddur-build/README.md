@@ -387,6 +387,23 @@ found by comparing each parasha's running number (1–54) to the running total
 of the periods' `w`, so keep `w` in parasha counts. If the poster grows, check
 it still fits one page by printing to PDF.
 
+**Appendix > Taryag Miṣwoth** pages share `data/siddur/appendix/taryag/miswoth.json`,
+the 613 keyed `A1`–`A248` and `L1`–`L365` in the order of the Rambam's list in
+the Mishneh Torah introduction, as Mechon-Mamre's critical edition prints it
+(mechon-mamre.org/i/00n.htm, from Yemenite manuscripts, so no censor-era
+wording). `he` is that entry verbatim; `en` is Glazer's 1927 translation (public
+domain, from Sefaria) brought into site style (Shabbath, Pesaḥ, kohen, ṭameʾ,
+Hashem, and meaning fixes where Glazer strays from the Rambam) and is meant to
+be hand-edited; `refs` are Sefaria refs
+(the Rambam's own, or Sefaria's links where his list cites none); `hinukh` is
+the Sefer HaḤinukh number; `shm` appears only where Sefer HaMitzvot numbers the
+miṣwa differently. It was extracted once, so edit it by hand and run
+`just check-miswoth --aht`: it checks the structure and that every Ḥinukh
+number, Sefer HaMitzvot number and verse agrees with AlHatorah's Mitzvot
+table. The few deliberate exceptions (L148 has no Ḥinukh number; L310/L311
+follow Mechon-Mamre's order, not the common printed one; L336 has no verse)
+are listed at the top of `check-miswoth.mjs`.
+
 **Appendix > Taryag Miṣwoth > The Six Orders of Horeb** (`layout: "horeb"`)
 reads `data/siddur/appendix/horeb.json`: Hirsch's goal and three principles
 (justice, love, education) from Letter 10 of the *Nineteen Letters*, then the
@@ -532,7 +549,7 @@ labels) use the site's technical transliteration scheme, the same one
 rĕvi'ith, Shulḥan 'Arukh, Sĕ'udha Shĕlishith — not Kiddush, Shabbat, Mincha.
 Ids, file names and URLs stay plain ASCII (`kiddush-leil-shabbat`).
 Ayin is a plain apostrophe and aleph is ʾ, as `generate.mjs` writes them:
-Shavu'oth, 'Ăvodha, Yĕhoshua', but Roʾsh, Qĕriʾath. Don't use ʿ for ayin
+Shavu'oth, 'Ăvodha, Yĕhoshua', but Qĕriʾath, Nissuʾin. Don't use ʿ for ayin
 (the one exception is the Arabic letter name ʿayn on the Pronunciation page).
 
 The title רִבִּי of a Talmudic sage is "Ribbi" (two ḥiriqs, as we pronounce
