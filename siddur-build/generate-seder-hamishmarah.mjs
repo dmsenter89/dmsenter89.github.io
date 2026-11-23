@@ -158,7 +158,7 @@ const TRACTATE_HEBREW = {
   "Yoma": "יוֹמָא",
   "Zavim": "זָבִים",
   "Zevaḥim": "זְבָחִים",
-  "ʿUqṣim": "עֻקְצִין",
+  "'Uqṣim": "עֻקְצִין",
   "Ḥagigah": "חֲגִיגָה",
   "Ḥallah": "חַלָּה",
   "Ḥullin": "חֻלִּין",

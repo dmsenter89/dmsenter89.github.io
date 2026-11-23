@@ -27,7 +27,7 @@ import re
 from common import BOOK, DATA, OUTPUTS, PARAMS, SLUG_TO_CODE, get_source, iter_sedarim, load_json, write_json
 from splitter import day_starts_of, split_auto, split_forced
 
-KIND_LABEL = {"petuha": "petuḥa", "setuma": "setuma", "aliyah": "ʿăliyya", "chapter": "chapter end",
+KIND_LABEL = {"petuha": "petuḥa", "setuma": "setuma", "aliyah": "'ăliyya", "chapter": "chapter end",
               "verse": "mid-paragraph", "seder end": "seder end"}
 _POINTING = re.compile(r"[֑-ׇ]")
 

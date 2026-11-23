@@ -94,8 +94,8 @@
 
   var NAMES = {
     'rosh-hodesh': 'Roʾsh Ḥodhesh',
-    'hol-hamoed-pesah': 'Ḥol HamMoʿedh Pesaḥ',
-    'hol-hamoed-sukkoth': 'Ḥol HamMoʿedh Sukkoth',
+    'hol-hamoed-pesah': "Ḥol HamMo'edh Pesaḥ",
+    'hol-hamoed-sukkoth': "Ḥol HamMo'edh Sukkoth",
     'hanukka': 'Ḥănukka',
     'purim': 'Purim',
     'ten-days': 'the Ten Days of Tĕshuva'

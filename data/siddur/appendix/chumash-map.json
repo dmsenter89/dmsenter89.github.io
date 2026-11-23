@@ -22,7 +22,7 @@
        "he": "בראשית",
        "word": "Made",
        "ref": "1:1–6:8",
-       "hook": "Creation, Shabbath, ʿEdhen, Qayin and Hevel, ten generations",
+       "hook": "Creation, Shabbath, 'Edhen, Qayin and Hevel, ten generations",
        "kaplan": "1–23",
        "axis": false,
        "details": [
@@ -32,12 +32,12 @@
          "kaplan": "1–7"
         },
         {
-         "text": "ʾAdham and Ḥawwa in ʿEdhen; eating from the tree",
+         "text": "ʾAdham and Ḥawwa in 'Edhen; eating from the tree",
          "ref": "2:4–3:21",
          "kaplan": "8–10"
         },
         {
-         "text": "Sent out of ʿEdhen",
+         "text": "Sent out of 'Edhen",
          "ref": "3:22–24",
          "kaplan": "11"
         },
@@ -85,7 +85,7 @@
          "kaplan": "26–27"
         },
         {
-         "text": "Noaḥ's sons; Kĕnaʿan cursed",
+         "text": "Noaḥ's sons; Kĕna'an cursed",
          "ref": "9:18–29",
          "kaplan": "28"
         },
@@ -119,12 +119,12 @@
        "he": "לך לך",
        "word": "Go",
        "ref": "12:1–17:27",
-       "hook": "Go to Kĕnaʿan, Loṭ, the war, the covenant between the pieces, Hagar, the covenant of mila",
+       "hook": "Go to Kĕna'an, Loṭ, the war, the covenant between the pieces, Hagar, the covenant of mila",
        "kaplan": "42–48",
        "axis": true,
        "details": [
         {
-         "text": "\"Go\": ʾAvram moves to Kĕnaʿan",
+         "text": "\"Go\": ʾAvram moves to Kĕna'an",
          "ref": "12:1–9",
          "kaplan": "42"
         },
@@ -144,7 +144,7 @@
          "kaplan": "45"
         },
         {
-         "text": "Hagar; Yishmaʿel born",
+         "text": "Hagar; Yishma'el born",
          "ref": "16",
          "kaplan": "46"
         },
@@ -162,7 +162,7 @@
        "he": "וירא",
        "word": "Test",
        "ref": "18:1–22:24",
-       "hook": "Three guests, Sĕdhom, Yiṣḥaq born, Yishmaʿel sent away, the ʿĂqedha",
+       "hook": "Three guests, Sĕdhom, Yiṣḥaq born, Yishma'el sent away, the 'Ăqedha",
        "kaplan": "49–54",
        "axis": false,
        "details": [
@@ -177,17 +177,17 @@
          "kaplan": "50"
         },
         {
-         "text": "Yiṣḥaq born; Yishmaʿel sent away",
+         "text": "Yiṣḥaq born; Yishma'el sent away",
          "ref": "21:1–21",
          "kaplan": "51"
         },
         {
-         "text": "The treaty at Bĕʾer Shavaʿ",
+         "text": "The treaty at Bĕʾer Shava'",
          "ref": "21:22–34",
          "kaplan": "52"
         },
         {
-         "text": "The ʿĂqedha",
+         "text": "The 'Ăqedha",
          "ref": "22:1–19",
          "kaplan": "53"
         },
@@ -225,17 +225,17 @@
          "kaplan": "57"
         },
         {
-         "text": "Yishmaʿel's line",
+         "text": "Yishma'el's line",
          "ref": "25:12–18",
          "kaplan": "58"
         }
        ]
       }
      ],
-     "aid": "Go, test, bury. The call, the ʿĂqedha, Sara's grave."
+     "aid": "Go, test, bury. The call, the 'Ăqedha, Sara's grave."
     },
     {
-     "title": "Yiṣḥaq and Yaʿăqov",
+     "title": "Yiṣḥaq and Ya'ăqov",
      "parashiyyoth": [
       {
        "n": 6,
@@ -249,7 +249,7 @@
        "axis": false,
        "details": [
         {
-         "text": "Yaʿăqov and ʿEsaw born; the birthright",
+         "text": "Ya'ăqov and 'Esaw born; the birthright",
          "ref": "25:19–34",
          "kaplan": "59"
         },
@@ -259,12 +259,12 @@
          "kaplan": "60"
         },
         {
-         "text": "ʿEsaw marries",
+         "text": "'Esaw marries",
          "ref": "26:34–35",
          "kaplan": "61"
         },
         {
-         "text": "Yaʿăqov takes the blessing",
+         "text": "Ya'ăqov takes the blessing",
          "ref": "27:1–28:9",
          "kaplan": "62"
         }
@@ -298,7 +298,7 @@
          "kaplan": ""
         },
         {
-         "text": "Yaʿăqov's flocks",
+         "text": "Ya'ăqov's flocks",
          "ref": "30:25–43",
          "kaplan": ""
         },
@@ -316,12 +316,12 @@
        "he": "וישלח",
        "word": "Name changed",
        "ref": "32:4–36:43",
-       "hook": "Wrestling at night, meeting ʿEsaw, Dina, Raḥel dies, ʿEsaw's line",
+       "hook": "Wrestling at night, meeting 'Esaw, Dina, Raḥel dies, 'Esaw's line",
        "kaplan": "64–72",
        "axis": false,
        "details": [
         {
-         "text": "Yaʿăqov meets ʿEsaw; wrestling at night",
+         "text": "Ya'ăqov meets 'Esaw; wrestling at night",
          "ref": "32:4–33:17",
          "kaplan": "64"
         },
@@ -336,19 +336,19 @@
          "kaplan": "67–68"
         },
         {
-         "text": "Yaʿăqov's sons; Yiṣḥaq dies",
+         "text": "Ya'ăqov's sons; Yiṣḥaq dies",
          "ref": "35:22–29",
          "kaplan": "69"
         },
         {
-         "text": "ʿEsaw's line and the kings of ʾĔdhom",
+         "text": "'Esaw's line and the kings of ʾĔdhom",
          "ref": "36",
          "kaplan": "70–72"
         }
        ]
       }
      ],
-     "aid": "Blessing taken, family built, name changed (Yaʿăqov becomes Yisraʾel)."
+     "aid": "Blessing taken, family built, name changed (Ya'ăqov becomes Yisraʾel)."
     },
     {
      "title": "Yosef and his brothers",
@@ -393,13 +393,13 @@
        "he": "מקץ",
        "word": "Rises",
        "ref": "41:1–44:17",
-       "hook": "Parʿo's dreams, Yosef rules, the brothers come, the goblet",
+       "hook": "Par'o's dreams, Yosef rules, the brothers come, the goblet",
        "kaplan": "77",
        "axis": false,
        "note": "Kaplan has one section here (§77); the lines follow the sedarim.",
        "details": [
         {
-         "text": "Parʿo's dreams",
+         "text": "Par'o's dreams",
          "ref": "41:1–37",
          "kaplan": ""
         },
@@ -432,7 +432,7 @@
        "he": "ויגש",
        "word": "Revealed",
        "ref": "44:18–47:27",
-       "hook": "Yĕhudha steps forward, \"I am Yosef,\" Yaʿăqov goes down",
+       "hook": "Yĕhudha steps forward, \"I am Yosef,\" Ya'ăqov goes down",
        "kaplan": "78–80",
        "axis": false,
        "details": [
@@ -442,12 +442,12 @@
          "kaplan": "78"
         },
         {
-         "text": "Yaʿăqov goes down to Miṣrayim",
+         "text": "Ya'ăqov goes down to Miṣrayim",
          "ref": "46:1–7",
          "kaplan": "78"
         },
         {
-         "text": "Yaʿăqov's family, seventy souls",
+         "text": "Ya'ăqov's family, seventy souls",
          "ref": "46:8–27",
          "kaplan": "79"
         },
@@ -465,29 +465,29 @@
        "he": "ויחי",
        "word": "Blessed",
        "ref": "47:28–50:26",
-       "hook": "ʾEfrayim and Mĕnashshe, blessing the tribes, Yaʿăqov and Yosef die",
+       "hook": "ʾEfrayim and Mĕnashshe, blessing the tribes, Ya'ăqov and Yosef die",
        "kaplan": "81–91",
        "axis": false,
        "details": [
         {
-         "text": "Yaʿăqov's last days; ʾEfrayim and Mĕnashshe",
+         "text": "Ya'ăqov's last days; ʾEfrayim and Mĕnashshe",
          "ref": "47:28–48:22",
          "kaplan": "81"
         },
         {
-         "text": "Yaʿăqov blesses the twelve tribes",
+         "text": "Ya'ăqov blesses the twelve tribes",
          "ref": "49:1–27",
          "kaplan": "82–91"
         },
         {
-         "text": "Yaʿăqov and Yosef die",
+         "text": "Ya'ăqov and Yosef die",
          "ref": "49:28–50:26",
          "kaplan": "91"
         }
        ]
       }
      ],
-     "aid": "Sold, rises, revealed, blessed. Down into Miṣrayim, up to rule it, the brothers learn who he is, Yaʿăqov blesses them all."
+     "aid": "Sold, rises, revealed, blessed. Down into Miṣrayim, up to rule it, the brothers learn who he is, Ya'ăqov blesses them all."
     }
    ]
   },
@@ -518,7 +518,7 @@
        "axis": false,
        "details": [
         {
-         "text": "Yisraʾel grows; a new Parʿo enslaves them",
+         "text": "Yisraʾel grows; a new Par'o enslaves them",
          "ref": "1",
          "kaplan": "1–2"
         },
@@ -543,7 +543,7 @@
          "kaplan": "6"
         },
         {
-         "text": "First meeting with Parʿo; it gets worse",
+         "text": "First meeting with Par'o; it gets worse",
          "ref": "4:27–6:1",
          "kaplan": "7"
         }
@@ -642,7 +642,7 @@
        "he": "בשלח",
        "word": "Crossed",
        "ref": "13:17–17:16",
-       "hook": "Splitting the sea, the Song, manna and Shabbath, ʿĂmaleq",
+       "hook": "Splitting the sea, the Song, manna and Shabbath, 'Ămaleq",
        "kaplan": "38–51",
        "axis": false,
        "details": [
@@ -677,7 +677,7 @@
          "kaplan": "49"
         },
         {
-         "text": "ʿĂmaleq",
+         "text": "'Ămaleq",
          "ref": "17:8–16",
          "kaplan": "50–51"
         }
@@ -696,7 +696,7 @@
        "he": "יתרו",
        "word": "Proposed",
        "ref": "18:1–20:23",
-       "hook": "Yithro's advice, the covenant proposed, the Ten Statements (ʿĂsereth HadDibbĕroth)",
+       "hook": "Yithro's advice, the covenant proposed, the Ten Statements ('Ăsereth HadDibbĕroth)",
        "kaplan": "52–65",
        "axis": true,
        "details": [
@@ -998,12 +998,12 @@
        "he": "ויקרא",
        "word": "Giver's side",
        "ref": "1:1–5:26",
-       "hook": "The qorbanoth (offerings) from the giver's side: ʿola, minḥa, shĕlamim, ḥaṭṭaʾth, ʾasham",
+       "hook": "The qorbanoth (offerings) from the giver's side: 'ola, minḥa, shĕlamim, ḥaṭṭaʾth, ʾasham",
        "kaplan": "1–21",
        "axis": false,
        "details": [
         {
-         "text": "The ʿola",
+         "text": "The 'ola",
          "ref": "1",
          "kaplan": "1–3"
         },
@@ -1118,12 +1118,12 @@
      "parashiyyoth": [
       {
        "n": 4,
-       "name": "Tazriaʿ",
+       "name": "Tazria'",
        "id": "tazria",
        "he": "תזריע",
        "word": "Marked",
        "ref": "12:1–13:59",
-       "hook": "Childbirth, ṣaraʿath on skin and clothing",
+       "hook": "Childbirth, ṣara'ath on skin and clothing",
        "kaplan": "36–44",
        "axis": false,
        "details": [
@@ -1133,12 +1133,12 @@
          "kaplan": "36"
         },
         {
-         "text": "Ṣaraʿath on the skin",
+         "text": "Ṣara'ath on the skin",
          "ref": "13:1–46",
          "kaplan": "37–43"
         },
         {
-         "text": "Ṣaraʿath on clothing",
+         "text": "Ṣara'ath on clothing",
          "ref": "13:47–59",
          "kaplan": "44"
         }
@@ -1146,22 +1146,22 @@
       },
       {
        "n": 5,
-       "name": "Mĕṣoraʿ",
+       "name": "Mĕṣora'",
        "id": "mesora",
        "he": "מצורע",
        "word": "Purified",
        "ref": "14:1–15:33",
-       "hook": "Purifying from ṣaraʿath, ṣaraʿath on houses, bodily ṭumʾa",
+       "hook": "Purifying from ṣara'ath, ṣara'ath on houses, bodily ṭumʾa",
        "kaplan": "45–51",
        "axis": false,
        "details": [
         {
-         "text": "Purifying from ṣaraʿath",
+         "text": "Purifying from ṣara'ath",
          "ref": "14:1–32",
          "kaplan": "45–46"
         },
         {
-         "text": "Ṣaraʿath on houses",
+         "text": "Ṣara'ath on houses",
          "ref": "14:33–57",
          "kaplan": "47"
         },
@@ -1262,7 +1262,7 @@
          "kaplan": "73–75"
         },
         {
-         "text": "Shabbath, Pesaḥ, the ʿomer, Shavuʿoth",
+         "text": "Shabbath, Pesaḥ, the 'omer, Shavu'oth",
          "ref": "23:1–22",
          "kaplan": "76–79"
         },
@@ -1454,7 +1454,7 @@
      "parashiyyoth": [
       {
        "n": 3,
-       "name": "Bĕhaʿălothĕkha",
+       "name": "Bĕha'ălothĕkha",
        "id": "behaalothekha",
        "he": "בהעלתך",
        "word": "Complain",
@@ -1589,7 +1589,7 @@
        "he": "חקת",
        "word": "Year forty",
        "ref": "19:1–22:1",
-       "hook": "The red heifer; Miryam dies, the rock, ʾAhăron dies, the copper snake, Siḥon and ʿOgh",
+       "hook": "The red heifer; Miryam dies, the rock, ʾAhăron dies, the copper snake, Siḥon and 'Ogh",
        "kaplan": "96–105",
        "axis": false,
        "details": [
@@ -1609,7 +1609,7 @@
          "kaplan": "100–101"
         },
         {
-         "text": "ʿĂradh; the copper snake; onward",
+         "text": "'Ăradh; the copper snake; onward",
          "ref": "21:1–16",
          "kaplan": "102–103"
         },
@@ -1619,7 +1619,7 @@
          "kaplan": "104"
         },
         {
-         "text": "Siḥon and ʿOgh",
+         "text": "Siḥon and 'Ogh",
          "ref": "21:21–22:1",
          "kaplan": "105"
         }
@@ -1638,23 +1638,23 @@
        "he": "בלק",
        "word": "Blessed",
        "ref": "22:2–25:9",
-       "hook": "Bilʿam's donkey and blessings, the people go astray at Pĕʿor",
+       "hook": "Bil'am's donkey and blessings, the people go astray at Pĕ'or",
        "kaplan": "106–107",
        "axis": false,
-       "note": "Kaplan has one section for the Bilʿam story (§106); the lines follow the sedarim.",
+       "note": "Kaplan has one section for the Bil'am story (§106); the lines follow the sedarim.",
        "details": [
         {
-         "text": "Balaq hires Bilʿam; the donkey",
+         "text": "Balaq hires Bil'am; the donkey",
          "ref": "22",
          "kaplan": ""
         },
         {
-         "text": "Bilʿam's blessings",
+         "text": "Bil'am's blessings",
          "ref": "23–24",
          "kaplan": ""
         },
         {
-         "text": "The people go astray at Pĕʿor",
+         "text": "The people go astray at Pĕ'or",
          "ref": "25:1–9",
          "kaplan": "107"
         }
@@ -1667,7 +1667,7 @@
        "he": "פינחס",
        "word": "Counted again",
        "ref": "25:10–30:1",
-       "hook": "Pinĕḥas given the covenant of peace, the new census, Ṣĕlofḥadh's daughters, Yĕhoshuaʿ, festival offerings",
+       "hook": "Pinĕḥas given the covenant of peace, the new census, Ṣĕlofḥadh's daughters, Yĕhoshua', festival offerings",
        "kaplan": "108–142",
        "axis": false,
        "details": [
@@ -1692,7 +1692,7 @@
          "kaplan": "124–125"
         },
         {
-         "text": "Yĕhoshuaʿ chosen",
+         "text": "Yĕhoshua' chosen",
          "ref": "27:12–23",
          "kaplan": "126–127"
         },
@@ -1743,7 +1743,7 @@
       },
       {
        "n": 10,
-       "name": "Masʿe",
+       "name": "Mas'e",
        "id": "mase",
        "he": "מסעי",
        "word": "Mapped",
@@ -1806,7 +1806,7 @@
        "he": "דברים",
        "word": "Look back",
        "ref": "1:1–3:22",
-       "hook": "Judges appointed, the spies retold, ʿEsaw, Moʾav and ʿAmmon, Siḥon and ʿOgh",
+       "hook": "Judges appointed, the spies retold, 'Esaw, Moʾav and 'Ammon, Siḥon and 'Ogh",
        "kaplan": "1–5",
        "axis": false,
        "details": [
@@ -1816,12 +1816,12 @@
          "kaplan": "1"
         },
         {
-         "text": "Passing ʿEsaw, Moʾav and ʿAmmon",
+         "text": "Passing 'Esaw, Moʾav and 'Ammon",
          "ref": "2:2–30",
          "kaplan": "2–4"
         },
         {
-         "text": "Siḥon and ʿOgh; the east bank given out",
+         "text": "Siḥon and 'Ogh; the east bank given out",
          "ref": "2:31–3:22",
          "kaplan": "5"
         }
@@ -1840,7 +1840,7 @@
        "he": "ואתחנן",
        "word": "Love",
        "ref": "3:23–7:11",
-       "hook": "Moshe pleads to enter, \"do not add or take away,\" the Ten Statements again, Shĕmaʿ",
+       "hook": "Moshe pleads to enter, \"do not add or take away,\" the Ten Statements again, Shĕma'",
        "kaplan": "6–26",
        "axis": false,
        "details": [
@@ -1865,7 +1865,7 @@
          "kaplan": "10–21"
         },
         {
-         "text": "The Shĕmaʿ",
+         "text": "The Shĕma'",
          "ref": "6:4–9",
          "kaplan": "22"
         },
@@ -1883,12 +1883,12 @@
       },
       {
        "n": 3,
-       "name": "ʿEqev",
+       "name": "'Eqev",
        "id": "eqev",
        "he": "עקב",
        "word": "Don't forget",
        "ref": "7:12–11:25",
-       "hook": "Reward, the lesson of the manna, the Calf retold, second tablets, second paragraph of Shĕmaʿ",
+       "hook": "Reward, the lesson of the manna, the Calf retold, second tablets, second paragraph of Shĕma'",
        "kaplan": "27–36",
        "axis": false,
        "details": [
@@ -1918,7 +1918,7 @@
          "kaplan": "33"
         },
         {
-         "text": "The Land, and the second paragraph of Shĕmaʿ",
+         "text": "The Land, and the second paragraph of Shĕma'",
          "ref": "11:10–25",
          "kaplan": "34–36"
         }
@@ -2033,7 +2033,7 @@
        "he": "כי תצא",
        "word": "Daily life",
        "ref": "21:10–25:19",
-       "hook": "Family, lost objects, the bird's nest, fair wages, honest weights, ʿĂmaleq",
+       "hook": "Family, lost objects, the bird's nest, fair wages, honest weights, 'Ămaleq",
        "kaplan": "75–118",
        "axis": false,
        "details": [
@@ -2058,7 +2058,7 @@
          "kaplan": "97–103"
         },
         {
-         "text": "Divorce, the new husband, kidnapping, ṣaraʿath",
+         "text": "Divorce, the new husband, kidnapping, ṣara'ath",
          "ref": "24:1–9",
          "kaplan": "104–107"
         },
@@ -2073,7 +2073,7 @@
          "kaplan": "114–117"
         },
         {
-         "text": "Remember ʿĂmaleq",
+         "text": "Remember 'Ămaleq",
          "ref": "25:17–19",
          "kaplan": "118"
         }
@@ -2092,7 +2092,7 @@
        "he": "כי תבוא",
        "word": "Terms",
        "ref": "26:1–29:8",
-       "hook": "First fruits, the stones at Har Gĕrizzim and Har ʿEval, blessings and curses, the covenant in Moʾav",
+       "hook": "First fruits, the stones at Har Gĕrizzim and Har 'Eval, blessings and curses, the covenant in Moʾav",
        "kaplan": "119–139",
        "axis": true,
        "details": [
@@ -2107,7 +2107,7 @@
          "kaplan": "120–121"
         },
         {
-         "text": "The stones, and the twelve curses at Har ʿEval",
+         "text": "The stones, and the twelve curses at Har 'Eval",
          "ref": "27",
          "kaplan": "122–135"
         },
@@ -2164,12 +2164,12 @@
        "he": "וילך",
        "word": "Hand over",
        "ref": "31:1–31:30",
-       "hook": "Yĕhoshuaʿ takes over, Haqhel, the Torah written and handed over",
+       "hook": "Yĕhoshua' takes over, Haqhel, the Torah written and handed over",
        "kaplan": "144–146",
        "axis": false,
        "details": [
         {
-         "text": "Yĕhoshuaʿ encouraged; Haqhel",
+         "text": "Yĕhoshua' encouraged; Haqhel",
          "ref": "31:1–13",
          "kaplan": "144–145"
         },

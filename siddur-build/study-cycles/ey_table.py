@@ -1,11 +1,11 @@
 """The ʾEreṣ Yisraʾel triennial table (data/siddur/appendix/ey-triennial.json), read as verses.
 
     from ey_table import sedarim
-    sedarim()  ->  {'Gen': [{n, start, end, aliyot: [(start, end), ...]}, ...]   (7 ʿăliyyoth, 6 in a few short sedarim), ...}   (MAM numbering)
+    sedarim()  ->  {'Gen': [{n, start, end, aliyot: [(start, end), ...]}, ...]   (7 'ăliyyoth, 6 in a few short sedarim), ...}   (MAM numbering)
 
 `python3 ey_table.py` checks the table against MAM: every seder follows the previous one
-with no gap or overlap, its range cell agrees with the next seder's start, its ʿăliyyoth
-cover it in order with no gap, and every verse exists. An ʿăliyya may repeat the last
+with no gap or overlap, its range cell agrees with the next seder's start, its 'ăliyyoth
+cover it in order with no gap, and every verse exists. An 'ăliyya may repeat the last
 verse(s) of the one before (that's how a 3-verse minimum is met); one under 3 verses warns.
 """
 import json
@@ -67,16 +67,16 @@ def check():
                 errors.append(f"{where}: last seder ends {s['end']}, book ends {(vs[-1]['ch'], vs[-1]['v'])}")
             al = s["aliyot"]
             if len(al) != 7:
-                warnings.append(f"{where}: {len(al)} ʿăliyyoth")
+                warnings.append(f"{where}: {len(al)} 'ăliyyoth")
             pos = idx(s["start"])
             for k, (a, z) in enumerate(al, 1):
                 if idx(a) > pos or (k == 1 and idx(a) != pos):
-                    errors.append(f"{where}: ʿăliyya {k} starts {a}, expected {(vs[pos]['ch'], vs[pos]['v'])} or earlier")
+                    errors.append(f"{where}: 'ăliyya {k} starts {a}, expected {(vs[pos]['ch'], vs[pos]['v'])} or earlier")
                 if idx(z) - idx(a) + 1 < 3:
-                    warnings.append(f"{where}: ʿăliyya {k} ({a}–{z}) has {idx(z) - idx(a) + 1} verses")
+                    warnings.append(f"{where}: 'ăliyya {k} ({a}–{z}) has {idx(z) - idx(a) + 1} verses")
                 pos = max(pos, idx(z) + 1)
             if pos != idx(s["end"]) + 1:
-                errors.append(f"{where}: ʿăliyyoth end at {al[-1][1]}, seder ends {s['end']}")
+                errors.append(f"{where}: 'ăliyyoth end at {al[-1][1]}, seder ends {s['end']}")
     for w in warnings:
         print("warning", w)
     for e in errors:

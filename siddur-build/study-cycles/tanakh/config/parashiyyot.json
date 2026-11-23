@@ -1,5 +1,5 @@
 {
- "_doc": "The 54 parashiyyot in order. 'hebcal' = the name used by @hebcal/core and in inputs/hebcal/aliyot.json (matched by order and checked by name). 'hebrew' = display label, typed by hand (space where the name has a maqaf; deficient spellings). 'translit' = Michael's transliteration scheme (ḥ ṭ ṣ q w ʾ ʿ; rafe v gh dh kh f th; vocal sheva ĕ; ḥatafs ĕ/ă/ŏ; final qamats-he a), typed by hand. 'hebrew' is used in both plans; 'translit' only in plan 2.",
+ "_doc": "The 54 parashiyyot in order. 'hebcal' = the name used by @hebcal/core and in inputs/hebcal/aliyot.json (matched by order and checked by name). 'hebrew' = display label, typed by hand (space where the name has a maqaf; deficient spellings). 'translit' = Michael's transliteration scheme (ḥ ṭ ṣ q w ʾ '; rafe v gh dh kh f th; vocal sheva ĕ; ḥatafs ĕ/ă/ŏ; final qamats-he a), typed by hand. 'hebrew' is used in both plans; 'translit' only in plan 2.",
  "list": [
   {
    "hebcal": "Bereshit",
@@ -134,12 +134,12 @@
   {
    "hebcal": "Tazria",
    "hebrew": "תזריע",
-   "translit": "Tazriaʿ"
+   "translit": "Tazria'"
   },
   {
    "hebcal": "Metzora",
    "hebrew": "מצרע",
-   "translit": "Mĕṣoraʿ"
+   "translit": "Mĕṣora'"
   },
   {
    "hebcal": "Achrei Mot",
@@ -179,7 +179,7 @@
   {
    "hebcal": "Beha'alotcha",
    "hebrew": "בהעלתך",
-   "translit": "Bĕhaʿălothĕkha"
+   "translit": "Bĕha'ălothĕkha"
   },
   {
    "hebcal": "Sh'lach",
@@ -214,7 +214,7 @@
   {
    "hebcal": "Masei",
    "hebrew": "מסעי",
-   "translit": "Masʿe"
+   "translit": "Mas'e"
   },
   {
    "hebcal": "Devarim",
@@ -229,7 +229,7 @@
   {
    "hebcal": "Eikev",
    "hebrew": "עקב",
-   "translit": "ʿEqev"
+   "translit": "'Eqev"
   },
   {
    "hebcal": "Re'eh",

@@ -1,5 +1,5 @@
 {
-  "_comment": "Every tunable number and rule used by the pipeline. The text is Miqra according to the Masorah (src/textsource_mam.py); seder and ʿăliyya boundaries come from the site's EY table (../ey_table.py).",
+  "_comment": "Every tunable number and rule used by the pipeline. The text is Miqra according to the Masorah (src/textsource_mam.py); seder and 'ăliyya boundaries come from the site's EY table (../ey_table.py).",
   "text_source": "mam",
   "days_per_seder": 5,
   "day_names": [
@@ -16,7 +16,7 @@
     "chapter",
     "verse"
   ],
-  "_break_kind_precedence_comment": "A break after verse v is classified by the FIRST rule that applies: v carries a petuha mark; v carries a setuma mark; the next verse is an ʿăliyya start (not the seder's first ʿăliyya); v is the last verse of its chapter; otherwise 'verse' (mid-paragraph). The break after a seder's last verse is 'seder end' and costs nothing.",
+  "_break_kind_precedence_comment": "A break after verse v is classified by the FIRST rule that applies: v carries a petuha mark; v carries a setuma mark; the next verse is an 'ăliyya start (not the seder's first 'ăliyya); v is the last verse of its chapter; otherwise 'verse' (mid-paragraph). The break after a seder's last verse is 'seder end' and costs nothing.",
   "break_costs": {
     "petuha": 0,
     "setuma": 0,

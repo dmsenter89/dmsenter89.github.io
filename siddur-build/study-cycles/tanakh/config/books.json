@@ -1,5 +1,5 @@
 {
- "_doc": "Book order and display labels. 'osis' = WLC file name and OSIS book id. 'abbrev' = label used in reading references. 'hebrew' = label shown in the book column; the two halves of Sam/Kgs/Chr share one label and Neh is labelled עזרא because the Rambam counts ʿEzraʾ–Nĕḥemya as one book. Neviʾim/Ketuvim order follows the Rambam, Hilkhot Tefillin uMezuza wSefer Torah 7:15. The Rambam lists Tĕre ʿAsar as one book; the internal order of the Twelve used here is the standard one (he does not list it).",
+ "_doc": "Book order and display labels. 'osis' = WLC file name and OSIS book id. 'abbrev' = label used in reading references. 'hebrew' = label shown in the book column; the two halves of Sam/Kgs/Chr share one label and Neh is labelled עזרא because the Rambam counts 'Ezraʾ–Nĕḥemya as one book. Neviʾim/Ketuvim order follows the Rambam, Hilkhot Tefillin uMezuza wSefer Torah 7:15. The Rambam lists Tĕre 'Asar as one book; the internal order of the Twelve used here is the standard one (he does not list it).",
  "torah": [
   {
    "osis": "Gen",

@@ -1,4 +1,4 @@
-"""Step 1: parse the Torah (MAM), attach parasha and ʿaliyya boundaries, and give
+"""Step 1: parse the Torah (MAM), attach parasha and 'aliyya boundaries, and give
 every verse the cost of ending a reading after it.
 
 Writes: work/torah_verses.json
@@ -12,7 +12,7 @@ V = [dict(book=bk["osis"], **v) for bk in BOOKS["torah"] for v in parse_book(bk[
 n = len(V)
 idx = {(v["book"], v["ch"], v["v"]): i for i, v in enumerate(V)}
 
-# ʿaliyya ends (all entries, including maftir 'M') and parasha starts (ʿaliyya 1)
+# 'aliyya ends (all entries, including maftir 'M') and parasha starts ('aliyya 1)
 hebcal_to_osis = {b["hebcal"]: b["osis"] for b in BOOKS["torah"]}
 aliyah_end, parasha_start = set(), []
 for a in read_json(aliyot_path):

@@ -250,7 +250,7 @@
             {
               "when": "rosh-hodesh hol-hamoed-pesah hol-hamoed-sukkoth",
               "form": "full",
-              "label": "Roʾsh Ḥodhesh and Ḥol HamMoʿedh:",
+              "label": "Roʾsh Ḥodhesh and Ḥol HamMo'edh:",
               "hebrewLabel": "בראש חודש ובחול המועד:",
               "hebrew": "אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּֽיעַ וְיֵרָאֶה, וְיֵרָצֶה וְיִשָּׁמַע, וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ, זִכְרוֹן יְרוּשָׁלַֽיִם עִירָךְ, וְזִכְרוֹן מָשִֽׁיחַ בֶּן־דָּוִד עַבְדָּךְ, וְזִכְרוֹן כָּל־עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ, לִפְלֵיטָה, לְטוֹבָה, לְחֵן, לְחֶֽסֶד וּלְרַחֲמִים, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, בְּיוֹם",
               "translation": "Our God and God of our forefathers, may there rise and come, arrive and be seen, find favor and be heard, be recalled and be remembered before You our remembrance and the remembrance of our forefathers, the remembrance of Jerusalem, Your city, the remembrance of the Messiah, son of David, Your servant, and the remembrance of all Your people, the house of Israel — for deliverance, for good, for grace, for loving-kindness and compassion, for good life and for peace, on this day of",
@@ -268,7 +268,7 @@
             {
               "when": "hol-hamoed-pesah",
               "form": "full",
-              "label": "On Ḥol HamMoʿedh Pesaḥ:",
+              "label": "On Ḥol HamMo'edh Pesaḥ:",
               "hebrewLabel": "בחול המועד פסח:",
               "hebrew": "חַג הַמַּצּוֹת הַזֶּה, בְּיוֹם מִקְרָא קֹֽדֶשׁ הַזֶּה,",
               "translation": "the Festival of Maṣṣoth, on this day set apart,",
@@ -277,7 +277,7 @@
             {
               "when": "hol-hamoed-sukkoth",
               "form": "full",
-              "label": "On Ḥol HamMoʿedh Sukkoth:",
+              "label": "On Ḥol HamMo'edh Sukkoth:",
               "hebrewLabel": "בחול המועד סוכות:",
               "hebrew": "חַג הַסֻּכּוֹת הַזֶּה, בְּיוֹם מִקְרָא קֹֽדֶשׁ הַזֶּה,",
               "translation": "the Festival of Sukkoth, on this day set apart,",
@@ -302,7 +302,7 @@
             {
               "when": "hol-hamoed-pesah",
               "form": "short",
-              "label": "On Ḥol HamMoʿedh Pesaḥ, short form:",
+              "label": "On Ḥol HamMo'edh Pesaḥ, short form:",
               "hebrewLabel": "בחול המועד פסח, בקצרה:",
               "hebrew": "וְשַׂמְּחֵנוּ בְּיוֹם חַג הַמַּצּוֹת הַזֶּה.",
               "translation": "And gladden us on this day of the Festival of Maṣṣoth.",
@@ -311,7 +311,7 @@
             {
               "when": "hol-hamoed-sukkoth",
               "form": "short",
-              "label": "On Ḥol HamMoʿedh Sukkoth, short form:",
+              "label": "On Ḥol HamMo'edh Sukkoth, short form:",
               "hebrewLabel": "בחול המועד סוכות, בקצרה:",
               "hebrew": "וְשַׂמְּחֵנוּ בְּיוֹם חַג הַסֻּכּוֹת הַזֶּה.",
               "translation": "And gladden us on this day of the Festival of Sukkoth.",

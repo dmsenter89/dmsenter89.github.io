@@ -1,7 +1,7 @@
 """Shared tables and helpers for the five-day ʾEreṣ Yisraʾel seder cycle.
 
 Everything that more than one script needs lives here: paths, parameters,
-book list, seder and ʿăliyya tables, Hebrew numerals, the text-source
+book list, seder and 'ăliyya tables, Hebrew numerals, the text-source
 loader and the break classifier.
 """
 import importlib
@@ -78,7 +78,7 @@ def load_seder_starts():
 
 
 def load_aliyot():
-    """{book code: [[(chapter, verse) of each ʿăliyya start], ... one list per seder]}, from the EY table."""
+    """{book code: [[(chapter, verse) of each 'ăliyya start], ... one list per seder]}, from the EY table."""
     from ey_table import sedarim
     return {b: [[a for a, _ in s["aliyot"]] for s in rows] for b, rows in sedarim().items()}
 
@@ -99,16 +99,16 @@ def load_verses(source, book):
 
 
 def iter_sedarim(source):
-    """Yield (week, book, seder number, verses of the seder, set of ʿăliyya starts) in reading order.
+    """Yield (week, book, seder number, verses of the seder, set of 'ăliyya starts) in reading order.
 
-    The ʿăliyya set excludes each seder's first ʿăliyya (it is the seder start,
+    The 'ăliyya set excludes each seder's first 'ăliyya (it is the seder start,
     never an internal break).
     """
     starts, aliyot = load_seder_starts(), load_aliyot()
     week = 0
     for b in BOOK_CODES:
         if len(aliyot[b]) != len(starts[b]):
-            raise ValueError(f"{b}: {len(starts[b])} seder starts but {len(aliyot[b])} ʿăliyya lines")
+            raise ValueError(f"{b}: {len(starts[b])} seder starts but {len(aliyot[b])} 'ăliyya lines")
         verses = load_verses(source, b)
         idx = {(x["c"], x["v"]): i for i, x in enumerate(verses)}
         missing = [s for s in starts[b] if s not in idx]

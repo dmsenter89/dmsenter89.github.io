@@ -4,7 +4,7 @@
     verses('Gen')  ->  [{ch, v, words, mark, first, last, text}, ...]
 
   words  written words (kĕthiv), split on spaces and maqaf (MAM's implicit maqaf included)
-  mark   'P' / 'S' / '' : the last {פ}/{ס} in the verse, even mid-verse (pisqa bĕʾemṣaʿ
+  mark   'P' / 'S' / '' : the last {פ}/{ס} in the verse, even mid-verse (pisqa bĕʾemṣa'
          pasuq counts as a break after the whole verse)
   text   the verse as read (qere), with niqqud and no te'amim, as a list of words;
   first  its opening four words, last  its closing three. The Divine Name is normalized later, in build_site.py.

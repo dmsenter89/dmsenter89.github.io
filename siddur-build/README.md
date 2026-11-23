@@ -190,8 +190,8 @@ over the content tree.
 
 ## Seasonal parts
 
-Insertions that belong *inside* a paragraph on certain days (Yaʿăleh
-Wĕyavoʾ in Rĕṣeh, ʿAl HanNissim in Modim, the Ten Days endings) don't get
+Insertions that belong *inside* a paragraph on certain days (Ya'ăleh
+Wĕyavoʾ in Rĕṣeh, 'Al HanNissim in Modim, the Ten Days endings) don't get
 their own item. The `text` item carries `parts` instead of
 `hebrew`/`translation`: consecutive pieces of one paragraph, each with its
 own `hebrew`, `translation` and (generated) `translit`. A part may add:
@@ -200,9 +200,9 @@ own `hebrew`, `translation` and (generated) `translit`. A part may add:
   `hol-hamoed-pesah`, `hol-hamoed-sukkoth`, `hanukka`, `purim`, `ten-days`),
   or `!occasion` for the everyday wording that occasion replaces (e.g.
   `הָאֵל הַקָּדוֹשׁ` is `!ten-days`, `הַמֶּלֶךְ הַקָּדוֹשׁ` is `ten-days`).
-- `form`: `full` or `short`. The Full ʿĂmidha shows `full` parts; the
+- `form`: `full` or `short`. The Full 'Ămidha shows `full` parts; the
   Abbreviated and Hăvinenu options show `short` ones (Rabbi Abadi's one-line
-  Yaʿăleh Wĕyavoʾ and ʿAl HanNissim). With no `amidah-middle` toggle on the
+  Ya'ăleh Wĕyavoʾ and 'Al HanNissim). With no `amidah-middle` toggle on the
   page, `full`.
 - `label` / `hebrewLabel`: shown only when every addition is on show.
 
@@ -210,16 +210,16 @@ own `hebrew`, `translation` and (generated) `translit`. A part may add:
 shows the parts that fit, tints them, and puts a "Today: …" line and an
 "All additions" button under the display toggle. An evening service reads
 the next Hebrew day from noon on: pages with `evening: true` in front
-matter ('Arvith), or Shabbath's `-arvith` toggle option. Ḥol HamMoʿedh uses
+matter ('Arvith), or Shabbath's `-arvith` toggle option. Ḥol HamMo'edh uses
 the Land of Israel's days; the extra Diaspora Yom Ṭov day is on the Yom Ṭov
 page, which suppresses those parts. With no script every part shows,
 labeled, with a dashed underline.
 
 An `include` may carry `suppress`, a list of occasions whose parts never
-show in that splice: Musaf's and the Yom Ṭov page's Rĕṣeh have no Yaʿăleh
+show in that splice: Musaf's and the Yom Ṭov page's Rĕṣeh have no Ya'ăleh
 Wĕyavoʾ.
 
-Not yet covered: ʿĂnenu for fast days and Naḥem for Tishʿa BĕʾAv.
+Not yet covered: 'Ănenu for fast days and Naḥem for Tish'a BĕʾAv.
 
 ## Divine Name
 
@@ -529,6 +529,9 @@ labels) use the site's technical transliteration scheme, the same one
 `generate.mjs` produces, capitalized as English: Qiddush, Shabbath, Minḥa,
 rĕvi'ith, Shulḥan 'Arukh, Sĕ'udha Shĕlishith — not Kiddush, Shabbat, Mincha.
 Ids, file names and URLs stay plain ASCII (`kiddush-leil-shabbat`).
+Ayin is a plain apostrophe and aleph is ʾ, as `generate.mjs` writes them:
+Shavu'oth, 'Ăvodha, Yĕhoshua', but Roʾsh, Qĕriʾath. Don't use ʿ for ayin
+(the one exception is the Arabic letter name ʿayn on the Pronunciation page).
 
 The title רִבִּי of a Talmudic sage is "Ribbi" (two ḥiriqs, as we pronounce
 it) — Ribbi Ḥănanya ben 'Ăqashya, Ribbi Yĕhudha. Later and modern rabbis are
