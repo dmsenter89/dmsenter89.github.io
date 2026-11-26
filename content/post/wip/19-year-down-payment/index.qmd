@@ -1,0 +1,236 @@
+---
+title: "Checking the Math on the 19-Year Down Payment Claim"
+author: "Michael Senter"
+description: "Various social media posts claim a young worker needs 19 years to save a down payment. Fix the income, the price, and the savings math, and it's down to a few years."
+summary: "Various social media posts claim a young worker needs 19 years to save a down payment. Fix the income, the price, and the savings math, and it's down to a few years."
+tags: ["housing", "mortgage", "simulation", "census", "opinion", "r", "ggplot2", "economics", "misinformation"]
+math: false   # dollar amounts throughout; do not load KaTeX
+format:
+  hugo-md:
+    fig-format: png
+    fig-dpi: 200
+    fig-width: 7
+    fig-height: 4.2
+execute:
+  echo: false
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    fig.path: ""   # figures go in the bundle root; Hugo ignores *_files/ dirs
+# Render with `just qmd content/post/wip/19-year-down-payment/index.qmd`,
+# which also moves the OJS runtime out of index_files/ (ignored by Hugo).
+---
+
+```{r}
+#| label: setup
+library(ggplot2)
+
+# ---- Inputs: update these before publishing ---------------------------------
+# 30-year fixed rate: pulled live from FRED (MORTGAGE30US) at render time,
+# falling back to the last value checked by hand.
+fallback_rate <- 7.28; fallback_date <- as.Date("2026-10-01")
+fred <- tryCatch(
+  read.csv("https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US"),
+  error = function(e) NULL)
+if (!is.null(fred) && nrow(fred) > 0) {
+  fred <- fred[!is.na(suppressWarnings(as.numeric(fred[[2]]))), ]
+  rate      <- as.numeric(tail(fred[[2]], 1))
+  rate_date <- as.Date(tail(fred[[1]], 1))
+} else {
+  rate <- fallback_rate; rate_date <- fallback_date
+}
+
+inc_video   <- 45000    # the video's starting salary
+price_video <- 430000   # the video's home price
+save_video  <- 0.10     # the video's savings rate ($4,500 / $45,000)
+inc_hh      <- 94880    # median household income, householder 25-34, 2025 (Census H-10) -- verify
+inc_ftb     <- 94400    # NAR 2025 median first-time buyer household income
+starter     <- 192514   # Zillow typical starter home, Mar 2025
+median_sale <- 431078   # Redfin median sale price, Mar 2025 -- consider a 2026 figure
+ftb_down    <- 0.09     # NAR 2026 median first-time buyer down payment
+
+tax_rate <- 0.0091      # effective property tax, share of price per year
+ins_year <- 2405        # homeowners insurance, $/year (ICE 2025 average)
+mi_rate  <- 0.0055      # mortgage insurance, share of loan per year, under 20% down
+
+accent <- "#2a6fdb"
+grey   <- "grey45"
+theme_set(theme_minimal(base_size = 12) +
+            theme(panel.grid.minor = element_blank(),
+                  plot.title.position = "plot",
+                  plot.title = element_text(face = "plain", size = 13),
+                  plot.subtitle = element_text(colour = "grey35"),
+                  legend.position = "top", legend.justification = "left"))
+
+dollar <- function(x, round_to = 1) scales::dollar(round(x / round_to) * round_to)
+
+# ---- Qualification: the largest price whose PITI fits under a housing ratio --
+pmt_factor <- function(rate_pct, years = 30) {
+  r <- rate_pct / 100 / 12
+  r / (1 - (1 + r)^(-12 * years))
+}
+max_price <- function(income, ratio, down, rate_pct = rate) {
+  budget <- income / 12 * ratio - ins_year / 12
+  per_dollar <- (1 - down) * pmt_factor(rate_pct) + tax_rate / 12 +
+    ifelse(down < 0.20, (1 - down) * mi_rate / 12, 0)
+  budget / per_dollar
+}
+
+lo_price <- max_price(inc_video, 0.28, 0.10)   # single $45K earner, conventional
+hi_price <- max_price(inc_hh,    0.31, 0.035)  # median young household, FHA
+hh_conv  <- max_price(inc_hh,    0.28, 0.10)
+
+# The video's loosest case: 50% DTI, no other debt, FHA 3.5% down
+budget_50 <- inc_video / 12 * 0.50
+pi_video  <- price_video * (1 - 0.035) * pmt_factor(rate)
+```
+
+## Hook
+
+Housing prices are a big concern to most people, particularly in the post-COVID era. Mortgage rates spent most of the 2010s between 3.5% and 5%, then [hit a record low of 2.65% in January 2021](https://consumerfinance.gov/data-research/research-reports/data-spotlight-the-impact-of-changing-mortgage-interest-rates). Since 2022 they have climbed sharply, [peaking at 7.79% in October 2023 and mostly staying between 6% and 7% since](https://www.fox19.com/bankrate-article/2026/07/23/mortgage-rate-history-1972-2026/). For years now I've been seeing articles and various takes claiming that it is becoming increasingly unaffordable for young professionals to purchase a home, unlike decades ago. Recently, someone shared a specific video with me along these lines and I felt I should do the StatsGuy thing and look at it directly.
+
+So before we begin, here are the specific claims being made in the short: assuming a home price of $430,000 on a $45,000 starting salary requires an $86,000 down payment, and it will then take 19 years of saving for the young professional to purchase their first home. As evidence of this calculation, the video states that [the median first-time buyer in 1992 was 28](https://www.resiclubanalytics.com/p/nar-says-the-median-first-time-homebuyer-hit-40-methodology-check), while [today they're 40](https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40). Note that the video cited no sources, so I looked these up myself. So far for the video. While I'm using this video as my hook into this post, it's not making a unique claim. I've seen it repeated in several different places, with mild variations: [19 years to save a down payment in South Florida](https://www.pressreader.com/usa/sun-sentinel-palm-beach-edition/20190612/281496457792671), [19 years in Chicago and 43 in Los Angeles](https://www.cnbc.com/2019/06/17/how-long-it-would-take-to-save-to-buy-a-home-in-10-major-us-cities.html), [22 years of full-time work for a young Ontarian](https://toronto.ctvnews.ca/ontario-millennials-need-to-save-for-over-20-years-for-down-payment-on-a-home-report-1.6179803), and most recently [over 20 years in eight U.S. metros](https://finance.yahoo.com/news/8-us-locations-where-saving-151705749.html).
+
+## Who buys, and on what income?
+
+Let's start with the most obvious problem: given a $45,000 salary you will not be able to obtain a mortgage for a $430,000 home. The rule of thumb for home shoppers is to target approximately 2-3x annual income as the upper limit of what they can afford. That's due to the debt-to-income requirements of lenders. [A conventional loan is typically held to 28% of income on housing servicing, and an FHA mortgage raises that to 31%](https://www.foxbusiness.com/markets/the-28-36-rule-how-it-affects-your-mortgage-approval). Housing servicing includes your mortgage cost, escrow requirements for property taxes and homeowners insurance (plus any HOA dues), as well as mortgage insurance where required. These are guidelines rather than hard caps, so automated underwriting can approve borrowers somewhat above them. These values are a maximum assuming no other debts. In addition to this price requirement, a lender will also have [overall debt-to-income limits, typically somewhere in the 36-50% range](https://www.mortgagedaily.com/mortgages/types/fha-loan/28-36-rule-why-lenders-approve-dti-well-above-it/). So our $45,000 a year worker can't afford a mortgage on a $430,000 property in the first place. Even under the loosest rules, a 50% DTI with no other debt, $45,000 allows about `r dollar(budget_50)` a month for housing. Principal and interest alone on `r dollar(price_video * 0.965, 1000)` (3.5% down on $430,000) at [the current `r sprintf("%.2f%%", rate)` average rate](https://fred.stlouisfed.org/series/MORTGAGE30US) (as of `r format(rate_date, "%B %e, %Y")`) is about `r dollar(pi_video, 10)`. They will need to purchase a simpler home.
+
+Ok, so at first that might sound even more demotivating -- even if I save 19 years, I can't buy a home! Bravely onward to the second issue: who is actually buying homes? Is it really a single worker making $45,000 annually? In truth, homes are bought by households, and most buyers buy as couples: [61% of all buyers in NAR's 2025 survey were married couples, and about 6 in 10 first-time buyers bought with a partner](https://nar.realtor/infographics/a-snapshot-of-todays-home-buyers). So what did our typical young professional's household make? In 2025, [the median household headed by someone aged 25 to 34 earned `r dollar(inc_hh)`](https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-households.html). NAR's survey of actual first-time buyers puts [their median household income at `r dollar(inc_ftb)`](https://www.builderonline.com/?p=169891). Two different sources, nearly the same answer, and more than double the video's $45,000.
+
+Given the above values, we see that we should be looking for homes in the `r dollar(lo_price, 5000)`-`r dollar(hi_price, 5000)` range, depending on the specific income. Here's a simple calculator to help you get a feel for these values. Move the sliders to your own situation.
+
+```{r}
+#| label: ojs-defaults
+#| results: asis
+# ojs_define() output doesn't survive the hugo-md format, so hand the
+# calculator its defaults as a JSON script tag that the OJS cell reads.
+d <- c(rate = rate, income = inc_hh, tax = tax_rate * 100, ins = ins_year,
+       mi = mi_rate * 100, starter = starter, median_sale = median_sale)
+cat('<script type="application/json" id="calc-defaults">{',
+    paste0('"', names(d), '": ', d, collapse = ", "), '}</script>\n', sep = "")
+```
+
+```{ojs}
+//| echo: false
+defaults = JSON.parse(document.getElementById("calc-defaults").textContent)
+viewof income = Inputs.range([20000, 250000], {value: defaults.income, step: 1000, label: "Income, $/yr"})
+viewof ratePct = Inputs.range([3, 10], {value: defaults.rate, step: 0.01, label: "Rate, %"})
+viewof downPct = Inputs.range([0, 20], {value: 10, step: 0.5, label: "Down, %"})
+viewof taxPct = Inputs.range([0.2, 2.5], {value: defaults.tax, step: 0.01, label: "Prop. tax, %/yr"})
+viewof ins = Inputs.range([500, 6000], {value: defaults.ins, step: 5, label: "Insurance, $/yr"})
+viewof ratio = Inputs.radio(new Map([["28% (conventional)", 0.28], ["31% (FHA)", 0.31]]), {value: 0.28, label: "Payment limit"})
+```
+
+```{ojs}
+//| echo: false
+calc = {
+  const r = ratePct / 100 / 12, n = 360;
+  const factor = r / (1 - Math.pow(1 + r, -n));
+  const d = downPct / 100;
+  const budget = income / 12 * ratio - ins / 12;
+  const perDollar = (1 - d) * factor + taxPct / 100 / 12 + (d < 0.2 ? (1 - d) * defaults.mi / 100 / 12 : 0);
+  const price = Math.max(0, budget / perDollar);
+  return {price, down: price * d, payment: income / 12 * ratio};
+}
+fmt = x => "$" + Math.round(x / 1000).toLocaleString("en-US") + "K"
+md`**Maximum price: ${fmt(calc.price)}** (about ${(calc.price / income).toFixed(1)}x income), with ${fmt(calc.down)} down and a monthly housing payment of about $${Math.round(calc.payment).toLocaleString("en-US")}. For comparison, the typical starter home is ${fmt(defaults.starter)} and the median sale price is ${fmt(defaults.median_sale)}.`
+```
+
+## Is the sales price what the video claims?
+
+At this stage our median household income is about `r dollar(inc_hh, 1000)` and that can afford up to about `r dollar(hh_conv, 5000)`-`r dollar(hi_price, 5000)` in house. But according to the video's narrative, the median house costs over $400,000 ([Redfin's median sale price was `r dollar(median_sale)` in March 2025](https://www.businessinsider.nl/5-years-ago-only-85-us-cities-had-starter-homes-that-cost-at-least-1-million-now-there-are-233)), so it's totally unaffordable! Isn't the problem worse now?
+
+No. The $400,000 is a median purchase price of all homes. That's the wrong sampling population! It lumps first-time and repeat buyers together, and looks at all housing stock. Repeat buyers are older and can utilize existing home equity and higher incomes to qualify for and buy more expensive homes. What we actually are interested in is the housing market for first-time home buyers, that is, the "starter home" market. This should make sense intuitively. If you want to know how affordable cars are for young adults, we look at say used Honda Civics, not new BMWs. The same principle applies to homes. Based on Zillow data, the "starter home" market is roughly the bottom third of the housing market. At a median price of less than $200,000 ([`r dollar(starter)` nationally in March 2025](https://zillow.mediaroom.com/2025-04-24-In-233-U-S-cities,-even-a-starter-home-costs-1-million)) that is eminently affordable for young professionals.
+
+## How much do you need to save, and how long does it take?
+
+```{r}
+#| label: simulate
+set.seed(20261126)
+# Monthly simulation of savers: contributions are a share of income, income
+# gets a raise every 12 months, the balance earns a return, and the target
+# (down payment share x price) grows with home prices. Time = first month the
+# balance reaches the target.
+sim_years <- function(n, inc0, price0, down, s = 0.10,
+                      vehicle = c("none", "hysa", "index"),
+                      raises = TRUE, hpg = 0.04, max_years = 30) {
+  vehicle <- match.arg(vehicle)
+  inc <- rep(inc0, n); price <- rep(price0, n); bal <- rep(0, n)
+  t <- rep(NA_real_, n)
+  for (m in seq_len(max_years * 12)) {
+    r <- switch(vehicle,
+      none  = rep(0, n),
+      hysa  = rep(0.04 / 12, n),
+      index = exp(rnorm(n, log(1.07) / 12 - 0.15^2 / 24, 0.15 / sqrt(12))) - 1)
+    bal   <- bal * (1 + r) + s * inc / 12
+    price <- price * (1 + hpg)^(1 / 12)
+    hit <- is.na(t) & bal >= down * price
+    t[hit] <- m / 12
+    # nominal raises: ~4% real (BLS NLSY, late 20s) + ~2.5% inflation, noisy
+    if (raises && m %% 12 == 0) inc <- inc * (1 + pmax(rnorm(n, 0.065, 0.03), -0.05))
+  }
+  t
+}
+
+n <- 5000
+scen <- list(
+  "The video: $45K, $430K, 20% down, no raises or interest" =
+    sim_years(1, inc_video, price_video, 0.20, save_video, "none", raises = FALSE, hpg = 0),
+  "Same target, with raises, rising prices, savings account" =
+    sim_years(n, inc_video, price_video, 0.20, save_video, "hysa"),
+  "Young household, starter home, 20% down, savings account" =
+    sim_years(n, inc_hh, starter, 0.20, save_video, "hysa"),
+  "Young household, starter home, 20% down, index fund" =
+    sim_years(n, inc_hh, starter, 0.20, save_video, "index"),
+  "Young household, starter home, 9% down, savings account" =
+    sim_years(n, inc_hh, starter, ftb_down, save_video, "hysa"))
+
+med <- sapply(scen, median, na.rm = TRUE)
+yrs <- function(x) sprintf("%.1f", x)
+
+surv <- do.call(rbind, lapply(names(scen), function(nm) {
+  grid <- seq(0, 21, by = 1 / 12)
+  data.frame(scenario = nm, years = grid,
+             still = sapply(grid, function(g) mean(is.na(scen[[nm]]) | scen[[nm]] > g)))
+}))
+surv$scenario <- factor(surv$scenario, levels = names(scen))
+```
+
+So far so good. We have corrected our income and home prices to be more accurate now. Given those new values, how long do we have to save? The video I was sent, and many articles, assume a 20% down payment. They also simply divide the amount needed by the amount saved. Both are flawed and don't reflect real world practices.
+
+First, saving the same fixed amount with no interest involved isn't typically how people save. Sure, we can pitch an ETF, but there's a risk of loss involved there that you might not accept for the short term of finding a home. But even with more moderate savings, some interest is involved. Further, the amount of money you have available to save may not be fixed. Young workers experience healthy annual wage growth, with [BLS longitudinal data showing inflation-adjusted hourly pay growing about 6.5% a year from ages 22 to 25 and about 4% a year from 26 to 30](https://www.bls.gov/news.release/history/nlsoy_08252006.txt), so it's reasonable to increase your savings annually as your disposable income grows. Here are some simulations of wage growth and savings showing how many years you need to actually save, keeping the video's 20% down payment assumption.
+
+```{r}
+#| label: fig-still-saving
+#| fig-height: 4.6
+#| fig-cap: "Share of 5,000 simulated savers who haven't yet reached the down payment. Each saves 10% of income; raises average 6.5% a year; home prices grow 4% a year; a savings account earns 4%, an index fund 7% with 15% volatility."
+pal <- c(grey, "grey70", accent, "#7aa6ee", "#0b3d91")
+ggplot(surv, aes(years, still, colour = scenario)) +
+  geom_step(linewidth = 1) +
+  scale_colour_manual(values = pal, name = NULL) +
+  scale_y_continuous(labels = scales::percent) +
+  scale_x_continuous(breaks = seq(0, 20, 4)) +
+  guides(colour = guide_legend(ncol = 1)) +
+  labs(title = paste0("Matched to the right income and price, saving 20% takes about ",
+                      round(med[3]), " years, not ", round(med[1])),
+       x = "Years of saving", y = "Still saving")
+```
+
+That's already much better. One thing in the videos defense is that raises and interest alone don't drastically change the values, but it is a completeness issue. With rising home prices, a $45,000 earner chasing 20% of a $430,000 house still needs about `r yrs(med[2])` years. The big change comes from using the right income and the right house. But here's the final good news, which makes buying a home even more affordable: you don't actually need 20% down. That's the cutoff of when lenders typically require mortgage insurance on conventional loans (FHA loans carry it regardless). Minimal down payments can be as low as 0% for eligible buyers (VA and USDA loans), but typically will be in the 3-10% range, with [the median first-time buyer putting down 9%](https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40). That also drastically reduces the time to purchase for a young professional.
+
+Given all these corrections, we're down to a median of about `r yrs(med[5])` years of required savings, as opposed to 19.
+
+## Where it really is harder
+
+That's not to say that it's the easiest time in American history to buy a house. There is a genuine increase in down payment cost: [in 1981 a 20% down payment represented about 10.5 months of median household income, compared to 13.8 months these days](https://griffinfunding.com/blog/mortgage/1981-mortgage-rates-vs-today/). Mortgage principal and interest represent about 38% of income, compared to only 23% in 2020 when mortgage rates were at historic lows. Griffin Funding had [a nice chart of household spending on mortgage costs over the years](https://griffinfunding.com/blog/mortgage/1981-mortgage-rates-vs-today/) that is well worth a look.
+
+The other thing to keep in mind is that prices vary considerably by geography. A home buyer in San Antonio for example [requires a mere 1.3 years of saving compared to San Francisco with 36.5 years](https://www.axios.com/local/san-antonio/2026/06/30/san-antonio-real-estate-down-payment-amount). Why certain housing markets are so hard to afford is an interesting story of its own. For one approach to this problem, check out Bryan Caplan's [*Build, Baby, Build*](https://www.cato.org/books/build-baby-build).
+
+What about first-time buyers being 40? That number is not made up: it's NAR's survey median. But it comes from a mail survey with roughly a 3.5% response rate, and data from actual mortgages tell a very different story. [The Mortgage Bankers Association, using the federal National Mortgage Database, puts the median first-time buyer at 32 in 2025, and the analytics firm Cotality has it essentially flat at 32 since 2014](https://www.scotsmanguide.com/news/mba-nar-spar-over-typical-first-time-homebuyer-age/). First purchases have drifted later, from the late 20s a few decades ago to the early 30s, but that's a modest shift, not a jump to middle age. Interestingly, the drift at first glance seems to match drifts towards later family formation.
+
+## Close
+
+So where does the feeling that homeownership is out of reach, or that the "American dream is dying," come from? Part of it is real costs, as above. But in my estimation, a lot of it is due to a mismatch between expectations and what is typical in society. For example, [college students expect to earn about $80,000 a year after graduation when the actual average starting salary is about $56,000](https://www.staffingindustry.com/news/global-daily-news/us-college-students-overestimate-starting-salaries). The video that sparked this post makes the same mistake with housing: it compares an entry-level salary to the median sale price, a number driven by older buyers trading up with equity, instead of to the starter home a young household actually buys.
+
+Run the numbers on the typical case and the picture changes: a young household earning around `r dollar(inc_hh, 5000)`, a starter home around `r dollar(starter, 10000)`, a down payment of 3.5-10%, savings that grow with raises and earn some interest. That's years, not decades. If I were talking to a 22-year-old, I'd tell them not to despair. Nostalgia is real. But so is the increase in quality of life and steady human progress. Don't let social media deceive you or paint a picture darker than reality.

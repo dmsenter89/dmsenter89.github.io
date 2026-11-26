@@ -89,6 +89,28 @@ dev-phone:
 build:
     hugo --gc --minify
 
+# Quarto writes its Observable JS runtime to index_files/libs/, which Hugo's
+# ignoreFiles drops (any path ending in _files). This renders the post, moves
+# the runtime to ojs/ in the bundle root, and points index.md at the new spot.
+# Posts without {ojs} cells come out unchanged.
+# Render a .qmd post to index.md (e.g. just qmd content/post/wip/slug/index.qmd)
+qmd file:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    dir="$(dirname "{{ file }}")"
+    quarto render "{{ file }}"
+    if [ -d "$dir/index_files/libs/quarto-ojs" ]; then
+        rm -rf "$dir/ojs"
+        mkdir -p "$dir/ojs"
+        mv "$dir/index_files/libs/quarto-ojs" "$dir/ojs/"
+        sed -i.bak \
+            -e 's#index_files/libs/quarto-ojs/#ojs/quarto-ojs/#g' \
+            -e 's#window\._ojs\.paths\.runtimeToDoc = "[^"]*";#window._ojs.paths.runtimeToDoc = "../..";#' \
+            "$dir/index.md"
+        rm -f "$dir/index.md.bak"
+    fi
+    rm -rf "$dir/index_files"
+
 # Pull in the latest release of the PaperMod theme (a Hugo Module)
 update-theme:
     hugo mod get -u github.com/adityatelange/hugo-PaperMod
