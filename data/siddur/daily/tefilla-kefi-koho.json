@@ -1,0 +1,177 @@
+{
+  "title": "Tĕfilla Kĕfi Koḥo",
+  "sections": [
+    {
+      "id": "before-you-daven",
+      "title": "Before You Daven",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "kefi-koho-obligation",
+          "hebrew": "מצות עשה להתפלל בכל יום, שנאמר ״ועבדתם את ה׳ אלהיכם״; מפי השמועה למדו שעבודה זו היא תפלה. ואין מנין התפלות מן התורה, ולא משנה התפלה הזאת מן התורה, ואין לתפלה זמן קבוע מן התורה; לפיכך גם נשים חייבות בתפלה. אלא חיוב מצוה זו כך הוא, שיהא אדם מתפלל ומתחנן בכל יום, ומגיד שבחו של הקדוש ברוך הוא, ואחר כך שואל צרכיו, ואחר כך נותן שבח והודיה לה׳ על הטובה שהשפיע לו, כל אחד כפי כחו (רמב״ם, הלכות תפלה א:א–ב). ואם היה טרוד ודחוק, או שקצרה לשונו, מתפלל שלש ראשונות וברכה אחת מעין כל האמצעיות ושלש אחרונות, ויצא ידי חובתו (שם ב:ב). לפיכך הדחוק בזמנו יקצר ואל יבטל; וטוב מעט תחנונים בכוונה מהרבות בלא כוונה (שו״ע או״ח א:ד). והנוסחאות שלהלן מן הקצרה אל השלמה; יבחר אדם הארוכה שיכול לאמרה בדעת מיושבת.",
+          "translation": "It is a positive miṣwa to pray every day, as it says, \"Serve Adhonay your God\" (Shĕmoth 23:25); received tradition teaches that this service is prayer. The number of prayers is not from the Torah, the wording of this prayer is not from the Torah, and prayer has no fixed time by Torah law; so women are obligated in prayer too. Rather, the obligation is this: every day a person prays and pleads, tells the praise of the Holy One, blessed be He, then asks for his needs, then gives praise and thanks to Adhonay for the good He has given him, each according to his ability (Rambam, Tĕfilla 1:1–2). Someone harried and pressed for time, or who is not fluent, says the first three bĕrakhoth, one bĕrakha summarizing all the middle ones, and the last three, and he has fulfilled his obligation (ibid. 2:2). So someone short on time should go shorter, not skip. And a few words said with intent are better than many said without it (Maran, ʾOraḥ Ḥayyim 1:4). The versions below run from shortest to fullest; choose the longest one you can say with a settled mind."
+        },
+        {
+          "type": "rubric",
+          "id": "kefi-koho-five-things",
+          "hebrew": "חמשה דברים מעכבין את התפלה: טהרת הידים, וכסוי הערוה, וטהרת מקום התפלה, ודברים החופזים אותו, וכוונת הלב (רמב״ם, הלכות תפלה ד:א). כיצד? רוחץ ידיו במים עד הפרק (שם ד:ב), בכלי ומכח נותן, כנטילת ידים לאכילה (הלכות ברכות ו:ב, ו:ו); ואם אין לו מים, מקנח ידיו בצרור או בעפר או בקורה (הלכות תפלה ד:ב); מכסה ערותו (שם ד:ז); מרחיק מצואה ומי רגלים וריח רע (שם ד:ח); אם היה צריך לנקביו, לא יתפלל (שם ד:י); ומפנה לבו מכל המחשבות, ויראה עצמו כאלו הוא עומד לפני השכינה (שם ד:טז). ואם כוון לבו בברכה ראשונה, שוב אינו צריך לחזור (שם י:א). ואין כל פרטי הדינים האלה מעכבין בדיעבד, אלא עיקר כל אחד מהם (יד פשוטה, פתיחה לפרק ד; ועיין פירוש הרב קאפח שם, ד:א).",
+          "translation": "Five things hold back a prayer: clean hands, a covered body, a clean place, not being pressed by bodily needs, and an attentive heart (Rambam, Tĕfilla 4:1). In practice: wash your hands with water up to the wrist (ibid. 4:2), poured from a vessel by a person, as when washing for bread (Hilkhoth Bĕrakhoth 6:2, 6:6). If there is no water, wipe them clean on a stone, earth or wood (Tĕfilla 4:2). Be dressed (ibid. 4:7). Keep away from filth, urine and bad smells (ibid. 4:8). Don't pray while you need the restroom (ibid. 4:10). Clear your mind of other thoughts and see yourself as standing before the Shĕkhina (ibid. 4:16). If you had intent in the first bĕrakha, you don't need to repeat (ibid. 10:1). Not every detail of these laws holds back a prayer after the fact; only the core of each one does (Yad Pashuṭa, introduction to ch. 4; see also R. Qafiḥ's commentary there, 4:1)."
+        },
+        {
+          "type": "rubric",
+          "id": "kefi-koho-hirsch",
+          "hebrew": "״התפלל״ מן ״פלל״, לשון משפט: המתפלל דן את עצמו, ומכניס אמת ה׳ בכל צדדי חייו. וכל שאדם נוטה פחות לתפלה, צורך התפלה גדול יותר (רש״ר הירש, פירושו לבראשית כ:ז).",
+          "translation": "<em>Hithpallel</em> comes from <em>palal</em>, to judge. Someone who prays is judging himself, bringing God's truth into every part of his life. And the less inclined you are to pray, the more you need to (Rav Hirsch on Bĕreshith 20:7)."
+        },
+        {
+          "type": "rubric",
+          "id": "kefi-koho-memorization",
+          "hebrew": "וכל אחת מאלו קצרה דיה ללמדה בעל פה. והיודעה בעל פה אינו צריך לסדור, ועיניו פנויות להעצם, ודעתו פנויה לכוונה.",
+          "translation": "Each of these is short enough to learn by heart. Once you know one, you don't need a book, your eyes are free to close, and your mind is free for what the words mean."
+        }
+      ]
+    },
+    {
+      "id": "tefillah-ketzarah",
+      "title": "Tĕfilla Qĕṣara",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "tefillah-ketzarah-note",
+          "hebrew": "היה מהלך במקום סכנה כגון במקום גדודי חיות ולסטים והגיע זמן התפלה, מתפלל ברכה אחת. ומתפלל אותה כשהוא מהלך בדרך. ואם יכול לעמוד עומד. וכשהוא מגיע לישוב ותתקרר דעתו חוזר ומתפלל תפלה כתקנה תשע עשרה ברכות.",
+          "translation": "If you are traveling through a dangerous place — somewhere with packs of wild animals or bandits, say — and the time for the service arrives, you say a single bĕrakha, and you say it as you walk along. If you are able to stand still, stand. Then, once you reach a settled place and your mind is at ease, go back and pray the full service as it was instituted, all nineteen bĕrakhoth. (Rambam, Tĕfilla 4:19; codified in Shulḥan 'Arukh / Moram, ʾOraḥ Ḥayyim 110:3)"
+        },
+        {
+          "type": "text",
+          "id": "tefillah-ketzarah-text",
+          "hebrew": "צָרְכֵי עַמְּךָ יִשְׂרָאֵל מְרֻבִּין וְדַעְתָּם קְצָרָה. יְהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ, שֶׁתִּתֵּן לְכָל אֶחָד וְאֶחָד כְּדֵי פַּרְנָסָתוֹ, וּלְכָל גְּוִיָּה וּגְוִיָּה דֵּי מַחֲסוֹרָהּ, וְהַטּוֹב בְּעֵינֶיךָ עֲשֵׂה. בָּרוּךְ אַתָּה יְיָ, שׁוֹמֵעַ תְּפִלָּה.",
+          "translation": "The needs of Your people Israel are many, and their understanding is short. May it be Your will, Adhonay our God, to give to each and every one enough for his sustenance, and to every body all that it lacks; and do what is good in Your eyes. Blessed are You, Adhonay, who hears prayer.",
+          "translit": "ṣarĕkhe 'ammĕkha yisraʾel mĕrubbin wĕdha'tam qĕṣara. yĕhi raṣon millĕfanekha Adhonay ʾĕlohenu, shettitten lĕkhol ʾeḥadh wĕʾeḥadh kĕdhe parnasatho, ulĕkhal gĕwiyya ughĕwiyya de maḥăsorah, wĕhaṭṭov bĕ'enekha 'ăseh. barukh ʾatta Adhonay, shomea' tĕfilla."
+        }
+      ]
+    },
+    {
+      "id": "tefillat-meein-shemoneh-esreh",
+      "title": "Tĕfillath Me'en Shĕmoneh 'Esreh",
+      "items": [
+        {
+          "type": "rubric",
+          "id": "meein-shemoneh-esreh-note",
+          "hebrew": "ברכה אחת זו כוללת שבח, בקשה והודיה, ובה יוצאים ידי חובת תפלה מן התורה. בנוסח הגניזה, הלשון על פי דוגמה מנוסח ארץ ישראל שנמצאה בגניזת קהיר, והותאמה לנוסח הבבלי. ובנוסח הביננו, במקום האמצעיות אומרים ״הביננו״, שתקן שמואל מעין כל האמצעיות (ברכות כט.; רמב״ם, הלכות תפלה ב:ג). ואין ברכה זו נמצאת במנהג הבבלי. וכתב המגן אברהם שמן התורה די בפעם אחת ביום ובכל נוסח שירצה, ולכן נהגו רוב נשים לומר בבוקר איזו בקשה, ואפשר שגם חכמים לא חייבום יותר (מגן אברהם, או״ח קו:ב).",
+          "translation": "This single bĕrakha contains praise, request and thanks, so it fulfills the Torah obligation of tĕfilla. In the Geniza version, the wording follows a Nosaḥ Ereṣ Yisraʾel example from the Cairo Geniza, fitted to the Bavli tradition. In the Hăvinenu version, the middle is Hăvinenu, which Shĕmuʾel composed as a summary of all the middle bĕrakhoth (Bĕrakhoth 29a; Rambam, Tĕfilla 2:3). Neither version appears in the Bavli liturgy. Magen Avraham writes that by Torah law once a day suffices, in any wording one chooses. That is why most women say some request in the morning, and perhaps the Sages did not obligate them further (Magen Avraham, ʾOraḥ Ḥayyim 106:2)."
+        },
+        {
+          "type": "toggle",
+          "id": "meein-middle",
+          "options": [
+            {
+              "id": "geniza",
+              "label": "Geniza",
+              "items": [
+                {
+                  "type": "text",
+                  "id": "meein-shemoneh-esreh-text",
+                  "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵאלֹהֵי יַעֲקֹב, הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וּמְחַיֶּה מֵתִים אַתָּה, וְאַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, וְחָנֵּנוּ מֵאִתְּךָ דָּעַת [במוצאי שבת ויום טוב: לְהַבְדִּיל בֵּין קֹדֶשׁ לְחֹל], וְהַחֲזִירֵנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶיךָ, וּסְלַח לָנוּ אָבִינוּ כִּי חָטָאנוּ, וּגְאָלֵנוּ גְּאֻלָּה שְׁלֵמָה לְמַעַן שְׁמֶךָ, וּרְפָאֵנוּ מִכָּל תַּחֲלוּאֵינוּ, וּבָרֵךְ שְׁנָתֵנוּ [בימות הגשמים: וְתֵן טַל וּמָטָר לִבְרָכָה], וְקַבְּצֵנוּ יַחַד מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ לְאַרְצֵנוּ, וּבְחֶסֶד וּבְרַחֲמִים תִּשְׁפְּטֵנוּ, וְאוֹיְבֶיךָ מְהֵרָה יִכָּרֵתוּ, וְשִׂים חֶלְקֵנוּ עִם הַצַּדִּיקִים, וּבְנֵה אֶת יְרוּשָׁלַיִם עִירְךָ, וְאֶת צֶמַח דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִיחַ, וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים, וּשְׁמַע תְּפִלָּתֵנוּ, וְנוֹדֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶךָ, וְשִׂים שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ. בָּרוּךְ אַתָּה יְיָ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.",
+                  "translation": "Blessed are You, Adhonay, our God and God of our forefathers, God of Abraham, God of Isaac, and God of Jacob; the great, the mighty and the awesome God, God Most High, who bestows good kindnesses, the Maker of all. You give life to the dead; You are holy and Your name is holy. Graciously grant us knowledge from Yourself [at the close of Shabbath and yom ṭov: to distinguish between the holy and the ordinary]; restore us to Your presence in whole-hearted return; forgive us, our Father, for we have erred; redeem us with a full redemption for Your name's sake; heal us of all our ailments; bless our year [in the rainy season: and give dew and rain for a blessing]; gather us together from the four corners of the earth to our own land; judge us in loving-kindness and compassion; may Your enemies be swiftly cut off; set our portion with the righteous; build Jerusalem, Your city; soon make the branch of David, Your servant, spring forth; let our eyes behold Your return to Zion in compassion; and hear our prayer. We will thank You and tell Your praise. Grant peace upon us and upon all Israel, Your people. Blessed are You, Adhonay, who blesses His people Israel with peace.",
+                  "translit": "barukh ʾatta Adhonay, ʾĕlohenu weʾlohe ʾăvothenu, ʾĕlohe ʾavraham, ʾĕlohe yiṣḥaq, weʾlohe ya'ăqov, haʾel haggadhol haggibbor wĕhannoraʾ, ʾel 'elyon, gomel ḥăsadhim ṭovim, qoneh hakkol, umĕḥayyeh methim ʾatta, wĕʾatta qadhosh wĕshimkha qadhosh, wĕḥannenu meʾittĕkha da'ath [at the close of Shabbath and yom ṭov: lĕhavdil ben qodhesh lĕḥol], wĕhaḥăzirenu bithshuva shĕlema lĕfanekha, usĕlaḥ lanu ʾavinu ki ḥaṭaʾnu, ughĕʾalenu gĕʾulla shĕlema lĕma'an shĕmekha, urĕfaʾenu mikkol taḥăluʾenu, uvarekh shĕnathenu [in the rainy season: wĕthen ṭal umaṭar livrakha], wĕqabbĕṣenu yaḥadh meʾarba' kanfoth haʾareṣ lĕʾarṣenu, uvĕḥesedh uvĕraḥămim tishpĕṭenu, wĕʾoyĕvekha mĕhera yikkarethu, wĕsim ḥelqenu 'īm haṣṣaddiqim, uvĕneh ʾeth yĕrushalayim 'irĕkha, wĕʾeth ṣemaḥ dawīdh 'avdĕkha mĕhera thaṣmiaḥ, wĕtheḥĕzena 'enenu bĕshuvĕkha lĕṣiyyon bĕraḥămim, ushĕma' tĕfillathenu, wĕnodheh lĕkha unĕsapper tĕhillathekha, wĕsim shalom 'alenu wĕ'al kol yisraʾel 'ammekha. barukh ʾatta Adhonay, hammĕvarekh ʾeth 'ammo yisraʾel bashshalom."
+                }
+              ]
+            },
+            {
+              "id": "havinenu",
+              "label": "Hăvinenu",
+              "items": [
+                {
+                  "type": "text",
+                  "id": "meein-shemoneh-esreh-havinenu-text",
+                  "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵאלֹהֵי יַעֲקֹב, הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וּמְחַיֶּה מֵתִים אַתָּה, וְאַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ. הֲבִינֵנוּ יְיָ אֱלֹהֵינוּ [במוצאי שבת ויום טוב: בֵּין קֹדֶשׁ לְחֹל] לָדַעַת דְּרָכֶיךָ, וּמוֹל אֶת לְבָבֵנוּ לְיִרְאָתֶךָ. תִּסְלַח לָנוּ לִהְיוֹת גְּאוּלִים. וְרַחֲקֵנוּ מִמַּכְאוֹב, וְדַשְּׁנֵנוּ בִּנְאוֹת אַרְצֶךָ, [בימות הגשמים: וְתֵן טַל וּמָטָר,] וּנְפוּצִים מֵאַרְבַּע תְּקַבֵּץ, וְהַתּוֹעִים בְּדַעְתְּךָ יִשָּׁפֵטוּ, וְעַל הָרְשָׁעִים תָּנִיף יָדֶךָ, וְיִשְׂמְחוּ צַדִּיקִים בְּבִנְיַן עִירָךְ וּבְתִקּוּן הֵיכָלָךְ, וּבִצְמִיחַת קֶרֶן לְדָוִד עַבְדָּךְ, וּבַעֲרִיכַת נֵר לְבֶן יִשַׁי מְשִׁיחָךְ. טֶרֶם נִקְרָא וְאַתָּה תַעֲנֶה, וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים, וְנוֹדֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶךָ, וְשִׂים שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ. בָּרוּךְ אַתָּה יְיָ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.",
+                  "translation": "Blessed are You, Adhonay, our God and God of our forefathers, God of Abraham, God of Isaac, and God of Jacob; the great, the mighty and the awesome God, God Most High, who bestows good kindnesses, the Maker of all. You give life to the dead; You are holy and Your name is holy. Give us understanding, Adhonay our God, [at the close of Shabbath and yom ṭov: between the holy and the ordinary,] to know Your ways, and circumcise our hearts to fear You. Forgive us, that we may be redeemed. Keep us far from pain, and make us flourish in the pastures of Your land; [in the rainy season: and give dew and rain;] gather the scattered from the four corners; let those who stray be judged by Your will; and raise Your hand against the wicked. Let the righteous rejoice in the building of Your city and the restoring of Your Temple, in the springing forth of a horn for David, Your servant, and in the setting of a lamp for the son of Jesse, Your anointed. Before we call, You will answer; and let our eyes behold Your return to Zion in compassion. We will thank You and tell Your praise. Grant peace upon us and upon all Israel, Your people. Blessed are You, Adhonay, who blesses His people Israel with peace.",
+                  "translit": "barukh ʾatta Adhonay, ʾĕlohenu weʾlohe ʾăvothenu, ʾĕlohe ʾavraham, ʾĕlohe yiṣḥaq, weʾlohe ya'ăqov, haʾel haggadhol haggibbor wĕhannoraʾ, ʾel 'elyon, gomel ḥăsadhim ṭovim, qoneh hakkol, umĕḥayyeh methim ʾatta, wĕʾatta qadhosh wĕshimkha qadhosh. hăvinenu Adhonay ʾĕlohenu [at the close of Shabbath and yom ṭov: ben qodhesh lĕḥol] ladha'ath dĕrakhekha, umol ʾeth lĕvavenu lĕyirʾathekha. tislaḥ lanu lihyoth gĕʾulim. wĕraḥăqenu mimmakhʾov, wĕdhashshĕnenu binʾoth ʾarṣekha, [in the rainy season: wĕthen ṭal umaṭar,] unĕfuṣim meʾarba' tĕqabbeṣ, wĕhatto'im bĕdha'tĕkha yishshafeṭu, wĕ'al harĕsha'im tanif yadhekha, wĕyismĕḥu ṣaddiqim bĕvinyan 'irakh uvĕthiqqun hekhalakh, uviṣmiḥath qeren lĕdhawīdh 'avdakh, uva'ărikhath ner lĕven yishay mĕshiḥakh. ṭerem niqraʾ wĕʾatta tha'ăneh, wĕtheḥĕzena 'enenu bĕshuvĕkha lĕṣiyyon bĕraḥămim, wĕnodheh lĕkha unĕsapper tĕhillathekha, wĕsim shalom 'alenu wĕ'al kol yisraʾel 'ammekha. barukh ʾatta Adhonay, hammĕvarekh ʾeth 'ammo yisraʾel bashshalom."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-amidah",
+      "title": "Abbreviated 'Ămidha",
+      "items": [
+        {
+          "type": "include",
+          "ref": "shared/amidah-weekday",
+          "sectionId": "weekday-amidah",
+          "itemIds": [
+            "amidah-open",
+            "avot",
+            "gevurot-open",
+            "gevurot-season",
+            "gevurot-close",
+            "kedushat-hashem"
+          ]
+        },
+        {
+          "type": "toggle",
+          "id": "amidah-middle",
+          "options": [
+            {
+              "id": "abbreviated",
+              "label": "Abbreviated",
+              "items": [
+                {
+                  "type": "include",
+                  "ref": "shared/amidah-weekday",
+                  "sectionId": "weekday-amidah",
+                  "itemIds": [
+                    "abbreviated-daat",
+                    "abbreviated-daat-havdalah",
+                    "abbreviated-daat-close",
+                    "abbreviated-teshuva",
+                    "abbreviated-selicha",
+                    "abbreviated-geula",
+                    "abbreviated-refuah",
+                    "abbreviated-birkat-hashanim-season",
+                    "abbreviated-kibbutz-galuyot",
+                    "abbreviated-din",
+                    "abbreviated-birkat-haminim",
+                    "abbreviated-al-hatzaddikim",
+                    "abbreviated-boneh-yerushalayim",
+                    "abbreviated-tzemach-david",
+                    "abbreviated-shomea-tefilah"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "havinenu",
+              "label": "Hăvinenu",
+              "items": [
+                {
+                  "type": "include",
+                  "ref": "shared/amidah-weekday",
+                  "sectionId": "weekday-amidah",
+                  "itemIds": [
+                    "havinenu-note",
+                    "havinenu"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "include",
+          "ref": "shared/amidah-weekday",
+          "sectionId": "weekday-amidah",
+          "itemIds": [
+            "avodah",
+            "modim",
+            "sim-shalom",
+            "yihyu-leratzon"
+          ]
+        }
+      ]
+    }
+  ]
+}
