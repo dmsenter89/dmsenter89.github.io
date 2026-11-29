@@ -21,6 +21,8 @@ export const LABEL_MAP = {
   "בסעדת נשואין:": "at a wedding meal:",
   "בשבת:": "on Shabbath:",
   "ביום טוב:": "on yom ṭov:",
+  "במוצאי שבת ויום טוב:": "at the close of Shabbath and yom ṭov:",
+  "בימות הגשמים:": "in the rainy season:",
 };
 
 // @@-delimited ASCII placeholders (not e.g. null bytes) so this file stays
