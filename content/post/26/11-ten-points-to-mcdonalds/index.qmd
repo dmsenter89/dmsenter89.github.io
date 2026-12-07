@@ -1,6 +1,7 @@
 ---
 title: "Ten Points to McDonald's: Gamifying a Band Class's Medication Adherence"
 date: 2026-11-17
+lastmod: 2026-12-07
 draft: false
 author: "Michael Senter"
 description: "A band director's medication game, a negative binomial, a product of 14 probabilities, and a Jeffreys prior: how long until the class earns its McDonald's?"
@@ -375,3 +376,60 @@ knitr::kable(data.frame(
 The spread is my assumption, but it barely matters here. With a tighter Beta ($a + b = 20$) or a looser one ($a + b = 5$), the chance of a meal in a given year for a Swedish-like class stays between `r pct(min(sens), 1)` and `r pct(max(sens), 1)`. Without the reset, a Swedish-like class would eventually win after a median of 3 to 6 years. With it, those near-misses just evaporate each June.
 
 The product of 14 adherences is merciless. A class that averages `r pct(res[1, "mean"])`, a better-than-typical teenage result, all says yes on about `r pct(res[1, "mean"]^N)` of days. This class is earning points roughly `r round(theta_hat / res[1, "mean"]^N)` times as often. Either the game is working, these kids were already unusually adherent, or some of the yeses are hopeful. Whatever the reason, the director wrote a bet they should almost never lose, and they're about to lose it. Look at those kids go!
+
+## Update: they did it!
+
+```{r}
+#| label: update-setup
+k_final <- 10   # final points
+n_final <- 32   # meeting on which the 10th point landed
+
+# Jeffreys posterior at the finish line. The data now stop at the 10th point
+# (negative binomial), but the kernel is the same as the binomial, so the
+# conjugate update is unchanged.
+a_final <- 0.5 + k_final
+b_final <- 0.5 + n_final - k_final
+pbar_final   <- qbeta(c(0.025, 0.5, 0.975), a_final, b_final)^(1 / N)
+pbar_hat_fin <- (k_final / n_final)^(1 / N)
+
+# How surprising was the finish, judged from where we stood at k/n above?
+m_used       <- n_final - n            # meetings it took to get the last points
+p_streak     <- p_done_by(m_used)      # P(finish within that many meetings)
+p_streak_1   <- p_done_by(m_used + 1)  # ... or one meeting slower
+p90_final    <- 1 - pbeta(0.9^N,  a_final, b_final)
+```
+
+The class earned its tenth point during Thanksgiving week, on meeting `r n_final`. Going from `r k` points after `r n` meetings, they needed `r r_left` more all-yes days and got them within the next `r m_used` meetings. Our forecast above gave that only a `r pct(p_streak)` chance, and about `r pct(p_streak_1)` even with one extra meeting to spare.
+
+Because the game stops at the tenth point, the final data are a negative binomial count rather than a binomial one. As noted above, the likelihood kernel is the same, so the Jeffreys posterior is simply Beta(`r a_final`, `r b_final`). That puts the class's geometric-mean adherence at `r pct(pbar_final[2], 1)`, with a 95% interval of `r pct(pbar_final[1], 1)`–`r pct(pbar_final[3], 1)` (maximum likelihood: `r pct(pbar_hat_fin, 1)`). The chance that it's above 90% is now `r pct(p90_final)`.
+
+```{r}
+#| label: fig-update
+#| fig-cap: "Jeffreys posterior on per-student adherence before and after the final streak."
+xs <- seq(0.80, 0.98, by = 0.0005)
+dens_pbar <- function(x, a, b) dbeta(x^N, a, b) * N * x^(N - 1)
+d7 <- rbind(
+  data.frame(p = xs, d = dens_pbar(xs, a_post,  b_post),
+             when = paste0("Before: ", k, " points in ", n, " meetings")),
+  data.frame(p = xs, d = dens_pbar(xs, a_final, b_final),
+             when = paste0("Final: ", k_final, " points in ", n_final, " meetings")))
+d7$when <- factor(d7$when, levels = unique(d7$when))
+ggplot(d7, aes(p, d, colour = when, linetype = when)) +
+  geom_line(linewidth = 1.1) +
+  scale_colour_manual(values = c(grey, accent)) +
+  scale_linetype_manual(values = c("dashed", "solid")) +
+  scale_x_continuous(labels = scales::percent) +
+  geom_vline(xintercept = 0.9, linetype = "dotted", colour = grey) +
+  labs(title = paste0("A ", pct(p_streak), " finish: ", r_left, " points in ", m_used, " meetings"),
+       subtitle = paste0("Estimated adherence rose from ", pct(pbar_q[2]), " to ",
+                         pct(pbar_final[2]), "; ", pct(p90_final), " chance it's above 90%"),
+       x = "Per-student adherence (geometric mean, θ^(1/14))", y = NULL,
+       colour = NULL, linetype = NULL)
+```
+
+A `r pct(p_streak)` event isn't impossible. Something that unlikely happens all the time when you look at enough classes. But it's also a gentle hint that the model's constant-θ assumption doesn't hold. Two stories fit the streak:
+
+- **The game worked best when it mattered most.** With the meal in sight, kids (and parents) may have been extra careful about morning meds. That's the goal-gradient effect, and it's exactly what the director hoped for.
+- **The yeses got easier to say.** The group-contingency caveat bites hardest at 9 points: nobody wants to be the one kid who costs the class its McDonald's right before break.
+
+The data can't tell these apart, and honestly, I'm happy to give the kids the benefit of the doubt. Enjoy the fries!

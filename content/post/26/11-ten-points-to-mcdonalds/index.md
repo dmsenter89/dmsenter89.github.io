@@ -1,6 +1,7 @@
 ---
 title: 'Ten Points to McDonald''s: Gamifying a Band Class''s Medication Adherence'
 date: 2026-11-17T00:00:00.000Z
+lastmod: 2026-12-07T00:00:00.000Z
 draft: false
 author: Michael Senter
 description: >-
@@ -184,3 +185,19 @@ Table 1
 The spread is my assumption, but it barely matters here. With a tighter Beta ($a + b = 20$) or a looser one ($a + b = 5$), the chance of a meal in a given year for a Swedish-like class stays between 1.9% and 2.4%. Without the reset, a Swedish-like class would eventually win after a median of 3 to 6 years. With it, those near-misses just evaporate each June.
 
 The product of 14 adherences is merciless. A class that averages 78%, a better-than-typical teenage result, all says yes on about 3% of days. This class is earning points roughly 8 times as often. Either the game is working, these kids were already unusually adherent, or some of the yeses are hopeful. Whatever the reason, the director wrote a bet they should almost never lose, and they're about to lose it. Look at those kids go!
+
+## Update: they did it!
+
+The class earned its tenth point during Thanksgiving week, on meeting 32. Going from 7 points after 28 meetings, they needed 3 more all-yes days and got them within the next 4 meetings. Our forecast above gave that only a 7% chance, and about 13% even with one extra meeting to spare.
+
+Because the game stops at the tenth point, the final data are a negative binomial count rather than a binomial one. As noted above, the likelihood kernel is the same, so the Jeffreys posterior is simply Beta(10.5, 22.5). That puts the class's geometric-mean adherence at 92.1%, with a 95% interval of 88.2%--94.9% (maximum likelihood: 92.0%). The chance that it's above 90% is now 87%.
+
+<img src="fig-update-1.png" id="fig-update"
+alt="Figure 7: Jeffreys posterior on per-student adherence before and after the final streak." />
+
+A 7% event isn't impossible. Something that unlikely happens all the time when you look at enough classes. But it's also a gentle hint that the model's constant-θ assumption doesn't hold. Two stories fit the streak:
+
+- **The game worked best when it mattered most.** With the meal in sight, kids (and parents) may have been extra careful about morning meds. That's the goal-gradient effect, and it's exactly what the director hoped for.
+- **The yeses got easier to say.** The group-contingency caveat bites hardest at 9 points: nobody wants to be the one kid who costs the class its McDonald's right before break.
+
+The data can't tell these apart, and honestly, I'm happy to give the kids the benefit of the doubt. Enjoy the fries!
