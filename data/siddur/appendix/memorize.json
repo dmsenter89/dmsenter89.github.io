@@ -159,6 +159,79 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Shabbath",
+      "passages": [
+        {
+          "id": "shabbat-core",
+          "title": "Shabbath 'Ămidha: shared core",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/shabbat-core",
+              "sectionId": "shabbat-core"
+            }
+          ]
+        },
+        {
+          "id": "shabbat-arvith",
+          "title": "Shabbath 'Ămidha: 'Arvith, with Wayĕkhullu",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shabbat/tefilah",
+              "sectionId": "amidah",
+              "itemIds": [
+                "arvith-varying"
+              ]
+            },
+            {
+              "type": "include",
+              "ref": "shared/shabbat-core",
+              "sectionId": "shabbat-core"
+            }
+          ],
+          "cues": [
+            "atta-qiddashta",
+            "atta-qiddashta",
+            "atta-qiddashta",
+            "atta-qiddashta",
+            "wayekhullu",
+            "wayekhullu",
+            "wayekhullu",
+            "wayekhullu",
+            "wayekhullu",
+            "wayekhullu",
+            "shabbat-core",
+            "shabbat-core",
+            "shabbat-core",
+            "shabbat-core",
+            "shabbat-core",
+            "shabbat-core",
+            "shabbat-core"
+          ]
+        },
+        {
+          "id": "shabbat-ey",
+          "title": "Shabbath 'Ămidha: ʾEreṣ Yisraʾel version",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shabbat/tefilah",
+              "sectionId": "amidah",
+              "itemIds": [
+                "amidah-ey-varying"
+              ]
+            },
+            {
+              "type": "include",
+              "ref": "shared/shabbat-core",
+              "sectionId": "shabbat-core"
+            }
+          ]
+        }
+      ]
     }
   ],
   "cues": {
@@ -276,6 +349,26 @@
       "he": "חתימה",
       "tr": "ḥăthima",
       "en": "Closing blessing"
+    },
+    "amidah-ey-varying": {
+      "he": "הנח לעמך",
+      "tr": "hanaḥ lĕ'ammĕkha",
+      "en": "Opening"
+    },
+    "shabbat-core": {
+      "he": "רצה נא במנוחתנו",
+      "tr": "rĕṣeh naʾ bimnuḥathenu",
+      "en": "Shared core"
+    },
+    "atta-qiddashta": {
+      "he": "אתה קדשת",
+      "tr": "ʾatta qiddashta",
+      "en": "Opening"
+    },
+    "wayekhullu": {
+      "he": "ויכלו",
+      "tr": "wayĕkhullu",
+      "en": "The seventh day"
     }
   }
 }

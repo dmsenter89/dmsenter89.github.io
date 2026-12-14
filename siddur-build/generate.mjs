@@ -59,8 +59,12 @@ function transliterateAroundPunctuation(text) {
     .join("");
 }
 
+// The Torah writes "hiʾ" as הִוא (a standing qĕre); the library reads the waw
+// ("hīwʾ"), so give it the spelling that is pronounced. `hebrew` is untouched.
+const HI_QERE = /(ה[\u0591-\u05AF]*\u05B4[\u0591-\u05AF]*)ו(?=א)/g;
+
 function transliterateWithDivineName(hebrew) {
-  const labelShielded = shieldLabels(hebrew);
+  const labelShielded = shieldLabels(hebrew.replace(HI_QERE, "$1י"));
   const punctuationShielded = shieldPunctuation(labelShielded);
   const shielded = shieldDivineName(punctuationShielded);
   const rendered = transliterateAroundPunctuation(shielded);
