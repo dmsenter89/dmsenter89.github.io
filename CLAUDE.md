@@ -149,6 +149,10 @@ along with the items and shows up twice. A link to a toggle radio's id
 preselects that toggle option. When adding Yom Ṭov, add a pill to the
 existing rows rather than a new row. Details in `siddur-build/README.md`.
 
+A ` | ` in prayer text is a phrase break for Appendix > Learn by Heart, not a
+typo: keep the Hebrew and English counts equal or the build fails. Passages
+are listed in `data/siddur/appendix/memorize.json`.
+
 Printing is print CSS, not PDFs. Every chapter page prints by default on
 half-letter (5.5×8.5in, the size of a small siddur): running header, page
 numbers, laid out by whichever display options are on (`@page` in

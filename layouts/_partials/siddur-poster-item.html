@@ -11,5 +11,5 @@
 {{- else if eq $i.type "rubric" }}
 <p class="tp-rubric">{{ if eq $m "he" }}{{ $i.hebrew }}{{ else }}{{ $i.translation }}{{ end }}</p>
 {{- else if eq $i.type "text" }}
-<p class="tp-text">{{ index $i (index (dict "he" "hebrew" "tr" "translit" "en" "translation") $m) }}</p>
+<p class="tp-text">{{ replace (index $i (index (dict "he" "hebrew" "tr" "translit" "en" "translation") $m)) " |" "" }}</p>
 {{- end }}

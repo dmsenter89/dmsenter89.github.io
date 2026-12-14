@@ -1,0 +1,281 @@
+{
+  "groups": [
+    {
+      "title": "Shĕma'",
+      "passages": [
+        {
+          "id": "shema-first",
+          "title": "Shĕma': first paragraph",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/shema",
+              "sectionId": "shema-paragraph-1"
+            }
+          ]
+        },
+        {
+          "id": "shema-all",
+          "title": "Shĕma': all three paragraphs",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/shema",
+              "sectionId": "shema-paragraph-1"
+            },
+            {
+              "type": "include",
+              "ref": "shared/shema",
+              "sectionId": "shema-paragraph-2"
+            },
+            {
+              "type": "include",
+              "ref": "shared/shema",
+              "sectionId": "shema-paragraph-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Weekday 'Ămidha",
+      "passages": [
+        {
+          "id": "amidah-avot",
+          "title": "'Ămidha: first bĕrakha",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/amidah-weekday",
+              "sectionId": "weekday-amidah",
+              "itemIds": [
+                "amidah-open",
+                "avot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "amidah-first-three",
+          "title": "'Ămidha: first three bĕrakhoth",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/amidah-weekday",
+              "sectionId": "weekday-amidah",
+              "itemIds": [
+                "amidah-open",
+                "avot",
+                "gevurot-open",
+                "gevurot-season",
+                "gevurot-close",
+                "kedushat-hashem"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "amidah-last-three",
+          "title": "'Ămidha: last three bĕrakhoth",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/amidah-weekday",
+              "sectionId": "weekday-amidah",
+              "itemIds": [
+                "avodah",
+                "modim",
+                "sim-shalom",
+                "yihyu-leratzon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "havinenu",
+          "title": "Hăvinenu",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shared/amidah-weekday",
+              "sectionId": "weekday-amidah",
+              "itemIds": [
+                "havinenu"
+              ]
+            }
+          ],
+          "cues": [
+            "daat",
+            "teshuva",
+            "selicha geula",
+            "refuah",
+            "shanim",
+            "kibbutz",
+            "din",
+            "minim",
+            "tzaddikim yerushalayim",
+            "david",
+            "david",
+            "tefilah",
+            "hatima"
+          ]
+        },
+        {
+          "id": "meein-havinenu",
+          "title": "Me'en Shĕmoneh 'Esreh with Hăvinenu",
+          "items": [
+            {
+              "type": "include",
+              "ref": "daily/tefilla-kefi-koho",
+              "sectionId": "tefillat-meein-shemoneh-esreh",
+              "itemIds": [
+                "meein-shemoneh-esreh-havinenu-text"
+              ]
+            }
+          ],
+          "cues": [
+            "avot",
+            "avot",
+            "avot",
+            "avot",
+            "gevurot-open",
+            "kedushat-hashem",
+            "daat",
+            "teshuva",
+            "selicha geula",
+            "refuah",
+            "shanim",
+            "kibbutz",
+            "din",
+            "minim",
+            "tzaddikim yerushalayim",
+            "david",
+            "david",
+            "tefilah",
+            "avodah",
+            "modim",
+            "sim-shalom",
+            "hatima"
+          ]
+        }
+      ]
+    }
+  ],
+  "cues": {
+    "shema-verse": {
+      "he": "שמע",
+      "tr": "shĕma'",
+      "en": "First paragraph"
+    },
+    "vehaya": {
+      "he": "והיה אם שמע",
+      "tr": "wĕhaya ʾim shamoa'",
+      "en": "Second paragraph"
+    },
+    "vayomer": {
+      "he": "ויאמר",
+      "tr": "wayyoʾmer",
+      "en": "Third paragraph"
+    },
+    "avot": {
+      "he": "אבות",
+      "tr": "ʾavoth",
+      "en": "Forefathers"
+    },
+    "gevurot-open": {
+      "he": "גבורות",
+      "tr": "gĕvuroth",
+      "en": "Power"
+    },
+    "kedushat-hashem": {
+      "he": "קדושת השם",
+      "tr": "qĕdhushshath hashshem",
+      "en": "Holiness of the Name"
+    },
+    "daat": {
+      "he": "אתה חונן",
+      "tr": "ʾatta ḥonen",
+      "en": "Understanding"
+    },
+    "teshuva": {
+      "he": "השיבנו",
+      "tr": "hăshivenu",
+      "en": "Return"
+    },
+    "selicha": {
+      "he": "סלח לנו",
+      "tr": "sĕlaḥ lanu",
+      "en": "Forgiveness"
+    },
+    "geula": {
+      "he": "ראה נא בענינו",
+      "tr": "rĕʾeh naʾ vĕ'onyenu",
+      "en": "Redemption"
+    },
+    "refuah": {
+      "he": "רפאנו",
+      "tr": "rĕfaʾenu",
+      "en": "Healing"
+    },
+    "shanim": {
+      "he": "ברכת השנים",
+      "tr": "birkath hashshanim",
+      "en": "The year's produce"
+    },
+    "kibbutz": {
+      "he": "תקע בשופר",
+      "tr": "tĕqa' bĕshofar",
+      "en": "Ingathering"
+    },
+    "din": {
+      "he": "השיבה שופטינו",
+      "tr": "hashiva shofĕṭenu",
+      "en": "Justice"
+    },
+    "minim": {
+      "he": "למינים ולמלשינים",
+      "tr": "lamminim wĕlammalshinim",
+      "en": "Against the wicked"
+    },
+    "tzaddikim": {
+      "he": "על הצדיקים",
+      "tr": "'al haṣṣaddiqim",
+      "en": "The righteous"
+    },
+    "yerushalayim": {
+      "he": "תשכון",
+      "tr": "tishkon",
+      "en": "Jerusalem"
+    },
+    "david": {
+      "he": "את צמח דוד",
+      "tr": "ʾeth ṣemaḥ dawīdh",
+      "en": "Kingship of David"
+    },
+    "tefilah": {
+      "he": "שמע קולנו",
+      "tr": "shĕma' qolenu",
+      "en": "Hearing prayer"
+    },
+    "avodah": {
+      "he": "רצה",
+      "tr": "rĕṣeh",
+      "en": "Temple service"
+    },
+    "modim": {
+      "he": "מודים",
+      "tr": "modhim",
+      "en": "Thanksgiving"
+    },
+    "sim-shalom": {
+      "he": "שים שלום",
+      "tr": "sim shalom",
+      "en": "Peace"
+    },
+    "hatima": {
+      "he": "חתימה",
+      "tr": "ḥăthima",
+      "en": "Closing blessing"
+    }
+  }
+}

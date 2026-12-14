@@ -21,16 +21,42 @@
         {
           "type": "text",
           "id": "baruch-shem",
-          "hebrew": "בָּרוּךְ שֵּׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד׃",
+          "hebrew": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד׃",
           "translation": "Blessed is the name of His glorious kingdom, forever and ever.",
           "translit": "barukh shem kĕvodh malkhutho lĕ'olam wa'edh."
         },
         {
           "type": "text",
           "id": "veahavta",
-          "hebrew": "וְאָ֣הַבְתָּ֔ אֵ֖ת יְיָ֣ אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃ וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃",
-          "translation": "You shall love Adhonay your God with all your heart, with all your soul, and with all your might. And these words, which I command you today, shall be upon your heart. You shall teach them to your children, and speak of them when you sit in your house and when you walk along the way, when you lie down and when you rise. You shall bind them as a sign upon your hand, and they shall be an emblem between your eyes. And you shall write them upon the doorposts of your house and upon your gates.",
-          "translit": "wĕʾahavta ʾeth Adhonay ʾĕlohekha bĕkhol-lĕvavĕkha uvĕkhol-nafshĕkha uvĕkhol-mĕʾodhekha. wĕhayu haddĕvarim haʾelleh ʾăsher ʾanokhi mĕṣawwĕkha hayyom 'al-lĕvavekha. wĕshinnantam lĕvanekha wĕdhibbarta bam bĕshivtĕkha bĕvethekha uvĕlekhtĕkha vadderekh uvĕshokhbĕkha uvĕqumekha. uqĕshartam lĕʾoth 'al-yadhekha wĕhayu lĕṭoṭafoth ben 'enekha. ukhĕthavtam 'al-mĕzuzoth bethekha uvish'arekha."
+          "hebrew": "וְאָ֣הַבְתָּ֔ אֵ֖ת יְיָ֣ אֱלֹהֶ֑יךָ | בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ | וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ | וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם | בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ | וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ | וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ | וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃ | וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃",
+          "translation": "You shall love Adhonay your God | with all your heart, with all your soul, and with all your might. | And these words, which I command you today, shall be upon your heart. | You shall teach them to your children, and speak of them | when you sit in your house and when you walk along the way, | when you lie down and when you rise. | You shall bind them as a sign upon your hand, | and they shall be an emblem between your eyes. | And you shall write them upon the doorposts of your house and upon your gates.",
+          "translit": "wĕʾahavta ʾeth Adhonay ʾĕlohekha | bĕkhol-lĕvavĕkha uvĕkhol-nafshĕkha uvĕkhol-mĕʾodhekha. | wĕhayu haddĕvarim haʾelleh ʾăsher ʾanokhi mĕṣawwĕkha hayyom 'al-lĕvavekha. | wĕshinnantam lĕvanekha wĕdhibbarta bam | bĕshivtĕkha bĕvethekha uvĕlekhtĕkha vadderekh | uvĕshokhbĕkha uvĕqumekha. | uqĕshartam lĕʾoth 'al-yadhekha | wĕhayu lĕṭoṭafoth ben 'enekha. | ukhĕthavtam 'al-mĕzuzoth bethekha uvish'arekha."
+        }
+      ]
+    },
+    {
+      "id": "shema-paragraph-2",
+      "title": "פרשה שניה",
+      "items": [
+        {
+          "type": "text",
+          "id": "vehaya",
+          "hebrew": "וְהָיָ֗ה אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י | אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם | לְאַהֲבָ֞ה אֶת־יְיָ֤ אֱלֹֽהֵיכֶם֙ | וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃ | וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ | וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִירֹֽשְׁךָ֖ וְיִצְהָרֶֽךָ׃ | וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ | וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃ | הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם | וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃ | וְחָרָ֨ה אַף־יְיָ֜ בָּכֶ֗ם | וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר | וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ | וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה | מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְיָ֖ נֹתֵ֥ן לָכֶֽם׃ | וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם | וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם | וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃ | וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם | בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ | וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ | וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ | לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם | עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְיָ֛ לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם | כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃",
+          "translation": "And it shall be, if you truly listen to My commandments, | which I command you today, | to love Adhonay your God | and to serve Him with all your heart and with all your soul, | that I will give the rain of your land in its season, the early rain and the late rain, | and you shall gather in your grain, your wine and your oil. | And I will give grass in your field for your cattle, | and you shall eat and be satisfied. | Take care, lest your heart be led astray, | and you turn aside and serve other gods and bow down to them. | Then the anger of Adhonay will burn against you, | and He will shut the heavens, and there will be no rain, | and the ground will not yield its produce; | and you will quickly perish | from the good land that Adhonay is giving you. | So you shall set these words of Mine upon your heart and upon your soul; | you shall bind them as a sign upon your hand, | and they shall be an emblem between your eyes. | You shall teach them to your children, to speak of them | when you sit in your house and when you walk along the way, | when you lie down and when you rise. | And you shall write them upon the doorposts of your house and upon your gates — | so that your days and the days of your children may be many | upon the land that Adhonay swore to your forefathers to give them, | as long as the heavens are above the earth.",
+          "translit": "wĕhaya ʾim-shamoa' tishmĕ'u ʾel-miṣwothay | ʾăsher ʾanokhi mĕṣawweh ʾethkhem hayyom | lĕʾahăva ʾeth-Adhonay ʾĕlohekhem | ulĕ'ovdho bĕkhol-lĕvavkhem uvĕkhol-nafshĕkhem. | wĕnathatti mĕṭar-ʾarṣĕkhem bĕ'itto yoreh umalqosh | wĕʾasafta dhĕghanekha wĕthiroshĕkha wĕyiṣharekha. | wĕnathatti 'esev bĕsadhĕkha livhemtekha | wĕʾakhalta wĕsava'ĕta. | hishshamĕru lakhem pen yifteh lĕvavkhem | wĕsartem wa'ăvadhtem ʾĕlohim ʾăḥerim wĕhishtaḥăwithem lahem. | wĕḥara ʾaf-Adhonay bakhem | wĕ'aṣar ʾeth-hashshamayim wĕloʾ-yihyeh maṭar | wĕhaʾădhama loʾ thitten ʾeth-yĕvulah | waʾăvadhtem mĕhera | me'al haʾareṣ haṭṭova ʾăsher Adhonay nothen lakhem. | wĕsamtem ʾeth-dhĕvaray ʾelleh 'al-lĕvavkhem wĕ'al-nafshĕkhem | uqĕshartem ʾotham lĕʾoth 'al-yedhkhem | wĕhayu lĕṭoṭafoth ben 'enekhem. | wĕlimmadhtem ʾotham ʾeth-vĕnekhem lĕdhabber bam | bĕshivtĕkha bĕvethekha uvĕlekhtĕkha vadderekh | uvĕshokhbĕkha uvĕqumekha. | ukhĕthavtam 'al-mĕzuzoth bethekha uvish'arekha. | lĕma'an yirbu yĕmekhem wime vĕnekhem | 'al haʾădhama ʾăsher nishba' Adhonay laʾăvothekhem latheth lahem | kime hashshamayim 'al-haʾareṣ."
+        }
+      ]
+    },
+    {
+      "id": "shema-paragraph-3",
+      "title": "פרשה שלישית",
+      "items": [
+        {
+          "type": "text",
+          "id": "vayomer",
+          "hebrew": "וַיֹּ֥אמֶר יְיָ֖ אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ | דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם | וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם | וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃ | וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ | וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כׇּל־מִצְוֺ֣ת יְיָ֔ וַעֲשִׂיתֶ֖ם אֹתָ֑ם | וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם | אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃ | לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם אֶת־כׇּל־מִצְוֺתָ֑י | וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם׃ | אֲנִ֞י יְיָ֣ אֱלֹֽהֵיכֶ֗ם | אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם | לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים | אֲנִ֖י יְיָ֥ אֱלֹהֵיכֶֽם׃",
+          "translation": "And Adhonay said to Moses: | Speak to the children of Israel, and tell them | to make themselves fringes on the corners of their garments, throughout their generations, | and to put upon the fringe of each corner a thread of blue. | It shall be a fringe for you, | and you shall see it and remember all the commandments of Adhonay, and do them; | and you shall not wander after your heart and after your eyes, | after which you go astray. | So you will remember and do all My commandments, | and be holy to your God. | I am Adhonay your God, | who brought you out of the land of Egypt | to be your God; | I am Adhonay your God.",
+          "translit": "wayyoʾmer Adhonay ʾel-mosheh leʾmor. | dabber ʾel-vĕne yisraʾel wĕʾamarta ʾălehem | wĕ'asu lahem ṣiṣīth 'al-khanfe vighdhehem lĕdhorotham | wĕnathĕnu 'al-ṣiṣīth hakkanaf pĕthil tĕkheleth. | wĕhaya lakhem lĕṣiṣīth | urĕʾithem ʾotho uzĕkhartem ʾeth-khol-miṣwoth Adhonay wa'ăsithem ʾotham | wĕloʾ-thathuru ʾaḥăre lĕvavkhem wĕʾaḥăre 'enekhem | ʾăsher-ʾattem zonim ʾaḥărehem. | lĕma'an tizkĕru wa'ăsithem ʾeth-khol-miṣwothay | wihyithem qĕdhoshim leʾlohekhem. | ʾăni Adhonay ʾĕlohekhem | ʾăsher hoṣeʾthi ʾethkhem meʾereṣ miṣrayim | lihyoth lakhem leʾlohim | ʾăni Adhonay ʾĕlohekhem."
         }
       ]
     }

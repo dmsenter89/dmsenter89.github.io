@@ -1,0 +1,45 @@
+{{- /* Flattens chapter items into practice phrases for Appendix > Learn by
+       Heart. Params: a slice of items. Returns a slice of dicts: id (source
+       item, on its first phrase only), he, tr, en, season ("summer" |
+       "winter" | "").
+       Text is split at its "|" marks. "parts" items take the everyday
+       wording (no "when", or "!occasion"). Rubrics are skipped. The build
+       fails if the three languages don't have the same number of phrases. */ -}}
+{{- $out := slice }}
+{{- range $item := . }}
+  {{- if eq .type "include" }}
+    {{- $data := hugo.Data.siddur }}{{ range split .ref "/" }}{{ $data = index $data . }}{{ end }}
+    {{- $items := slice }}
+    {{- range where $data.sections "id" .sectionId }}{{ $items = .items }}{{ end }}
+    {{- /* "itemIds" may also name an item inside a toggle option. */ -}}
+    {{- $all := $items }}
+    {{- range $items }}{{ range .options }}{{ $all = $all | append .items }}{{ end }}{{ end }}
+    {{- $picked := slice }}
+    {{- range $all }}{{ if or (not $item.itemIds) (in $item.itemIds .id) }}{{ $picked = $picked | append . }}{{ end }}{{ end }}
+    {{- if and .itemIds (ne (len $picked) (len .itemIds)) }}{{ errorf "siddur-phrases: %s: an itemId in %v was not found" .ref .itemIds }}{{ end }}
+    {{- range partial "siddur-phrases.html" $picked }}{{ $out = $out | append . }}{{ end }}
+  {{- else if eq .type "group" }}
+    {{- range partial "siddur-phrases.html" .items }}{{ $out = $out | append . }}{{ end }}
+  {{- else if eq .type "text" }}
+    {{- $he := .hebrew }}{{ $tr := .translit }}{{ $en := .translation }}
+    {{- with .parts }}
+      {{- $h := slice }}{{ $t := slice }}{{ $e := slice }}
+      {{- range . }}{{ if or (not .when) (hasPrefix .when "!") }}
+        {{- $h = $h | append .hebrew }}{{ $t = $t | append .translit }}{{ $e = $e | append .translation }}
+      {{- end }}{{ end }}
+      {{- $he = delimit $h " " }}{{ $tr = delimit $t " " }}{{ $en = delimit $e " " }}
+    {{- end }}
+    {{- $h := split $he "|" }}{{ $t := split $tr "|" }}{{ $e := split $en "|" }}
+    {{- if or (ne (len $h) (len $t)) (ne (len $h) (len $e)) }}
+      {{- errorf "siddur-phrases: %s has %d Hebrew, %d translit, %d English phrases" .id (len $h) (len $t) (len $e) }}
+    {{- else }}
+      {{- $season := "" }}
+      {{- if hasSuffix .id "-summer" }}{{ $season = "summer" }}{{ else if hasSuffix .id "-winter" }}{{ $season = "winter" }}{{ end }}
+      {{- range $i, $p := $h }}
+        {{- $id := "" }}{{ if not $i }}{{ $id = $item.id }}{{ end }}
+        {{- $out = $out | append (dict "id" $id "season" $season "he" (trim $p " ") "tr" (trim (index $t $i) " ") "en" (trim (index $e $i) " ")) }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return $out }}

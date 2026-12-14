@@ -311,6 +311,31 @@ both the bedtime and morning/evening services) lives once in
 (see schema above). Run `generate.mjs` on the shared file directly, the same
 as any other content file.
 
+## Phrase breaks and Learn by Heart
+
+Appendix > Learn by Heart (`layout: "memorize"`) practices prayers phrase by
+phrase. The words are never copied: a ` | ` inside a `text` item's `hebrew`
+and `translation` marks where a phrase ends, `generate.mjs` carries it into
+`translit`, and every other page strips it. Type the same number of marks in
+Hebrew and English, then run `generate.mjs`; the build fails if the counts
+differ. A `parts` item is joined before splitting, so end a part with ` |` if
+the phrase ends there (Rĕṣeh), and leave it off if the phrase runs on
+(`בָּרוּךְ אַתָּה יְיָ,` + `הָאֵל הַקָּדוֹשׁ.`).
+
+A phrase is a clause that means something on its own, said in one breath,
+usually three to seven words. Keep a line long rather than leave a fragment,
+and never leave `בָּרוּךְ אַתָּה יְיָ` by itself.
+
+Passages are in `data/siddur/appendix/memorize.json`: each has `items`, the
+same `include` items a chapter uses (here `itemIds` can also reach inside a
+`toggle`). To add one, mark the text and add an entry. `cues` (top level) names
+the bĕrakhoth, keyed by item id and shown above that item's first phrase. A
+passage's own `cues` list instead gives one key per phrase (Hăvinenu; two keys
+separated by a space show both). Seasonal parts use the everyday wording;
+`-summer` / `-winter` items and the rain and Moṣaʾe Shabbath brackets get a
+checkbox. Code: `layouts/siddur/memorize.html`, `siddur-phrases.html`,
+`assets/memorize.js`.
+
 ## Appendix / reference tables
 
 Some pages aren't liturgy at all — they're plain reference tables (Appendix

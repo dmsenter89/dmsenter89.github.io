@@ -4,14 +4,18 @@
 /* SBL BibLit (Tiro Typeworks / SBL, free for non-commercial use, web
    embedding permitted -- see the license text embedded in the font's own
    'name' table) handles niqqud/te'amim collision positioning better than
-   Noto Serif Hebrew, so it's used for the Ta'amim reference page. Not
-   applied site-wide: browsers only fetch a @font-face file when a page
-   actually renders text in it, so declaring it here costs other siddur
-   pages nothing. */
+   Noto Serif Hebrew (which sets revia at its letter's left edge instead of
+   centering it), so it's the face for prayer text. Headings, tables and the
+   maps stay in Noto: they have no te'amim and need its bold, which BibLit
+   lacks. The license forbids redistributing a modified file, so no
+   subsetting. Don't justify it: Chrome leaves stray gaps at line starts
+   (its kerning reaches across spaces). size-adjust brings its smaller letters up to Noto's size, so
+   the two can trade places without touching font sizes. */
 @font-face {
   font-family: "SBL BibLit";
   src: url("/fonts/SBL_BibLit.ttf") format("truetype");
   font-display: swap;
+  size-adjust: 110%;
 }
 
 :root {
@@ -301,7 +305,7 @@ html[data-theme="dark"] .icon-moon { display: inline; }
 /* Prayer text gets a serif Hebrew face to set it apart from instructional
    (rubric) Hebrew, which stays sans-serif. */
 .siddur-text .siddur-hebrew {
-  font-family: "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
+  font-family: "SBL BibLit", "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
 }
 
 .siddur-translit {
@@ -324,7 +328,7 @@ html.show-translation .siddur-translation { display: block; }
    translation exists, so it's always shown rather than gated behind the
    Hebrew/translit/translation display toggle. */
 .siddur-hebrew-static {
-  font-family: "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
+  font-family: "SBL BibLit", "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
   font-size: 1.45rem;
   line-height: 1.9;
   text-align: right;
@@ -332,11 +336,10 @@ html.show-translation .siddur-translation { display: block; }
 }
 
 /* Ta'amim > For Torah: the printed ta'amim names are the entire point of
-   the page, so they get a much larger treatment (150% of the usual
+   the page, so they get a much larger treatment (well above the usual
    Hebrew-only reference size) than other appendix reference text. */
 #taamim-torah-list .siddur-hebrew-static {
-  font-family: "SBL BibLit", "Noto Serif Hebrew", "Frank Ruhl Libre", serif;
-  font-size: 1.95rem;
+  font-size: 1.77rem;
 }
 /* Conjunctives (mĕsharĕthim) set lighter, so the disjunctives -- the breaks
    that carry the verse's grammar -- stand out (the "Dividers and Servants"
@@ -976,7 +979,8 @@ html.show-translation .siddur-rubric .siddur-translation {
   html.show-hebrew .tp-he, html.show-translit .tp-tr, html.show-translation .tp-en,
   html:not(.show-hebrew, .show-translit, .show-translation) .tp-page { display: block; }
   .tp-head { display: flex; justify-content: space-between; padding-bottom: 0.25em; border-bottom: 1.5px solid var(--siddur-accent); font-weight: 700; color: var(--siddur-accent); font-variant: small-caps; letter-spacing: 0.04em; }
-  .tp-head [lang="he"], .tp-he { font-family: "Noto Serif Hebrew", serif; }
+  .tp-head [lang="he"] { font-family: "Noto Serif Hebrew", serif; }
+  .tp-he { font-family: "SBL BibLit", "Noto Serif Hebrew", serif; }
   .tp-quote { margin: 0.6em 0 1em; text-align: center; font-style: italic; color: #444; }
   .tp-quote cite { font-size: 0.8em; font-style: normal; color: #777; }
   .tp-cols { columns: 2; column-gap: 2.2em; column-rule: 1px solid #bbb; }
@@ -986,7 +990,7 @@ html.show-translation .siddur-rubric .siddur-translation {
   .tp-sec h2 { margin: 0 0 0.4em; text-align: center; font-size: 1em; font-variant: small-caps; letter-spacing: 0.08em; color: var(--siddur-accent); }
   .tp-rubric { margin: 0.5em 0 0.1em; font-size: 0.85em; font-style: italic; color: #555; }
   .tp-text { margin: 0 0 0.45em; font-size: 1.25em; }
-  .tp-he .tp-text { font-size: 1.5em; line-height: 1.5; text-align: justify; }
+  .tp-he .tp-text { font-size: 1.5em; line-height: 1.5; }
   .tp-he .tp-rubric, .tp-he .tp-quote { font-style: normal; }
   .tp-he .tp-quote { font-size: 1.3em; }
   .tp-he .tp-sec h2 { font-size: 1.3em; }
@@ -1033,7 +1037,7 @@ html.show-translation .siddur-rubric .siddur-translation {
   .siddur-prose p { margin: 0 0 0.4em; }
   .siddur-rubric .siddur-hebrew { font-size: 9.5pt; padding-inline-start: 0.6em; border-inline-start: 2px solid var(--siddur-accent); }
 
-  .siddur-text .siddur-hebrew { margin: 0; font-size: 14pt; line-height: 1.6; text-align: justify; }
+  .siddur-text .siddur-hebrew { margin: 0; font-size: 14pt; line-height: 1.6; }
   .siddur-text .siddur-translit { margin: 0; color: #333; }
   .siddur-text .siddur-translation { margin: 0.3em 1.2em 0; font: italic 9.5pt/1.4 Georgia, serif; text-align: center; }
   html:not(.show-hebrew) .siddur-text .siddur-translation { margin: 0.2em 0 0; text-align: start; }
@@ -1505,3 +1509,61 @@ html.siddur-occasions .siddur-part.is-active:not([data-when^="!"]) {
   font-size: 0.85rem;
   color: var(--siddur-accent);
 }
+
+/* --- Appendix > Learn by Heart (layouts/siddur/memorize.html) --- */
+.mem-pick { display: block; margin: 1rem 0; font-size: 0.85rem; color: var(--siddur-muted); }
+.mem-pick select {
+  display: block; width: 100%; max-width: 26rem; min-height: 44px; margin-top: 0.25rem; padding: 0.4rem 0.6rem;
+  font: inherit; font-size: 1rem; color: var(--siddur-fg); background: var(--siddur-bg);
+  border: 1px solid var(--siddur-border); border-radius: 6px;
+}
+.mem-levels { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.mem .siddur-toggle-btn:disabled { opacity: 0.4; cursor: default; }
+.mem-options { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0.75rem 0; font-size: 0.9rem; }
+.mem-options label { display: flex; align-items: center; gap: 0.4rem; min-height: 36px; }
+.mem [hidden] { display: none; }
+.mem-list { list-style: none; margin: 0; padding: 0; }
+.mem-cue {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin: 1.1rem 0 0; font-size: 0.85rem; color: var(--siddur-muted);
+}
+.mem-cue b { color: var(--siddur-accent); font-weight: 600; }
+.mem-cue-he { font-family: "Noto Serif Hebrew", serif; font-size: 1.05rem; }
+.mem-phrase {
+  display: block; width: 100%; min-height: 3.25rem; padding: 0.5rem 0.25rem;
+  font: inherit; color: inherit; text-align: start; cursor: pointer;
+  background: none; border: 0; border-bottom: 1px solid var(--siddur-border);
+}
+.mem[data-level="full"] .mem-phrase { cursor: default; }
+.mem:not([data-level="full"]) .shown .mem-phrase { background: var(--siddur-highlight); }
+.mem-phrase span[lang="he"] { font-family: "SBL BibLit", "Noto Serif Hebrew", serif; font-size: 1.5rem; line-height: 1.8; }
+.mem-tr { font-size: 1.1rem; }
+.mem-en { color: var(--siddur-muted); }
+.mem-dots { color: var(--siddur-muted); letter-spacing: 0.2em; }
+.mem-ins, .mem-winter .mem-phrase, .mem-summer .mem-phrase { color: var(--siddur-accent); }
+.mem-season {
+  min-height: 36px; padding: 0.2rem 0.8rem; font: inherit; cursor: pointer;
+  color: var(--siddur-accent); background: none; border: 1px solid var(--siddur-border); border-radius: 999px;
+}
+
+.mem-he, .mem-tr, .mem-en, .mem-cue-he, .mem-cue-tr, .mem-bare, .mem-first, .mem-dots { display: none; }
+html.show-hebrew .mem-he, html:not(.show-translit) .mem-he,
+html.show-translit .mem-tr, html.show-translation .mem-en { display: block; }
+html.show-hebrew .mem-cue-he, html:not(.show-translit) .mem-cue-he,
+html.show-translit:not(.show-hebrew) .mem-cue-tr { display: inline; }
+/* What an unrevealed phrase shows at each level. */
+.mem:not([data-level="full"]) .mem-item:not(.shown) .mem-all { display: none; }
+.mem[data-level="bare"] .mem-item:not(.shown) .mem-bare,
+.mem[data-level="first"] .mem-item:not(.shown) .mem-first { display: inline; }
+.mem[data-level="hidden"] .mem-item:not(.shown) .mem-dots { display: block; text-align: center; }
+/* Insertions and the season's line. */
+.mem:not(.on-winter) .mem-winter, .mem.on-winter .mem-summer,
+.mem:not(.on-rain) .mem-rain, .mem:not(.on-mz) .mem-mz { display: none; }
+
+.mem-bar {
+  position: sticky; bottom: 0; display: flex; gap: 0.5rem;
+  padding: 0.75rem 0 calc(0.75rem + env(safe-area-inset-bottom)); background: var(--siddur-bg);
+}
+.mem-bar button { min-height: 48px; }
+#mem-next { flex: 1; font-weight: 600; }
+@media print { .mem-pick, .mem-levels, .mem-options, .mem-bar { display: none !important; } }

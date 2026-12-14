@@ -1,0 +1,88 @@
+{{ define "main" }}
+
+{{- /* Learn by Heart (Appendix). Passages are lists of references in
+       data/siddur/appendix/memorize.json; the words, and the "|" phrase
+       breaks, live with the prayers themselves. Behavior: assets/memorize.js. */ -}}
+{{- $data := hugo.Data.siddur.appendix.memorize }}
+{{- $points := `[\x{0591}-\x{05BD}\x{05BF}\x{05C1}\x{05C2}\x{05C4}\x{05C5}\x{05C7}]| ׀` }}
+
+<h1 class="siddur-page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="siddur-prose">{{ . }}</div>{{ end }}
+
+<div class="siddur-display-toggle" role="group" aria-label="Display options">
+  <button type="button" class="siddur-toggle-btn" data-toggle-class="show-hebrew">עברית</button>
+  <button type="button" class="siddur-toggle-btn" data-toggle-class="show-translit">Translit</button>
+  <button type="button" class="siddur-toggle-btn" data-toggle-class="show-translation">English</button>
+</div>
+
+<div class="mem" id="mem" data-level="full">
+  <label class="mem-pick">Passage
+    <select id="mem-passage">
+      {{- range $data.groups }}
+      <optgroup label="{{ .title }}">
+        {{- range .passages }}<option value="{{ .id }}">{{ .title }}</option>{{ end }}
+      </optgroup>
+      {{- end }}
+    </select>
+  </label>
+  <div class="mem-levels" role="group" aria-label="How much to hide">
+    <button type="button" class="siddur-toggle-btn" data-level="full">Full</button>
+    <button type="button" class="siddur-toggle-btn" data-level="bare">No nikkudh</button>
+    <button type="button" class="siddur-toggle-btn" data-level="first">First word</button>
+    <button type="button" class="siddur-toggle-btn" data-level="hidden">Hidden</button>
+  </div>
+  <div class="mem-options">
+    <label><input type="checkbox" data-option="winter"> Winter (wind and rain)</label>
+    <label><input type="checkbox" data-option="rain"> Rainy season (dew and rain)</label>
+    <label><input type="checkbox" data-option="mz"> Moṣaʾe Shabbath / Yom Ṭov</label>
+  </div>
+
+  {{- range $data.groups }}{{ range $n, $passage := .passages }}
+  {{- $phrases := partial "siddur-phrases.html" .items }}
+  {{- if and .cues (ne (len .cues) (len $phrases)) }}{{ errorf "memorize.json: %s has %d cues for %d phrases" .id (len .cues) (len $phrases) }}{{ end }}
+  {{- $last := "" }}
+  <ol class="mem-list" id="mem-{{ .id }}" hidden>
+    {{- range $i, $p := $phrases }}
+    {{- $keys := .id }}{{ with $passage.cues }}{{ $keys = index . $i }}{{ end }}
+    {{- $he := partial "siddur-phrase-text.html" .he }}{{ $tr := partial "siddur-phrase-text.html" .tr }}{{ $en := partial "siddur-phrase-text.html" .en }}
+    <li class="mem-item{{ with .season }} mem-{{ . }}{{ end }}">
+      {{- with .season }}
+      <p class="mem-cue"><span>In {{ . }}</span> <button type="button" class="mem-season">Switch to {{ cond (eq . "winter") "summer" "winter" }}</button></p>
+      {{- end }}
+      {{- if and $keys (ne $keys $last) }}
+      {{- $h := slice }}{{ $t := slice }}{{ $e := slice }}
+      {{- range split $keys " " }}{{ with index $data.cues . }}{{ $h = $h | append .he }}{{ $t = $t | append .tr }}{{ $e = $e | append .en }}{{ else }}{{ if $passage.cues }}{{ errorf "memorize.json: unknown cue %q" . }}{{ end }}{{ end }}{{ end }}
+      {{- if $h }}
+      <p class="mem-cue"><span>{{ delimit $e " · " }}</span> <b class="mem-cue-he" lang="he" dir="rtl">{{ delimit $h " · " }}</b><b class="mem-cue-tr">{{ delimit $t " · " }}</b></p>
+      {{- end }}{{ end }}
+      {{- if $keys }}{{ $last = $keys }}{{ end }}
+      {{- /* "Barukh ʾatta Adhonay" opens every ḥăthima, so as a cue it counts as one word. */ -}}
+      <button type="button" class="mem-phrase" aria-label="Phrase {{ add $i 1 }}" aria-describedby="mem-{{ $passage.id }}-{{ $i }}">
+        <span id="mem-{{ $passage.id }}-{{ $i }}">
+        <span class="mem-he" lang="he" dir="rtl">
+          <span class="mem-all">{{ $he | safeHTML }}</span>
+          <span class="mem-bare">{{ replaceRE $points "" $he | safeHTML }}</span>
+          <span class="mem-first">{{ index (findRE `^(?:בָּרוּךְ אַתָּה יְיָ|[^ ]+)` .he) 0 }} …</span>
+        </span>
+        <span class="mem-tr">
+          <span class="mem-all">{{ $tr | safeHTML }}</span>
+          <span class="mem-first">{{ index (findRE `^(?:barukh ʾatta Adhonay|[^ ]+)` .tr) 0 }} …</span>
+        </span>
+        <span class="mem-dots" aria-hidden="true">· · ·</span>
+        <span class="mem-en">{{ $en | safeHTML }}</span>
+        </span>
+      </button>
+    </li>
+    {{- end }}
+  </ol>
+  {{- end }}{{ end }}
+
+  <div class="mem-bar" hidden>
+    <button type="button" id="mem-reset" class="siddur-toggle-btn">Start over</button>
+    <button type="button" id="mem-next" class="siddur-toggle-btn">Next phrase</button>
+  </div>
+</div>
+
+<script>{{ (resources.Get "memorize.js" | minify).Content | safeJS }}</script>
+
+{{ end }}

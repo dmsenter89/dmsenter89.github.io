@@ -15,16 +15,16 @@
         {
           "type": "text",
           "id": "avot",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵאלֹהֵי יַעֲקֹב. הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וְזוֹכֵר חַסְדֵּי אָבוֹת, וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַעַן שְׁמוֹ בְּאַהֲבָה. מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן. בָּרוּךְ אַתָּה יְיָ, מָגֵן אַבְרָהָם.",
-          "translation": "Blessed are You, Adhonay, our God and God of our forefathers, God of Abraham, God of Isaac, and God of Jacob; the great, the mighty and the awesome God, God Most High, who bestows good kindnesses, the Maker of all, who remembers the devotion of the Patriarchs, and brings a redeemer to their children's children, for the sake of His name, in love. King, Helper, Savior and Shield. Blessed are You, Adhonay, Shield of Abraham.",
-          "translit": "barukh ʾatta Adhonay, ʾĕlohenu weʾlohe ʾăvothenu, ʾĕlohe ʾavraham, ʾĕlohe yiṣḥaq, weʾlohe ya'ăqov. haʾel haggadhol haggibbor wĕhannoraʾ, ʾel 'elyon, gomel ḥăsadhim ṭovim, qoneh hakkol, wĕzokher ḥasde ʾavoth, umeviʾ ghoʾel livne vĕnehem lĕma'an shĕmo bĕʾahăva. melekh 'ozer umoshia' umaghen. barukh ʾatta Adhonay, maghen ʾavraham."
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, | אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵאלֹהֵי יַעֲקֹב. | הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, | גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, | וְזוֹכֵר חַסְדֵּי אָבוֹת, | וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַעַן שְׁמוֹ בְּאַהֲבָה. | מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן. | בָּרוּךְ אַתָּה יְיָ, מָגֵן אַבְרָהָם.",
+          "translation": "Blessed are You, Adhonay, our God and God of our forefathers, | God of Abraham, God of Isaac, and God of Jacob; | the great, the mighty and the awesome God, God Most High, | who bestows good kindnesses, the Maker of all, | who remembers the devotion of the Patriarchs, | and brings a redeemer to their children's children, for the sake of His name, in love. | King, Helper, Savior and Shield. | Blessed are You, Adhonay, Shield of Abraham.",
+          "translit": "barukh ʾatta Adhonay, ʾĕlohenu weʾlohe ʾăvothenu, | ʾĕlohe ʾavraham, ʾĕlohe yiṣḥaq, weʾlohe ya'ăqov. | haʾel haggadhol haggibbor wĕhannoraʾ, ʾel 'elyon, | gomel ḥăsadhim ṭovim, qoneh hakkol, | wĕzokher ḥasde ʾavoth, | umeviʾ ghoʾel livne vĕnehem lĕma'an shĕmo bĕʾahăva. | melekh 'ozer umoshia' umaghen. | barukh ʾatta Adhonay, maghen ʾavraham."
         },
         {
           "type": "text",
           "id": "gevurot-open",
-          "hebrew": "אַתָּה גִבּוֹר לְעוֹלָם אֲדֹנָי, מְחַיֶּה מֵתִים אַתָּה, רַב לְהוֹשִׁיעַ.",
-          "translation": "You are mighty forever, my Lord; You give life to the dead, and are great in power to save.",
-          "translit": "ʾatta ghibbor lĕ'olam ʾădhonay, mĕḥayyeh methim ʾatta, rav lĕhoshia'."
+          "hebrew": "אַתָּה גִבּוֹר לְעוֹלָם אֲדֹנָי, | מְחַיֶּה מֵתִים אַתָּה, רַב לְהוֹשִׁיעַ.",
+          "translation": "You are mighty forever, my Lord; | You give life to the dead, and are great in power to save.",
+          "translit": "ʾatta ghibbor lĕ'olam ʾădhonay, | mĕḥayyeh methim ʾatta, rav lĕhoshia'."
         },
         {
           "type": "group",
@@ -61,18 +61,18 @@
         {
           "type": "text",
           "id": "gevurot-close",
-          "hebrew": "מְכַלְכֵּל חַיִּים בְּחֶסֶד, מְחַיֶּה מֵתִים בְּרַחֲמִים רַבִּים, סוֹמֵךְ נוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר. מִי כָמוֹךָ בַּעַל גְּבוּרוֹת וּמִי דּוֹמֶה לָּךְ, מֶלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִיחַ יְשׁוּעָה. וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים. בָּרוּךְ אַתָּה יְיָ, מְחַיֵּה הַמֵּתִים.",
-          "translation": "You sustain the living in loving-kindness, give life to the dead in great compassion, support the fallen, heal the sick, set the captives free, and keep faith with those who sleep in the dust. Who is like You, Master of mighty deeds, and who can be compared to You — a King who brings death and gives life, and makes salvation spring forth? And You are faithful to give life to the dead. Blessed are You, Adhonay, who gives life to the dead.",
-          "translit": "mĕkhalkel ḥayyim bĕḥesedh, mĕḥayyeh methim bĕraḥămim rabbim, somekh nofĕlim, wĕrofeʾ ḥolim, umattir ʾăsurim, umĕqayyem ʾĕmunatho lishene 'afar. mi khamokha ba'al gĕvuroth umi domeh lakh, melekh memith umĕḥayyeh umaṣmiaḥ yĕshu'a. wĕneʾĕman ʾatta lĕhaḥăyoth methim. barukh ʾatta Adhonay, mĕḥayyeh hammethim."
+          "hebrew": "מְכַלְכֵּל חַיִּים בְּחֶסֶד, | מְחַיֶּה מֵתִים בְּרַחֲמִים רַבִּים, | סוֹמֵךְ נוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, | וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר. | מִי כָמוֹךָ בַּעַל גְּבוּרוֹת וּמִי דּוֹמֶה לָּךְ, | מֶלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִיחַ יְשׁוּעָה. | וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים. | בָּרוּךְ אַתָּה יְיָ, מְחַיֵּה הַמֵּתִים.",
+          "translation": "You sustain the living in loving-kindness, | give life to the dead in great compassion, | support the fallen, heal the sick, set the captives free, | and keep faith with those who sleep in the dust. | Who is like You, Master of mighty deeds, and who can be compared to You — | a King who brings death and gives life, and makes salvation spring forth? | And You are faithful to give life to the dead. | Blessed are You, Adhonay, who gives life to the dead.",
+          "translit": "mĕkhalkel ḥayyim bĕḥesedh, | mĕḥayyeh methim bĕraḥămim rabbim, | somekh nofĕlim, wĕrofeʾ ḥolim, umattir ʾăsurim, | umĕqayyem ʾĕmunatho lishene 'afar. | mi khamokha ba'al gĕvuroth umi domeh lakh, | melekh memith umĕḥayyeh umaṣmiaḥ yĕshu'a. | wĕneʾĕman ʾatta lĕhaḥăyoth methim. | barukh ʾatta Adhonay, mĕḥayyeh hammethim."
         },
         {
           "type": "text",
           "id": "kedushat-hashem",
           "parts": [
             {
-              "hebrew": "אַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, וּקְדוֹשִׁים בְּכָל יוֹם יְהַלְלוּךָ סֶּלָה. בָּרוּךְ אַתָּה יְיָ,",
-              "translation": "You are holy and Your name is holy, and holy ones praise You every day, Selah. Blessed are You, Adhonay,",
-              "translit": "ʾatta qadhosh wĕshimkha qadhosh, uqĕdhoshim bĕkhol yom yĕhalĕlukha sela. barukh ʾatta Adhonay,"
+              "hebrew": "אַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, | וּקְדוֹשִׁים בְּכָל יוֹם יְהַלְלוּךָ סֶּלָה. | בָּרוּךְ אַתָּה יְיָ,",
+              "translation": "You are holy and Your name is holy, | and holy ones praise You every day, Selah. | Blessed are You, Adhonay,",
+              "translit": "ʾatta qadhosh wĕshimkha qadhosh, | uqĕdhoshim bĕkhol yom yĕhalĕlukha sela. | barukh ʾatta Adhonay,"
             },
             {
               "when": "!ten-days",
@@ -243,9 +243,9 @@
           "id": "avodah",
           "parts": [
             {
-              "hebrew": "רְצֵה יְיָ אֱלֹהֵינוּ בְּעַמְּךָ יִשְׂרָאֵל וְלִתְפִלָּתָם שְׁעֵה, וְהָשֵׁב הָעֲבוֹדָה לִדְבִיר בֵּיתֶךָ, וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם מְהֵרָה בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן, וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּךָ.",
-              "translation": "Look with favor, Adhonay our God, upon Your people Israel, and turn to their prayer. Restore the service to the sanctuary of Your house, and accept soon, in love and favor, the fire-offerings of Israel and their prayer; and may the service of Israel, Your people, always find favor.",
-              "translit": "rĕṣeh Adhonay ʾĕlohenu bĕ'ammĕkha yisraʾel wĕlithfillatham shĕ'eh, wĕhashev ha'ăvodha lidhvir bethekha, wĕʾishshe yisraʾel uthĕfillatham mĕhera bĕʾahăva thĕqabbel bĕraṣon, uthĕhi lĕraṣon tamidh 'ăvodhath yisraʾel 'ammekha."
+              "hebrew": "רְצֵה יְיָ אֱלֹהֵינוּ בְּעַמְּךָ יִשְׂרָאֵל וְלִתְפִלָּתָם שְׁעֵה, | וְהָשֵׁב הָעֲבוֹדָה לִדְבִיר בֵּיתֶךָ, | וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם מְהֵרָה בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן, | וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּךָ. |",
+              "translation": "Look with favor, Adhonay our God, upon Your people Israel, and turn to their prayer. | Restore the service to the sanctuary of Your house, | and accept soon, in love and favor, the fire-offerings of Israel and their prayer; | and may the service of Israel, Your people, always find favor. |",
+              "translit": "rĕṣeh Adhonay ʾĕlohenu bĕ'ammĕkha yisraʾel wĕlithfillatham shĕ'eh, | wĕhashev ha'ăvodha lidhvir bethekha, | wĕʾishshe yisraʾel uthĕfillatham mĕhera bĕʾahăva thĕqabbel bĕraṣon, | uthĕhi lĕraṣon tamidh 'ăvodhath yisraʾel 'ammekha. |"
             },
             {
               "when": "rosh-hodesh hol-hamoed-pesah hol-hamoed-sukkoth",
@@ -318,9 +318,9 @@
               "translit": "wĕsammĕḥenu bĕyom ḥagh hassukkoth hazzeh."
             },
             {
-              "hebrew": "וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים תַּחְפֹּץ בָּנוּ וְתִרְצֵנוּ, וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים. בָּרוּךְ אַתָּה יְיָ, הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן.",
-              "translation": "And You, in Your great compassion, take delight in us and favor us; and may our eyes behold Your return to Zion in compassion. Blessed are You, Adhonay, who restores His Presence to Zion.",
-              "translit": "wĕʾatta bĕraḥămekha harabbim taḥpoṣ banu wĕthirṣenu, wĕtheḥĕzena 'enenu bĕshuvĕkha lĕṣiyyon bĕraḥămim. barukh ʾatta Adhonay, hammaḥăzir shĕkhinatho lĕṣiyyon."
+              "hebrew": "וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים תַּחְפֹּץ בָּנוּ וְתִרְצֵנוּ, | וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים. | בָּרוּךְ אַתָּה יְיָ, הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן.",
+              "translation": "And You, in Your great compassion, take delight in us and favor us; | and may our eyes behold Your return to Zion in compassion. | Blessed are You, Adhonay, who restores His Presence to Zion.",
+              "translit": "wĕʾatta bĕraḥămekha harabbim taḥpoṣ banu wĕthirṣenu, | wĕtheḥĕzena 'enenu bĕshuvĕkha lĕṣiyyon bĕraḥămim. | barukh ʾatta Adhonay, hammaḥăzir shĕkhinatho lĕṣiyyon."
             }
           ]
         },
@@ -329,9 +329,9 @@
           "id": "modim",
           "parts": [
             {
-              "hebrew": "מוֹדִים אֲנַחְנוּ לָךְ, שֶׁאַתָּה הוּא יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ לְעוֹלָם וָעֶד, צוּרֵנוּ צוּר חַיֵּינוּ וּמָגֵן יִשְׁעֵנוּ אַתָּה הוּא, לְדוֹר וָדוֹר נוֹדֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶךָ, עַל חַיֵּינוּ הַמְּסוּרִים בְּיָדֶךָ, וְעַל נִשְׁמוֹתֵינוּ הַפְּקוּדוֹת לָךְ, וְעַל נִסֶּיךָ שֶׁבְּכָל יוֹם עִמָּנוּ, וְעַל נִפְלְאוֹתֶיךָ וְטוֹבוֹתֶיךָ שֶׁבְּכָל עֵת, עֶרֶב וָבֹקֶר וְצָהֳרָיִם. הַטּוֹב, כִּי לֹא כָלוּ רַחֲמֶיךָ, הַמְּרַחֵם, כִּי לֹא תַמּוּ חֲסָדֶיךָ, כִּי מֵעוֹלָם קִוִּינוּ לָךְ.",
-              "translation": "We give thanks to You, for You are Adhonay our God and God of our forefathers, forever and ever. You are our Rock, the Rock of our lives and the Shield of our salvation. From generation to generation we will thank You and tell Your praise: for our lives, which are given into Your hand; for our souls, which are entrusted to You; for Your miracles, which are with us every day; and for Your wonders and Your kindnesses at every time — evening, morning and noon. You are the Good One, for Your compassion has never ended; the Compassionate One, for Your loving-kindness has never ceased; for we have always hoped in You.",
-              "translit": "modhim ʾănaḥnu lakh, sheʾatta huʾ Adhonay ʾĕlohenu weʾlohe ʾăvothenu lĕ'olam wa'edh, ṣurenu ṣur ḥayyenu umaghen yish'enu ʾatta huʾ, lĕdhor wadhor nodheh lĕkha unĕsapper tĕhillathekha, 'al ḥayyenu hammĕsurim bĕyadhekha, wĕ'al nishmothenu happĕqudhoth lakh, wĕ'al nissekha shebbĕkhal yom 'immanu, wĕ'al niflĕʾothekha wĕṭovothekha shebbĕkhal 'eth, 'erev wavoqer wĕṣohŏrayīm. haṭṭov, ki loʾ khalu raḥămekha, hammĕraḥem, ki loʾ thammu ḥăsadhekha, ki me'olam qiwwinu lakh."
+              "hebrew": "מוֹדִים אֲנַחְנוּ לָךְ, | שֶׁאַתָּה הוּא יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ לְעוֹלָם וָעֶד, | צוּרֵנוּ צוּר חַיֵּינוּ וּמָגֵן יִשְׁעֵנוּ אַתָּה הוּא, | לְדוֹר וָדוֹר נוֹדֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶךָ, | עַל חַיֵּינוּ הַמְּסוּרִים בְּיָדֶךָ, | וְעַל נִשְׁמוֹתֵינוּ הַפְּקוּדוֹת לָךְ, | וְעַל נִסֶּיךָ שֶׁבְּכָל יוֹם עִמָּנוּ, | וְעַל נִפְלְאוֹתֶיךָ וְטוֹבוֹתֶיךָ שֶׁבְּכָל עֵת, עֶרֶב וָבֹקֶר וְצָהֳרָיִם. | הַטּוֹב, כִּי לֹא כָלוּ רַחֲמֶיךָ, | הַמְּרַחֵם, כִּי לֹא תַמּוּ חֲסָדֶיךָ, | כִּי מֵעוֹלָם קִוִּינוּ לָךְ. |",
+              "translation": "We give thanks to You, | for You are Adhonay our God and God of our forefathers, forever and ever. | You are our Rock, the Rock of our lives and the Shield of our salvation. | From generation to generation we will thank You and tell Your praise: | for our lives, which are given into Your hand; | for our souls, which are entrusted to You; | for Your miracles, which are with us every day; | and for Your wonders and Your kindnesses at every time — evening, morning and noon. | You are the Good One, for Your compassion has never ended; | the Compassionate One, for Your loving-kindness has never ceased; | for we have always hoped in You. |",
+              "translit": "modhim ʾănaḥnu lakh, | sheʾatta huʾ Adhonay ʾĕlohenu weʾlohe ʾăvothenu lĕ'olam wa'edh, | ṣurenu ṣur ḥayyenu umaghen yish'enu ʾatta huʾ, | lĕdhor wadhor nodheh lĕkha unĕsapper tĕhillathekha, | 'al ḥayyenu hammĕsurim bĕyadhekha, | wĕ'al nishmothenu happĕqudhoth lakh, | wĕ'al nissekha shebbĕkhal yom 'immanu, | wĕ'al niflĕʾothekha wĕṭovothekha shebbĕkhal 'eth, 'erev wavoqer wĕṣohŏrayīm. | haṭṭov, ki loʾ khalu raḥămekha, | hammĕraḥem, ki loʾ thammu ḥăsadhekha, | ki me'olam qiwwinu lakh. |"
             },
             {
               "when": "hanukka",
@@ -370,25 +370,25 @@
               "translit": "wĕ'al nissekha she'asitha lanu bime purim."
             },
             {
-              "hebrew": "וְעַל כֻּלָּם יִתְבָּרַךְ וְיִתְרוֹמָם וְיִתְנַשֵּׂא תָּמִיד שִׁמְךָ מַלְכֵּנוּ לְעוֹלָם וָעֶד. וְכָל הַחַיִּים יוֹדוּךָ סֶּלָה, וִיהַלְלוּ וִיבָרְכוּ אֶת שִׁמְךָ הַגָּדוֹל בֶּאֱמֶת לְעוֹלָם כִּי טוֹב, הָאֵל יְשׁוּעָתֵנוּ וְעֶזְרָתֵנוּ סֶלָה, הָאֵל הַטּוֹב. בָּרוּךְ אַתָּה יְיָ, הַטּוֹב שִׁמְךָ וּלְךָ נָאֶה לְהוֹדוֹת.",
-              "translation": "And for all these, may Your name, our King, be blessed, exalted and lifted high, always, forever and ever. And all the living shall thank You, Selah, and praise and bless Your great name in truth, forever, for it is good — the God of our salvation and our help, Selah, the good God. Blessed are You, Adhonay; Your name is the Good One, and to You it is fitting to give thanks.",
-              "translit": "wĕ'al kullam yithbarakh wĕyithromam wĕyithnasseʾ tamidh shimkha malkenu lĕ'olam wa'edh. wĕkhol haḥayyim yodhukha sela, wihalĕlu wivarĕkhu ʾeth shimkha haggadhol beʾĕmeth lĕ'olam ki ṭov, haʾel yĕshu'athenu wĕ'ezrathenu sela, haʾel haṭṭov. barukh ʾatta Adhonay, haṭṭov shimkha ulĕkha naʾeh lĕhodhoth."
+              "hebrew": "וְעַל כֻּלָּם יִתְבָּרַךְ וְיִתְרוֹמָם וְיִתְנַשֵּׂא תָּמִיד שִׁמְךָ מַלְכֵּנוּ לְעוֹלָם וָעֶד. | וְכָל הַחַיִּים יוֹדוּךָ סֶּלָה, | וִיהַלְלוּ וִיבָרְכוּ אֶת שִׁמְךָ הַגָּדוֹל בֶּאֱמֶת | לְעוֹלָם כִּי טוֹב, | הָאֵל יְשׁוּעָתֵנוּ וְעֶזְרָתֵנוּ סֶלָה, הָאֵל הַטּוֹב. | בָּרוּךְ אַתָּה יְיָ, הַטּוֹב שִׁמְךָ | וּלְךָ נָאֶה לְהוֹדוֹת.",
+              "translation": "And for all these, may Your name, our King, be blessed, exalted and lifted high, always, forever and ever. | And all the living shall thank You, Selah, | and praise and bless Your great name in truth, | forever, for it is good — | the God of our salvation and our help, Selah, the good God. | Blessed are You, Adhonay; Your name is the Good One, | and to You it is fitting to give thanks.",
+              "translit": "wĕ'al kullam yithbarakh wĕyithromam wĕyithnasseʾ tamidh shimkha malkenu lĕ'olam wa'edh. | wĕkhol haḥayyim yodhukha sela, | wihalĕlu wivarĕkhu ʾeth shimkha haggadhol beʾĕmeth | lĕ'olam ki ṭov, | haʾel yĕshu'athenu wĕ'ezrathenu sela, haʾel haṭṭov. | barukh ʾatta Adhonay, haṭṭov shimkha | ulĕkha naʾeh lĕhodhoth."
             }
           ]
         },
         {
           "type": "text",
           "id": "sim-shalom",
-          "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חַיִּים חֵן וָחֶסֶד וְרַחֲמִים, עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ. וּבָרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ, כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ תּוֹרָה וְחַיִּים, אַהֲבָה וָחֶסֶד, צְדָקָה וְרַחֲמִים, בְּרָכָה וְשָׁלוֹם. וְטוֹב בְּעֵינֶיךָ לְבָרְכֵנוּ וּלְבָרֵךְ אֶת כָּל עַמְּךָ יִשְׂרָאֵל בְּרֹב עֹז וְשָׁלוֹם. בָּרוּךְ אַתָּה יְיָ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם. אָמֵן.",
-          "translation": "Grant peace, goodness and blessing, life, grace, loving-kindness and compassion, upon us and upon all Israel, Your people. Bless us, our Father, all of us as one, with the light of Your face; for by the light of Your face You have given us, Adhonay our God, Torah and life, love and kindness, righteousness and compassion, blessing and peace. And may it be good in Your eyes to bless us, and to bless all Your people Israel, with abundant strength and peace. Blessed are You, Adhonay, who blesses His people Israel with peace. Amen.",
-          "translit": "sim shalom ṭova uvĕrakha, ḥayyim ḥen waḥesedh wĕraḥămim, 'alenu wĕ'al kol yisraʾel 'ammekha. uvarĕkhenu ʾavinu kullanu kĕʾeḥadh bĕʾor panekha, ki vĕʾor panekha nathatta lanu Adhonay ʾĕlohenu tora wĕḥayyim, ʾahăva waḥesedh, ṣĕdhaqa wĕraḥămim, bĕrakha wĕshalom. wĕṭov bĕ'enekha lĕvarĕkhenu ulĕvarekh ʾeth kol 'ammĕkha yisraʾel bĕrov 'oz wĕshalom. barukh ʾatta Adhonay, hammĕvarekh ʾeth 'ammo yisraʾel bashshalom. ʾamen."
+          "hebrew": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, | חַיִּים חֵן וָחֶסֶד וְרַחֲמִים, | עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ. | וּבָרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ, | כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ | תּוֹרָה וְחַיִּים, אַהֲבָה וָחֶסֶד, | צְדָקָה וְרַחֲמִים, בְּרָכָה וְשָׁלוֹם. | וְטוֹב בְּעֵינֶיךָ לְבָרְכֵנוּ | וּלְבָרֵךְ אֶת כָּל עַמְּךָ יִשְׂרָאֵל בְּרֹב עֹז וְשָׁלוֹם. | בָּרוּךְ אַתָּה יְיָ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם. אָמֵן.",
+          "translation": "Grant peace, goodness and blessing, | life, grace, loving-kindness and compassion, | upon us and upon all Israel, Your people. | Bless us, our Father, all of us as one, with the light of Your face; | for by the light of Your face You have given us, Adhonay our God, | Torah and life, love and kindness, | righteousness and compassion, blessing and peace. | And may it be good in Your eyes to bless us, | and to bless all Your people Israel, with abundant strength and peace. | Blessed are You, Adhonay, who blesses His people Israel with peace. Amen.",
+          "translit": "sim shalom ṭova uvĕrakha, | ḥayyim ḥen waḥesedh wĕraḥămim, | 'alenu wĕ'al kol yisraʾel 'ammekha. | uvarĕkhenu ʾavinu kullanu kĕʾeḥadh bĕʾor panekha, | ki vĕʾor panekha nathatta lanu Adhonay ʾĕlohenu | tora wĕḥayyim, ʾahăva waḥesedh, | ṣĕdhaqa wĕraḥămim, bĕrakha wĕshalom. | wĕṭov bĕ'enekha lĕvarĕkhenu | ulĕvarekh ʾeth kol 'ammĕkha yisraʾel bĕrov 'oz wĕshalom. | barukh ʾatta Adhonay, hammĕvarekh ʾeth 'ammo yisraʾel bashshalom. ʾamen."
         },
         {
           "type": "text",
           "id": "yihyu-leratzon",
-          "hebrew": "יִ֥הְיֽוּ־לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְיָ֝֗ צוּרִ֥י וְגֹאֲלִֽי׃",
-          "translation": "May the words of my mouth and the meditation of my heart find favor before You, Adhonay, my Rock and my Redeemer.",
-          "translit": "yīhyu-lĕraṣon ʾimre-fi wĕheghyon libbi lĕfanekha Adhonay ṣuri wĕghoʾăli."
+          "hebrew": "יִ֥הְיֽוּ־לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י | לְפָנֶ֑יךָ יְיָ֝֗ צוּרִ֥י וְגֹאֲלִֽי׃",
+          "translation": "May the words of my mouth and the meditation of my heart find favor | before You, Adhonay, my Rock and my Redeemer.",
+          "translit": "yīhyu-lĕraṣon ʾimre-fi wĕheghyon libbi | lĕfanekha Adhonay ṣuri wĕghoʾăli."
         },
         {
           "type": "text",
@@ -447,9 +447,9 @@
         {
           "type": "text",
           "id": "havinenu",
-          "hebrew": "הֲבִינֵנוּ יְיָ אֱלֹהֵינוּ [במוצאי שבת ויום טוב: בֵּין קֹדֶשׁ לְחֹל] לָדַעַת דְּרָכֶיךָ, וּמוֹל אֶת לְבָבֵנוּ לְיִרְאָתֶךָ. תִּסְלַח לָנוּ לִהְיוֹת גְּאוּלִים. וְרַחֲקֵנוּ מִמַּכְאוֹב, וְדַשְּׁנֵנוּ בִּנְאוֹת אַרְצֶךָ, [בימות הגשמים: וְתֵן טַל וּמָטָר,] וּנְפוּצִים מֵאַרְבַּע תְּקַבֵּץ, וְהַתּוֹעִים בְּדַעְתְּךָ יִשָּׁפֵטוּ, וְעַל הָרְשָׁעִים תָּנִיף יָדֶךָ, וְיִשְׂמְחוּ צַדִּיקִים בְּבִנְיַן עִירָךְ וּבְתִקּוּן הֵיכָלָךְ, וּבִצְמִיחַת קֶרֶן לְדָוִד עַבְדָּךְ, וּבַעֲרִיכַת נֵר לְבֶן יִשַׁי מְשִׁיחָךְ. טֶרֶם נִקְרָא וְאַתָּה תַעֲנֶה. בָּרוּךְ אַתָּה יְיָ, שׁוֹמֵעַ תְּפִלָּה.",
-          "translation": "Give us understanding, Adhonay our God, [at the close of Shabbath and yom ṭov: between the holy and the ordinary,] to know Your ways, and circumcise our hearts to fear You. Forgive us, that we may be redeemed. Keep us far from pain, and make us flourish in the pastures of Your land; [in the rainy season: and give dew and rain;] gather the scattered from the four corners; let those who stray be judged by Your will; and raise Your hand against the wicked. Let the righteous rejoice in the building of Your city and the restoring of Your Temple, in the springing forth of a horn for David, Your servant, and in the setting of a lamp for the son of Jesse, Your anointed. Before we call, You will answer. Blessed are You, Adhonay, who hears prayer.",
-          "translit": "hăvinenu Adhonay ʾĕlohenu [at the close of Shabbath and yom ṭov: ben qodhesh lĕḥol] ladha'ath dĕrakhekha, umol ʾeth lĕvavenu lĕyirʾathekha. tislaḥ lanu lihyoth gĕʾulim. wĕraḥăqenu mimmakhʾov, wĕdhashshĕnenu binʾoth ʾarṣekha, [in the rainy season: wĕthen ṭal umaṭar,] unĕfuṣim meʾarba' tĕqabbeṣ, wĕhatto'im bĕdha'tĕkha yishshafeṭu, wĕ'al harĕsha'im tanif yadhekha, wĕyismĕḥu ṣaddiqim bĕvinyan 'irakh uvĕthiqqun hekhalakh, uviṣmiḥath qeren lĕdhawīdh 'avdakh, uva'ărikhath ner lĕven yishay mĕshiḥakh. ṭerem niqraʾ wĕʾatta tha'ăneh. barukh ʾatta Adhonay, shomea' tĕfilla."
+          "hebrew": "הֲבִינֵנוּ יְיָ אֱלֹהֵינוּ [במוצאי שבת ויום טוב: בֵּין קֹדֶשׁ לְחֹל] לָדַעַת דְּרָכֶיךָ, | וּמוֹל אֶת לְבָבֵנוּ לְיִרְאָתֶךָ. | תִּסְלַח לָנוּ לִהְיוֹת גְּאוּלִים. | וְרַחֲקֵנוּ מִמַּכְאוֹב, | וְדַשְּׁנֵנוּ בִּנְאוֹת אַרְצֶךָ, [בימות הגשמים: וְתֵן טַל וּמָטָר,] | וּנְפוּצִים מֵאַרְבַּע תְּקַבֵּץ, | וְהַתּוֹעִים בְּדַעְתְּךָ יִשָּׁפֵטוּ, | וְעַל הָרְשָׁעִים תָּנִיף יָדֶךָ, | וְיִשְׂמְחוּ צַדִּיקִים בְּבִנְיַן עִירָךְ וּבְתִקּוּן הֵיכָלָךְ, | וּבִצְמִיחַת קֶרֶן לְדָוִד עַבְדָּךְ, | וּבַעֲרִיכַת נֵר לְבֶן יִשַׁי מְשִׁיחָךְ. | טֶרֶם נִקְרָא וְאַתָּה תַעֲנֶה. | בָּרוּךְ אַתָּה יְיָ, שׁוֹמֵעַ תְּפִלָּה.",
+          "translation": "Give us understanding, Adhonay our God, [at the close of Shabbath and yom ṭov: between the holy and the ordinary,] to know Your ways, | and circumcise our hearts to fear You. | Forgive us, that we may be redeemed. | Keep us far from pain, | and make us flourish in the pastures of Your land; [in the rainy season: and give dew and rain;] | gather the scattered from the four corners; | let those who stray be judged by Your will; | and raise Your hand against the wicked. | Let the righteous rejoice in the building of Your city and the restoring of Your Temple, | in the springing forth of a horn for David, Your servant, | and in the setting of a lamp for the son of Jesse, Your anointed. | Before we call, You will answer. | Blessed are You, Adhonay, who hears prayer.",
+          "translit": "hăvinenu Adhonay ʾĕlohenu [at the close of Shabbath and yom ṭov: ben qodhesh lĕḥol] ladha'ath dĕrakhekha, | umol ʾeth lĕvavenu lĕyirʾathekha. | tislaḥ lanu lihyoth gĕʾulim. | wĕraḥăqenu mimmakhʾov, | wĕdhashshĕnenu binʾoth ʾarṣekha, [in the rainy season: wĕthen ṭal umaṭar,] | unĕfuṣim meʾarba' tĕqabbeṣ, | wĕhatto'im bĕdha'tĕkha yishshafeṭu, | wĕ'al harĕsha'im tanif yadhekha, | wĕyismĕḥu ṣaddiqim bĕvinyan 'irakh uvĕthiqqun hekhalakh, | uviṣmiḥath qeren lĕdhawīdh 'avdakh, | uva'ărikhath ner lĕven yishay mĕshiḥakh. | ṭerem niqraʾ wĕʾatta tha'ăneh. | barukh ʾatta Adhonay, shomea' tĕfilla."
         },
         {
           "type": "text",

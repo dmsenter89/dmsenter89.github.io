@@ -36,6 +36,8 @@
        A rubric may carry optional "lead" / "hebrewLead" strings, rendered
        in bold ahead of its translation / Hebrew -- a run-in topic label
        for long halakhic text, e.g. Daily > Halakha.
+       Text may carry " |" phrase breaks for Appendix > Learn by Heart
+       (siddur-phrases.html); they are stripped here.
        Any item (of any type) may also carry an optional "audio" URL,
        rendered as a native player -- used for chapters with a per-line
        recording, e.g. the "For Toddlers" page. It renders before the
@@ -135,8 +137,8 @@
 </div>
 {{- else }}
 <div class="siddur-item siddur-text" id="{{ .id }}">
-  <p class="siddur-hebrew" lang="he" dir="rtl">{{ .hebrew }}</p>
-  <p class="siddur-translit">{{ .translit }}</p>
-  <p class="siddur-translation">{{ .translation }}</p>
+  <p class="siddur-hebrew" lang="he" dir="rtl">{{ replace .hebrew " |" "" }}</p>
+  <p class="siddur-translit">{{ replace .translit " |" "" }}</p>
+  <p class="siddur-translation">{{ replace .translation " |" "" }}</p>
 </div>
 {{- end }}

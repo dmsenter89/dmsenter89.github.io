@@ -1,0 +1,7 @@
+{{- /* One phrase in one language, with inline "[label: words]" insertions
+       turned into spans that Learn by Heart's checkboxes show or hide. */ -}}
+{{- $t := . | htmlEscape }}
+{{- $t = replaceRE `\[(?:במוצאי שבת ויום טוב|at the close of Shabbath and yom ṭov): ([^\]]*)\]` `<span class="mem-ins mem-mz">$1</span>` $t }}
+{{- $t = replaceRE `\[(?:בימות הגשמים|in the rainy season): ([^\]]*)\]` `<span class="mem-ins mem-rain">$1</span>` $t }}
+{{- if in $t "[" }}{{ errorf "siddur-phrase-text: unhandled bracket in %q" . }}{{ end }}
+{{- return $t }}
