@@ -232,6 +232,53 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Bĕrakhoth",
+      "passages": [
+        {
+          "id": "elohai-hanneshama",
+          "title": "ʾĔlohay, HaNĕshama",
+          "items": [
+            {
+              "type": "include",
+              "ref": "daily/upon-waking",
+              "sectionId": "upon-waking",
+              "itemIds": [
+                "modeh-ani"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "asher-yasar",
+          "title": "ʾĂsher Yaṣar",
+          "items": [
+            {
+              "type": "include",
+              "ref": "daily/upon-waking",
+              "sectionId": "asher-yatzar",
+              "itemIds": [
+                "asher-yatzar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hamapil",
+          "title": "HaMappil",
+          "items": [
+            {
+              "type": "include",
+              "ref": "daily/before-sleep",
+              "sectionId": "kriat-shema-al-hamitah",
+              "itemIds": [
+                "hamapil"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cues": {

@@ -3,5 +3,9 @@
 {{- $t := . | htmlEscape }}
 {{- $t = replaceRE `\[(?:במוצאי שבת ויום טוב|at the close of Shabbath and yom ṭov): ([^\]]*)\]` `<span class="mem-ins mem-mz">$1</span>` $t }}
 {{- $t = replaceRE `\[(?:בימות הגשמים|in the rainy season): ([^\]]*)\]` `<span class="mem-ins mem-rain">$1</span>` $t }}
-{{- if in $t "[" }}{{ errorf "siddur-phrase-text: unhandled bracket in %q" . }}{{ end }}
+{{- /* Optional text ("[וֵאלֹהֵי אֲבוֹתַי]") and gender labels ("[אִישׁ: … / אִשָּׁה: …]")
+       stay literal, as on chapter pages; any other labeled bracket needs a checkbox. */ -}}
+{{- $rest := replaceRE `\[(?:אִישׁ|a man says): [^\]]*\]` "" $t }}
+{{- $rest = replaceRE `\[[^\]:]*\]` "" $rest }}
+{{- if in $rest "[" }}{{ errorf "siddur-phrase-text: unhandled bracket in %q" . }}{{ end }}
 {{- return $t }}
