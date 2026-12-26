@@ -109,7 +109,7 @@ Let's say you spend 50 years playing the Mega Millions at 2 USD for one ticket a
 |      99%      |      -9,884.00|
 |      Max      |   1,990,204.00|
 
-From these results it is clear that for all but the luckiest few, even just saving the money under a mattress outperforms playing the lottery. You can explore a distribution plot of my simulation with Plotly [here](results.html). Note that this page may take a moment to load due to the many data points. You will need to zoom in on the left-hand side to be able really make anything out.
+From these results it is clear that for all but the luckiest few, even just saving the money under a mattress outperforms playing the lottery. You can explore a distribution plot of my simulation with Plotly [here](/post/22-09-lottery/results.html). Note that this page may take a moment to load due to the many data points. You will need to zoom in on the left-hand side to be able really make anything out.
 
 #### Implementation Note
 The number of simulations grows quickly given the $5\,218$ games we are using. Doing $50\,000$ simulations of that many games requires over 260 million random draws. Prototyping in Python often makes sense because of the many features available for analysis and plotting, but this seems like an example where a compiled language might outperform by a considerable amount. I decided to [try this out (GitHub)](https://github.com/dmsenter89/lottery-sims).
