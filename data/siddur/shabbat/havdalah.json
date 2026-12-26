@@ -122,9 +122,9 @@
         {
           "type": "text",
           "id": "havdalah-hamavdil",
-          "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, הַמַּבְדִּיל בֵּין קֹדֶשׁ לְחֹל וּבֵין אוֹר לְחֹשֶׁךְ, וּבֵין יִשְׂרָאֵל לָעַמִּים, וּבֵין יוֹם הַשְּׁבִיעִי לְשֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה. בָּרוּךְ אַתָּה יְיָ, הַמַּבְדִּיל בֵּין קֹדֶשׁ לְחֹל.",
-          "translation": "Blessed are You, Adhonay our God, King of the universe, who distinguishes between the holy and the ordinary, between light and darkness, between Israel and the nations, and between the seventh day and the six days of work. Blessed are You, Adhonay, who distinguishes between the holy and the ordinary.",
-          "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, hammavdil ben qodhesh lĕḥol uven ʾor lĕḥoshekh, uven yisraʾel la'ammim, uven yom hashshĕvi'i lĕshesheth yĕme hamma'ăseh. barukh ʾatta Adhonay, hammavdil ben qodhesh lĕḥol."
+          "hebrew": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, | הַמַּבְדִּיל בֵּין קֹדֶשׁ לְחֹל | וּבֵין אוֹר לְחֹשֶׁךְ, | וּבֵין יִשְׂרָאֵל לָעַמִּים, | וּבֵין יוֹם הַשְּׁבִיעִי לְשֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה. | בָּרוּךְ אַתָּה יְיָ, הַמַּבְדִּיל בֵּין קֹדֶשׁ לְחֹל.",
+          "translation": "Blessed are You, Adhonay our God, King of the universe, | who distinguishes between the holy and the ordinary, | between light and darkness, | between Israel and the nations, | and between the seventh day and the six days of work. | Blessed are You, Adhonay, who distinguishes between the holy and the ordinary.",
+          "translit": "barukh ʾatta Adhonay ʾĕlohenu melekh ha'olam, | hammavdil ben qodhesh lĕḥol | uven ʾor lĕḥoshekh, | uven yisraʾel la'ammim, | uven yom hashshĕvi'i lĕshesheth yĕme hamma'ăseh. | barukh ʾatta Adhonay, hammavdil ben qodhesh lĕḥol."
         },
         {
           "type": "rubric",

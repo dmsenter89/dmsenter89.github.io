@@ -230,6 +230,34 @@
               "sectionId": "shabbat-core"
             }
           ]
+        },
+        {
+          "id": "qiddush",
+          "title": "Qiddush: Mĕqaddesh HaShabbath",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shabbat/kiddush",
+              "sectionId": "kiddush-leil-shabbat",
+              "itemIds": [
+                "kiddush-bracha-mekadesh-hashabbat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "havdala",
+          "title": "Havdala: HaMavdil",
+          "items": [
+            {
+              "type": "include",
+              "ref": "shabbat/havdalah",
+              "sectionId": "havdalah",
+              "itemIds": [
+                "havdalah-hamavdil"
+              ]
+            }
+          ]
         }
       ]
     },
