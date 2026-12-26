@@ -232,13 +232,13 @@ We can use this graph to calculate something akin to a [Gini coefficient](https:
 
 We don't have the full population size, so our coefficient won't be completely comparable. We will define our tax GINI coefficient, let's call it "TINI" coefficient, as the ratio of the area between the cumulative Tax Share and the equality line to the total area above the equality line on the box $(0,0.5)\times(0,1)$. The total area above the equality line is $3/8$. We can run through this with a data step using a trapezoidal approximation. See the accompanying SAS script for details.
 
-{{< figure src="TINI.PNG" caption="My calculated TINI coefficient over time." numbered="true">}}
+{{< figure src="TINI.png" caption="My calculated TINI coefficient over time." numbered="true">}}
 
 This TINI coefficient is centered at 0.74 over the data period. While quite stable from about 2008 to 2016, the overall trend has been upwards towards greater inequality. Compare this to the US' [Gini coefficient](https://fred.stlouisfed.org/graph/?g=12BAp) which has fluctuated around 0.4 during that same time period. From this, it would appear that the inequality is greater when looking at tax contributions than wealth distribution.
 
 Another interesting way to look at this data is to think about the ratio of cumulative share of taxes paid over the cumulative share of AGI earned by the different percentiles. For the top 5% of earners, this ratio tends to hover between 1.6 and 1.9 over the data period as can be seen from the plot below.
 
-{{< figure src="RATIO_DOT.PNG" caption="Dot plot of the tax obligation to AGI share over the data set. Points represent the mean, with bars indicating ±1 standard deviation." numbered="true">}}
+{{< figure src="RATIO_DOT.png" caption="Dot plot of the tax obligation to AGI share over the data set. Points represent the mean, with bars indicating ±1 standard deviation." numbered="true">}}
 
 Even though I expected to see some inequality due to the progressive nature of the tax system, I was surprised by how "top-heavy" the tax burden is given the popular rhetoric. 
 
